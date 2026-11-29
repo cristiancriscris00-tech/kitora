@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Kitclips</title>
+<style>
+:root {
+  --bg: #ffffff; --fg: #1b1d23; --muted: #5d6270; --line: #e3e5ea; --card: #f6f7f9;
+  --accent: #6a4cf5; --accent-soft: #efebff; --warn: #8a5a00; --warn-bg: #fff6e0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0f13; --fg: #eef0f4; --muted: #a2a7b4; --line: #262a33; --card: #161820;
+    --accent: #9a85ff; --accent-soft: #221d3d; --warn: #ffcf6b; --warn-bg: #2b2310;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e0f13; --fg: #eef0f4; --muted: #a2a7b4; --line: #262a33; --card: #161820;
+  --accent: #9a85ff; --accent-soft: #221d3d; --warn: #ffcf6b; --warn-bg: #2b2310;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 16px 80px; }
+header h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; }
+nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 18px 0 28px; }
+nav.toc b { display: block; margin-bottom: 6px; }
+nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+@media (max-width: 620px) { nav.toc ol { columns: 1; } }
+nav.toc a { color: var(--fg); text-decoration: none; }
+nav.toc a:hover { color: var(--accent); }
+h2 { font-size: 22px; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 22px 0 6px; }
+a { color: var(--accent); }
+code { background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: 13px; word-break: break-all; }
+pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; }
+pre code { border: 0; padding: 0; background: none; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 7px 9px; border-bottom: 1px solid var(--line); }
+th { background: var(--card); }
+.tip, .warn { border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+.tip { background: var(--accent-soft); }
+.warn { background: var(--warn-bg); color: var(--fg); }
+.warn b { color: var(--warn); }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps > li { counter-increment: s; position: relative; padding: 2px 0 10px 40px; }
+.steps > li::before {
+  content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 14px;
+}
+dl dt { font-weight: 650; margin-top: 12px; }
+dl dd { margin: 2px 0 0; color: var(--fg); }
+.kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; font-size: 13px; background: var(--card); }
+.lock { white-space: nowrap; font-size: 12px; background: var(--warn-bg); color: var(--warn); border-radius: 6px; padding: 1px 6px; }
+footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="index.html">← Volver a Kitclips</a></p>
+<header>
+  <h1>Guía de Kitclips</h1>
+  <p>Todo lo que necesitas para convertir tus vídeos largos en clips cortos listos para TikTok, Reels y Shorts.</p>
+</header>
+
+<nav class="toc">
+  <b>Contenido</b>
+  <ol>
+    <li><a href="#que-es">Qué es Kitclips</a></li>
+    <li><a href="#requisitos">Requisitos del ordenador</a></li>
+    <li><a href="#instalar">Instalar</a></li>
+    <li><a href="#licencia">Activar la licencia</a></li>
+    <li><a href="#primer-clip">Tu primer clip en 5 pasos</a></li>
+    <li><a href="#opciones">Opciones al crear clips</a></li>
+    <li><a href="#funciones">Funciones automáticas</a></li>
+    <li><a href="#proyecto">La pantalla del proyecto</a></li>
+    <li><a href="#editor">Editar un clip</a></li>
+    <li><a href="#marca">Kit de marca</a></li>
+    <li><a href="#carpeta">Carpeta vigilada y audios</a></li>
+    <li><a href="#ajustes">Ajustes: B-roll</a></li>
+    <li><a href="#redes">Publicar en redes (avanzado)</a></li>
+    <li><a href="#planes">Plan gratis y Kitclips completo</a></li>
+    <li><a href="#faq">Preguntas frecuentes</a></li>
+    <li><a href="#problemas">Problemas comunes</a></li>
+    <li><a href="#soporte">Soporte y reembolso</a></li>
+  </ol>
+</nav>
+
+<h2 id="que-es">1. Qué es Kitclips</h2>
+<p>Kitclips es un programa de escritorio que analiza un vídeo largo (un pódcast, un directo, un tutorial, una entrevista…), encuentra los mejores momentos y los convierte en clips verticales con subtítulos animados, emojis, zoom, B-roll y efectos. Todo se hace <b>en tu ordenador</b>: tus vídeos no se suben a ningún servidor.</p>
+<p>Se paga una vez y es tuyo para siempre, con todas las funciones y las actualizaciones incluidas. Sin cuotas.</p>
+
+<h2 id="requisitos">2. Requisitos del ordenador</h2>
+<table>
+  <tr><th></th><th>Mínimo</th><th>Recomendado</th></tr>
+  <tr><td>Sistema</td><td>Windows 10/11 de 64 bits · macOS 13 o posterior (chip Apple o Intel) · Linux de 64 bits (Ubuntu 22.04, Debian 12 o posteriores)</td><td>Lo mismo, actualizado</td></tr>
+  <tr><td>Procesador</td><td>4 núcleos de 64 bits (Intel o AMD de 2015 en adelante)</td><td>8 núcleos o más, o Mac con chip M1, M2, M3 o M4</td></tr>
+  <tr><td>Memoria RAM</td><td>8 GB</td><td>16 GB</td></tr>
+  <tr><td>Tarjeta gráfica</td><td>No hace falta</td><td>NVIDIA con 4 GB o más (transcribe de 5 a 10 veces más rápido)</td></tr>
+  <tr><td>Disco</td><td>3 GB libres, más unas 2 veces el tamaño del vídeo</td><td>SSD con 20 GB libres</td></tr>
+  <tr><td>Internet</td><td colspan="2">Para activar la licencia, pegar enlaces, y descargar voces, idiomas o B-roll la primera vez. Lo demás funciona sin conexión.</td></tr>
+</table>
+<p><b>Cuánto tarda</b> en un portátil normal de 4 núcleos sin tarjeta gráfica: un vídeo de 1 hora se analiza en unos 20 minutos, y cada clip tarda unos 30 segundos en crearse. Con una tarjeta NVIDIA el análisis baja a 2-4 minutos.</p>
+<p>En Mac hay dos descargas: una para Mac con chip Apple (M1, M2, M3, M4) y otra para Mac con procesador Intel. Para saber cuál es el tuyo: menú  → <b>Acerca de este Mac</b>.</p>
+
+<h2 id="instalar">3. Instalar</h2>
+<h3>Windows</h3>
+<ol class="steps">
+  <li>Abre el archivo <code>Kitclips_…_x64-setup.exe</code> (o el <code>.msi</code>).</li>
+  <li>Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Sale porque el programa es nuevo; no es un virus.</li>
+  <li>Sigue el instalador y abre Kitclips desde el menú Inicio.</li>
+</ol>
+<h3>Mac</h3>
+<ol class="steps">
+  <li>Abre el archivo <code>.dmg</code> y arrastra <b>Kitclips</b> a la carpeta <b>Aplicaciones</b>.</li>
+  <li>La primera vez, en Aplicaciones, haz <b>clic derecho</b> (o <span class="kbd">Control</span> + clic) sobre Kitclips y elige <b>Abrir</b>. En el aviso, pulsa <b>Abrir</b> otra vez. Desde entonces se abre normal.</li>
+  <li>Si macOS dice que «está dañado» o no te deja abrirlo: ve a <b>Ajustes del Sistema → Privacidad y seguridad</b>, baja hasta el aviso de Kitclips y pulsa <b>Abrir igualmente</b>.</li>
+  <li>Si aun así no abre, abre la app <b>Terminal</b>, pega esta línea y pulsa Intro:
+    <pre><code>xattr -dr com.apple.quarantine /Applications/Kitclips.app</code></pre>
+  </li>
+</ol>
+<h3>Linux</h3>
+<ol class="steps">
+  <li>Con el <code>.deb</code> (Ubuntu, Debian, Mint…): ábrelo con el instalador de programas, o en una terminal:
+    <pre><code>sudo apt install ./Kitclips_*_amd64.deb</code></pre>
+  </li>
+  <li>Con el <code>.AppImage</code> (cualquier distribución): dale permiso de ejecución y ábrelo:
+    <pre><code>chmod +x Kitclips_*.AppImage && ./Kitclips_*.AppImage</code></pre>
+  </li>
+</ol>
+<div class="tip">La primera vez que analices un vídeo, Kitclips descarga el modelo de transcripción (unos 500 MB). Después ya no necesita internet para eso.</div>
+
+<h2 id="licencia">4. Activar la licencia</h2>
+<ol class="steps">
+  <li>Tras la compra, recibirás un email de Polar (la tienda) con tu <b>clave de licencia</b>. También la tienes en el portal de cliente de Polar, cuyo enlace viene en ese email.</li>
+  <li>En Kitclips, pulsa el botón del plan, arriba a la derecha («Plan gratis»), o cualquier etiqueta <span class="lock">🔒 De pago</span>.</li>
+  <li>Pega la clave y pulsa <b>Activar</b>. Al momento se desbloquea todo.</li>
+</ol>
+<dl>
+  <dt>¿En cuántos equipos puedo usarla?</dt>
+  <dd>En 2 equipos a la vez, de cualquier sistema (por ejemplo, un PC con Windows y un Mac).</dd>
+  <dt>Me he cambiado de ordenador</dt>
+  <dd>En el equipo antiguo, abre la licencia y pulsa <b>Desactivar en este equipo</b>. Si ya no tienes el equipo antiguo, entra en el portal de cliente de Polar (enlace en tu email de compra) y quita ese equipo de tu clave, o escribe a soporte y lo liberamos.</dd>
+  <dt>¿Necesito internet siempre?</dt>
+  <dd>No. Kitclips comprueba la licencia cada pocos días cuando hay conexión, y sigue funcionando hasta 14 días seguidos sin internet.</dd>
+</dl>
+<div class="warn"><b>Importante:</b> la clave es personal. Compartirla o revenderla va contra las condiciones de uso y puede hacer que se desactive.</div>
+
+<h2 id="primer-clip">5. Tu primer clip en 5 pasos</h2>
+<ol class="steps">
+  <li><b>Elige el vídeo.</b> Pulsa para elegir un archivo de tu equipo (vídeo o audio), arrástralo a la ventana, o pega un enlace de YouTube, Twitch, Vimeo, TikTok…</li>
+  <li><b>Ajusta lo básico</b> (opcional): duración de cada clip, cuántos clips quieres, idioma, formato (vertical 9:16, cuadrado, horizontal) y estilo de subtítulos. Si no tocas nada, Kitclips usa valores que funcionan bien.</li>
+  <li>Pulsa <b>Crear clips</b>. Verás el progreso: descargar, transcribir, buscar los mejores momentos y crear cada clip. Los clips se guardan en la carpeta <code>Vídeos/Kitclips</code> de tu usuario, en una carpeta por proyecto.</li>
+  <li><b>Revisa los clips.</b> Cada uno tiene una puntuación de viralidad (pásale el ratón para ver por qué), el título y los hashtags sugeridos.</li>
+  <li><b>Retoca y descarga.</b> Pulsa <b>Editar</b> para cambiar el principio o el final, los subtítulos o el estilo; o usa directamente el archivo MP4: pulsa <b>Abrir carpeta</b> para verlo.</li>
+</ol>
+<div class="tip">Truco: en la parte de arriba tienes <b>recetas</b> («Viral rápido», «Pódcast y entrevistas», «Tutorial», «Deportes y gaming», «Sobrio») que ajustan todo de un clic. También puedes guardar tus propias recetas.</div>
+
+<h2 id="opciones">6. Opciones al crear clips</h2>
+<table>
+  <tr><th>Opción</th><th>Para qué sirve</th></tr>
+  <tr><td>¿Qué momentos buscas?</td><td>Describe con tus palabras lo que quieres (por ejemplo «cuando habla de dinero» o «los momentos más graciosos») y Kitclips prioriza esos momentos.</td></tr>
+  <tr><td>Duración de cada clip</td><td>Desde menos de 30 segundos hasta 3 minutos, o a medida.</td></tr>
+  <tr><td>Clips</td><td>Cuántos clips quieres como máximo.</td></tr>
+  <tr><td>Idioma del vídeo</td><td>El idioma en que se habla. «Automático» lo detecta solo.</td></tr>
+  <tr><td>Formato</td><td>Vertical 9:16 (TikTok, Reels, Shorts), cuadrado 1:1, 4:5 u horizontal 16:9.</td></tr>
+  <tr><td>Encuadre</td><td>Cómo se recorta el vídeo: seguir la cara de quien habla, pantalla dividida para dos personas, acción, ajustar con bordes… «Automático» elige el mejor para cada clip.</td></tr>
+  <tr><td>Solo un tramo</td><td>Analiza solo una parte del vídeo (por ejemplo, de 10:00 a 25:00).</td></tr>
+  <tr><td>Vocabulario</td><td>Nombres, marcas o palabras raras para que los subtítulos los escriban bien.</td></tr>
+  <tr><td>Estilo de subtítulos</td><td>Plantillas de subtítulos animados: palabra a palabra, resaltado, karaoke… con su fuente, color y posición.</td></tr>
+</table>
+
+<h2 id="funciones">7. Funciones automáticas</h2>
+<p>Se activan o desactivan en la pantalla de inicio, antes de crear los clips. Las puedes cambiar después clip a clip en el editor.</p>
+<table>
+  <tr><th>Función</th><th>Qué hace</th></tr>
+  <tr><td>Título gancho al inicio</td><td>Pone un título llamativo en los primeros segundos.</td></tr>
+  <tr><td>Gancho animado</td><td>Anima ese título al empezar para atrapar la atención.</td></tr>
+    <tr><td>Quitar muletillas y pausas</td><td>Corta los «eh», «mmm» y los silencios largos. Puedes decidir cuánta pausa dejar.</td></tr>
+  <tr><td>Quitar tomas repetidas</td><td>Si repites una frase, se queda con la última.</td></tr>
+  <tr><td>Emojis automáticos</td><td>Añade emojis que encajan con lo que se dice.</td></tr>
+  <tr><td>Cifras en pantalla</td><td>Cuando se dice una cifra («3 millones», «50 %»), aparece grande en pantalla.</td></tr>
+  <tr><td>Zoom en frases clave</td><td>Acerca la imagen en los momentos importantes.</td></tr>
+  <tr><td>Transición en los cortes</td><td>Zoom o destello suave donde se ha cortado.</td></tr>
+  <tr><td>B-roll automático</td><td>Inserta vídeos de recurso que ilustran lo que se dice (de Pexels, Pixabay o tu propia carpeta).</td></tr>
+  <tr><td>Barra de progreso</td><td>Una barra que avanza durante el clip para que la gente lo vea entero.</td></tr>
+  <tr><td>Pitar palabrotas</td><td>Tapa los tacos con un pitido.</td></tr>
+  <tr><td>Mejorar el audio de la voz</td><td>Reduce ruido e iguala el volumen.</td></tr>
+  <tr><td>Efectos de sonido</td><td>Sonidos sutiles en zooms, emojis y transiciones.</td></tr>
+  <tr><td>Música de fondo</td><td>Añade una música suave por debajo de la voz.</td></tr>
+  <tr><td>Traducir subtítulos</td><td>Pone los subtítulos en otro idioma.</td></tr>
+  <tr><td>Doblaje con voz de IA</td><td>Traduce y dobla la voz a otro idioma con una voz sintética, dejando el audio original muy bajo de fondo. La voz se descarga la primera vez.</td></tr>
+  <tr><td>El vídeo ya tiene subtítulos</td><td>Si tu vídeo ya trae subtítulos incrustados, no se añaden otros encima.</td></tr>
+</table>
+
+<h2 id="proyecto">8. La pantalla del proyecto</h2>
+<p>Cuando terminan los clips verás todos juntos, ordenados por puntuación. Con cada clip puedes:</p>
+<ul>
+  <li><b>Editar</b>: abre el editor del clip.</li>
+  <li><b>Copiar título</b>: copia el título y los hashtags para pegarlos al subir el vídeo.</li>
+  <li><b>Exportar para editar</b>: subtítulos SRT y un XML para Premiere, DaVinci Resolve o Final Cut.</li>
+  <li><b>Crear portada</b>: una miniatura con el mejor fotograma y el título.</li>
+  </ul>
+<p>Y para todo el proyecto:</p>
+<ul>
+  <li><b>Abrir carpeta</b>: ver los MP4 en tu equipo.</li>
+  <li><b>Unir clips</b>: elige varios clips y en qué orden, y se crea un solo vídeo con todos.</li>
+  <li><b>Exportar todos</b>: un ZIP con todos los clips y un texto con títulos, descripciones y hashtags.</li>
+  <li><b>Transcripción</b>: descarga el texto completo del vídeo en TXT, SRT o VTT.</li>
+</ul>
+<p>Los proyectos recientes aparecen en la pantalla de inicio para volver a ellos cuando quieras.</p>
+
+<h2 id="editor">9. Editar un clip</h2>
+<dl>
+  <dt>Línea de tiempo</dt>
+  <dd>Arrastra los bordes para cambiar dónde empieza y acaba el clip. Puedes marcar trozos para quitarlos del medio. Los botones de ajuste fino mueven el corte décimas de segundo.</dd>
+  <dt>Ampliar contexto</dt>
+  <dd>«+ frase anterior», «Ajustar a frases completas» y «+ frase siguiente» para que el clip no empiece ni acabe a mitad de frase.</dd>
+  <dt>Subtítulos</dt>
+  <dd>Corrige cualquier palabra, cambia la plantilla, la fuente, el tamaño, el color y la posición.</dd>
+  <dt>Texto en pantalla</dt>
+  <dd>Añade textos propios (arriba, en el centro o abajo) durante el tiempo que quieras.</dd>
+  <dt>Formato y encuadre</dt>
+  <dd>Cambia entre vertical, cuadrado u horizontal y el encuadre: seguir la cara de quien habla, pantalla dividida para dos personas, ajustar con bordes… Por defecto Kitclips elige el mejor para cada clip.</dd>
+  <dt>B-roll, doblaje, emojis, zoom, música…</dt>
+  <dd>Activa o desactiva cada efecto solo para este clip.</dd>
+</dl>
+<p>Pulsa <b>Guardar y volver a renderizar</b> y el clip se vuelve a generar con los cambios en unos segundos.</p>
+
+<h2 id="marca">10. Kit de marca</h2>
+<p>En <b>Kit de marca</b> (arriba) guardas tu logo (y dónde va), una entrada con tu logo y un texto al empezar cada clip, y una salida con una llamada a seguirte al acabar. Se aplican a todos los clips de golpe para que siempre tengan tu estilo.</p>
+
+<h2 id="carpeta">11. Carpeta vigilada y audios</h2>
+<p><b>Carpeta vigilada</b>: elige una carpeta y Kitclips creará clips automáticamente de cada vídeo nuevo que dejes en ella, con tus ajustes actuales. Ideal si grabas a menudo.</p>
+<p><b>Solo audio</b>: si eliges un archivo de audio (MP3, WAV, M4A…), Kitclips crea un vídeo con forma de onda animada y subtítulos (audiograma), perfecto para pódcast sin vídeo.</p>
+
+<h2 id="ajustes">12. Ajustes: B-roll</h2>
+<p>En <b>⚙ Ajustes → B-roll</b>:</p>
+<ul>
+  <li><b>Claves de Pexels y Pixabay</b>: Kitclips ya trae unas incluidas. Si un día dejan de ir, crea tu clave gratis en <a href="https://www.pexels.com/api/" target="_blank" rel="noopener">pexels.com/api</a> o <a href="https://pixabay.com/api/docs/" target="_blank" rel="noopener">pixabay.com/api/docs</a> y pégala aquí.</li>
+  <li><b>Tu carpeta de B-roll</b>: si eliges una carpeta con tus propios vídeos o fotos, Kitclips usa primero los que tengan un nombre relacionado con lo que se dice (por ejemplo, <code>playa.mp4</code> cuando se habla de la playa).</li>
+</ul>
+
+<h2 id="redes">13. Publicar en redes (avanzado)</h2>
+<p>Lo normal es descargar el clip y subirlo tú desde la app de TikTok, Instagram o YouTube, copiando el texto con el botón <b>Copiar título</b>.</p>
+<p>Si quieres que Kitclips publique o <b>programe</b> los clips por ti, puedes conectar tus cuentas con tus propias claves de desarrollador (son gratis). Ve a <b>⚙ Ajustes → Publicar en redes (avanzado)</b>: cada red tiene allí su guía paso a paso. Al guardar tus claves aparecen los botones <b>Publicar</b>, <b>Programar todos</b> y <b>Publicaciones</b> (con el calendario).</p>
+<table>
+  <tr><th>Red</th><th>Qué necesitas</th><th>Límites</th></tr>
+  <tr><td>YouTube</td><td>Un proyecto gratis en Google Cloud con «YouTube Data API v3» y un ID de cliente de tipo «App de escritorio».</td><td>Unos 6 vídeos al día por proyecto. Google avisa de que la app «no está verificada»: es normal, porque es tuya.</td></tr>
+  <tr><td>TikTok</td><td>Una app en TikTok for Developers (Desktop) con Login Kit y Content Posting API, en modo Sandbox con tu cuenta como usuario de prueba.</td><td>Sin la auditoría de TikTok, los vídeos se publican en <b>privado</b>; luego los pasas a público desde la app de TikTok.</td></tr>
+  <tr><td>Instagram</td><td>Cuenta profesional (empresa o creador) y una app en Meta for Developers con la API de Instagram.</td><td>50 publicaciones al día. Al conectar, el navegador acaba en una página que no carga: copia esa dirección y pégala en Kitclips.</td></tr>
+</table>
+<p>Tus claves y tus sesiones se guardan solo en tu equipo. Los vídeos se suben directamente desde tu ordenador a cada red.</p>
+
+<h2 id="planes">14. Plan gratis y Kitclips completo</h2>
+<table>
+  <tr><th></th><th>Plan gratis</th><th>Kitclips completo (pago único)</th></tr>
+  <tr><td>Clips por vídeo</td><td>3</td><td>Sin límite</td></tr>
+  <tr><td>Marca de agua</td><td>Sí</td><td>No</td></tr>
+  <tr><td>Funciones con <span class="lock">🔒 De pago</span></td><td>Se ven, pero bloqueadas</td><td>Todas desbloqueadas</td></tr>
+  <tr><td>Actualizaciones</td><td>Sí</td><td>Todas incluidas</td></tr>
+  <tr><td>Equipos</td><td>Los que quieras</td><td>2 a la vez, de cualquier sistema</td></tr>
+</table>
+
+<h2 id="faq">15. Preguntas frecuentes</h2>
+<dl>
+  <dt>¿Mis vídeos se suben a algún sitio?</dt>
+  <dd>No. Se procesan en tu ordenador. Solo se conecta a internet para lo que tú pidas: descargar un enlace, la licencia, el B-roll, las voces de doblaje o publicar en tus redes.</dd>
+  <dt>¿Hay que pagar cada mes?</dt>
+  <dd>No. Es un pago único, con todas las funciones y actualizaciones.</dd>
+  <dt>¿Funciona sin tarjeta gráfica?</dt>
+  <dd>Sí. Va más rápido con una NVIDIA, pero no hace falta.</dd>
+  <dt>¿Qué vídeos acepta?</dt>
+  <dd>Casi cualquiera: MP4, MOV, MKV, WEBM, AVI… y audios MP3, WAV, M4A. También enlaces de YouTube, Twitch, Vimeo, TikTok, X y muchas webs más.</dd>
+  <dt>¿Puedo usar vídeos de otras personas?</dt>
+  <dd>Solo si tienes derecho a usarlos. Tú eres responsable del contenido que creas y publicas.</dd>
+  <dt>¿En qué idiomas funciona?</dt>
+  <dd>Transcribe más de 90 idiomas, incluidos español, inglés, portugués, francés, italiano y alemán. La interfaz está en español.</dd>
+  <dt>¿Cómo me entero de las actualizaciones?</dt>
+  <dd>Kitclips te avisa al abrirlo cuando hay una versión nueva. También puedes descargarla en cualquier momento desde el portal de cliente de Polar, con el enlace de tu email de compra. Al instalar la nueva versión encima, se conservan tu licencia, tus ajustes y tus proyectos.</dd>
+</dl>
+
+<h2 id="problemas">16. Problemas comunes</h2>
+<dl>
+  <dt>«El motor no arranca» o la app se queda cargando</dt>
+  <dd>Cierra Kitclips y vuelve a abrirlo. Si sigue igual, reinicia el ordenador. Algunos antivirus bloquean el motor la primera vez: añade Kitclips a las excepciones.</dd>
+  <dt>Se queda mucho tiempo en «Transcribiendo»</dt>
+  <dd>Es la parte más lenta: en un ordenador sin tarjeta gráfica, un vídeo de 1 hora tarda unos 20 minutos. Para ir más rápido, analiza solo el tramo que te interesa con «Solo un tramo».</dd>
+  <dt>No descarga un enlace</dt>
+  <dd>Comprueba tu conexión y que el vídeo sea público. Si la web lo protege, descárgalo por tu cuenta y elige el archivo.</dd>
+  <dt>«No hay espacio» o falla al crear los clips</dt>
+  <dd>Libera espacio en el disco: Kitclips necesita unas 2 veces el tamaño del vídeo mientras trabaja.</dd>
+  <dt>La licencia dice que ya está en 2 equipos</dt>
+  <dd>Desactívala en uno de ellos (en la ventana de la licencia) o escribe a soporte.</dd>
+  <dt>La licencia volvió al plan gratis</dt>
+  <dd>Pasa si lleva más de 14 días sin conexión: conéctate a internet y abre la ventana de la licencia. Si el problema sigue, escribe a soporte.</dd>
+  <dt>En Mac dice que la app «está dañada»</dt>
+  <dd>No lo está: es el aviso de macOS para programas que no son de la App Store. Sigue los pasos de <a href="#instalar">Instalar → Mac</a>.</dd>
+  <dt>En Windows sale «Windows protegió su PC»</dt>
+  <dd>Pulsa «Más información» → «Ejecutar de todas formas».</dd>
+  <dt>Los subtítulos tienen errores</dt>
+  <dd>Pon el idioma del vídeo en lugar de «Automático» y añade los nombres raros en «Vocabulario». Siempre puedes corregir palabras en el editor.</dd>
+  <dt>El doblaje o el B-roll no aparecen</dt>
+  <dd>La primera vez necesitan internet para descargar la voz o buscar vídeos. Si no había conexión, el clip se crea igual y te avisa debajo.</dd>
+</dl>
+
+<h2 id="soporte">17. Soporte y reembolso</h2>
+<p><b>Soporte:</b> escribe a <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a>. Cuéntanos tu sistema (Windows, Mac o Linux) y qué ha pasado; si puedes, añade una captura.</p>
+<p><b>Reembolso:</b> si Kitclips no funciona en tu equipo, puedes pedir el reembolso en los 14 días siguientes a la compra desde el portal de cliente de Polar. Al reembolsar, la clave se desactiva.</p>
+<p>Las condiciones de uso completas están en la ventana de la licencia («Condiciones de uso»).</p>
+
+<footer>Kitclips · Kitora. Esta guía se actualiza con cada versión.</footer>
+</div>
+<script>
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    var email = q.get("support");
+    var portal = q.get("portal");
+    var el = document.querySelector("[data-support]");
+    if (el && (email || portal)) {
+      el.textContent = "";
+      if (email) {
+        var a = document.createElement("a");
+        a.href = "mailto:" + email;
+        a.textContent = email;
+        el.appendChild(document.createTextNode("escribe a "));
+        el.appendChild(a);
+      }
+      if (portal) {
+        var b = document.createElement("a");
+        b.href = portal;
+        b.target = "_blank";
+        b.rel = "noopener";
+        b.textContent = "portal de cliente";
+        el.appendChild(document.createTextNode(email ? " o entra en tu " : "entra en tu "));
+        el.appendChild(b);
+      }
+    }
+    if (q.get("theme")) document.documentElement.setAttribute("data-theme", q.get("theme"));
+  } catch (e) { /* sin parámetros */ }
+})();
+</script>
+</body>
+</html>
