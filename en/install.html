@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="alternate" hreflang="es" href="https://cristiancriscris00-tech.github.io/kitora/instalar.html">
+<link rel="alternate" hreflang="en" href="https://cristiancriscris00-tech.github.io/kitora/en/install.html">
+<script src="../sitio.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>How to install · Kitora</title><link rel="stylesheet" href="../estilo.css"></head><body>
+<header class="top"><div class="wrap row"><a class="brand" href="../index.html?lang=en"><span>K</span>Kitora</a><a class="lang" data-lang="es" href="../instalar.html" hreflang="es" title="Español">ES</a></div></header>
+<main class="doc">
+<h1>How to install Kitora programs</h1>
+<p class="lead">This works for Kitclips, KitAudio and the Kitora panel. They are new programs and don't carry Microsoft's and Apple's paid signature yet, so the first time your system shows a warning. That's normal: here is how to open them in 1 minute and how to check that your download is the original.</p>
+
+<h2 id="windows">Windows 10 and 11</h2>
+<ol>
+<li>Open the downloaded file (for example <code>Kitclips_1.0.0_x64-setup.exe</code>).</li>
+<li>If the blue <b>"Windows protected your PC"</b> window appears, click <b>More info</b>.</li>
+<li>Click <b>Run anyway</b> and follow the installer.</li>
+<li>If your browser says the file "isn't commonly downloaded", open the downloads list, click the three dots next to the file and choose <b>Keep</b> (in Edge, then <b>Show more → Keep anyway</b>).</li>
+</ol>
+<p class="muted small">Only the first time. After that it opens normally from the Start menu.</p>
+
+<h2 id="mac">Mac (Apple M1–M4 chip and Intel)</h2>
+<p>Pick the right download: Apple menu  → <b>About This Mac</b>. If it says "Chip Apple M…", download the <b>Apple</b> version (<code>aarch64</code>); if it says "Intel processor", the <b>Intel</b> version (<code>x64</code>).</p>
+<ol>
+<li>Open the <code>.dmg</code> and drag the program into the <b>Applications</b> folder.</li>
+<li>Open the program from Applications. A warning will say macOS cannot verify the developer. Click <b>OK</b> or <b>Done</b> (don't move it to the Trash).</li>
+<li>Go to <b>System Settings → Privacy &amp; Security</b>, scroll down to the program's notice and click <b>Open Anyway</b>. Confirm with your password or Touch ID and click <b>Open</b>.</li>
+</ol>
+<p>On macOS 14 or earlier this also works: in Applications, <b>right-click</b> (or Control-click) the program → <b>Open</b> → <b>Open</b>.</p>
+<p><b>If it says it "is damaged and can't be opened"</b> (this sometimes happens on Apple chip Macs), it isn't damaged: it's the "downloaded from the internet" flag. Open the <b>Terminal</b> app, paste this line (change the name for another program) and press Enter. Then open it normally.</p>
+<pre class="cmd"><code>xattr -dr com.apple.quarantine /Applications/Kitclips.app</code></pre>
+
+<h2 id="linux">Linux</h2>
+<ul>
+<li><b>.deb</b> (Ubuntu, Debian, Mint…): open it with your software installer or in a terminal: <code>sudo apt install ./Kitclips_1.0.0_amd64.deb</code></li>
+<li><b>AppImage</b> (any distribution): <code>chmod +x Kitclips_1.0.0_amd64.AppImage</code> and double-click it.</li>
+</ul>
+
+<h2 id="verify">Check that your download is the original</h2>
+<p>Each release publishes a <a href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a> file with the fingerprint of every installer. Compute your file's and compare: if they match, it is exactly the one we published.</p>
+<ul>
+<li><b>Windows</b> (PowerShell): <code>Get-FileHash .\Kitclips_1.0.0_x64-setup.exe</code></li>
+<li><b>Mac</b> (Terminal): <code>shasum -a 256 Kitclips_1.0.0_aarch64.dmg</code></li>
+<li><b>Linux</b>: <code>sha256sum -c SHA256SUMS.txt --ignore-missing</code></li>
+</ul>
+
+<h2 id="activate">Activate your license</h2>
+<ol>
+<li>After buying, Polar emails you your <b>license key</b> (check spam or promotions too). It's also in your <a href="https://polar.sh/kitora/portal">customer portal</a>.</li>
+<li>Open the program, click <b>Free plan · Activate license</b> (top right), paste the key and click <b>Activate</b>. If you have the Kitora panel, you can paste it there once and it unlocks every program it includes.</li>
+<li>The key works on 2 computers at a time. To switch computers, deactivate it on the old one from the same window.</li>
+</ol>
+<p>Something not working? Email us at <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a> with your system and a screenshot and we'll help.</p>
+
+</main>
+<footer><div class="wrap row"><span>© 2026 Kitora</span><nav><a href="../index.html?lang=en">Kitora</a><a href="kitclips.html">Kitclips</a><a href="guide.html">Guide</a><a href="install.html">Install</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy</a><a href="mailto:cristiancriscris00@gmail.com">Contact</a></nav></div></footer></body></html>

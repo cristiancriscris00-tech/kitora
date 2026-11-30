@@ -48,3 +48,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 .top .lang{margin-left:auto}.top nav+.lang{margin-left:0}
 .eula{white-space:pre-wrap;font:inherit;line-height:1.65}
 .sums{font-size:13px;word-break:break-all}
+.doc code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.92em;word-break:break-word}
+.doc pre.cmd{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto}
+.doc pre.cmd code{border:0;padding:0;background:none}
