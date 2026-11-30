@@ -26,18 +26,19 @@
     render();
   };
   var T = {
-    es: { buy: "Comprar", soon: "Próximamente", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único", launch: "Lanzamiento" },
-    en: { buy: "Buy", soon: "Coming soon", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment", launch: "Launch price" }
+    es: { buy: "Comprar", soon: "Próximamente", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto" },
+    en: { buy: "Buy", soon: "Coming soon", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon" }
   };
   var cat = null;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : ""; }
+  function eur(n) { return lang === "en" ? "€" + n : n + " €"; }
   function price(p) {
     if (!p.price) return "";
     var t = T[lang];
     if (p.launch_price && p.launch_price < p.price)
-      return '<div class="price">' + p.launch_price + ' €<s>' + p.price + ' €</s></div><div class="muted small">' + t.pay + " · " + t.launch + "</div>";
-    return '<div class="price">' + p.price + ' €</div><div class="muted small">' + t.pay + "</div>";
+      return '<div class="price">' + eur(p.launch_price) + '<s>' + eur(p.price) + '</s> <span class="offer">' + t.launch + '</span></div><div class="muted small">' + t.pay + "</div>";
+    return '<div class="price">' + eur(p.price) + '</div><div class="muted small">' + t.pay + "</div>";
   }
   function card(p) {
     var t = T[lang];
@@ -45,6 +46,7 @@
     if (p.status === "available") {
       if (safeUrl(p.page)) acts += '<a class="btn ghost" href="' + esc(p.page) + '">' + t.more + "</a>";
       if (safeUrl(p.buy)) acts += '<a class="btn" href="' + esc(p.buy) + '">' + t.buy + "</a>";
+      else if (p.price) acts += '<span class="badge-k">' + t.buysoon + "</span>";
     }
     return '<div class="pcard ' + esc(p.status) + '" data-c="' + esc(p.color || "#333") + '">' +
       '<div class="ico">' + esc(p.icon) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
@@ -75,8 +77,8 @@
         return '<div class="pcard"><div class="ico">' + k.products.map(function (x) { return esc((byId[x] || {}).icon); }).join("") + "</div><h3>" +
           esc(k.name[lang] || k.name.es) + "</h3><p>" + esc(k.tagline[lang] || k.tagline.es) + '</p><div class="alt">' +
           k.products.map(function (x) { return esc((byId[x] || {}).name); }).join(" + ") + "</div>" + price(k) +
-          (sum > pr ? '<div class="save">' + t.save + (sum - pr) + " €</div>" : "") +
-          '<div class="acts">' + (safeUrl(k.buy) ? '<a class="btn" href="' + esc(k.buy) + '">' + t.buy + "</a>" : '<span class="badge-k">' + t.soon + "</span>") + "</div></div>";
+          (sum > pr ? '<div class="save">' + t.save + eur(sum - pr) + "</div>" : "") +
+          '<div class="acts">' + (safeUrl(k.buy) ? '<a class="btn" href="' + esc(k.buy) + '">' + t.buy + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>") + "</div></div>";
       }).join("");
     }
     // Color de cada tarjeta por CSSOM (la CSP no permite atributos style).

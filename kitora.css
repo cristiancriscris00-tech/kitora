@@ -18,3 +18,4 @@
 @media (max-width:860px){.cards,.why{grid-template-columns:1fr}}
 .brand .kgrid i:nth-child(1){background:#ffd23f}.brand .kgrid i:nth-child(2){background:#5ad1ff}.brand .kgrid i:nth-child(3){background:#ff7ab6}.brand .kgrid i:nth-child(4){background:#3ddc84}
 [hidden]{display:none!important}
+.pcard .price .offer,.plan .offer{display:inline-block;vertical-align:middle;font-size:12px;font-weight:700;color:#ffd23f;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px}
