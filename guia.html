@@ -2,67 +2,18 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="alternate" hreflang="es" href="https://cristiancriscris00-tech.github.io/kitora/guia.html">
+<link rel="alternate" hreflang="en" href="https://cristiancriscris00-tech.github.io/kitora/en/guide.html">
+<script src="sitio.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guía de Kitclips</title>
-<style>
-:root {
-  --bg: #ffffff; --fg: #1b1d23; --muted: #5d6270; --line: #e3e5ea; --card: #f6f7f9;
-  --accent: #6a4cf5; --accent-soft: #efebff; --warn: #8a5a00; --warn-bg: #fff6e0;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0e0f13; --fg: #eef0f4; --muted: #a2a7b4; --line: #262a33; --card: #161820;
-    --accent: #9a85ff; --accent-soft: #221d3d; --warn: #ffcf6b; --warn-bg: #2b2310;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0e0f13; --fg: #eef0f4; --muted: #a2a7b4; --line: #262a33; --card: #161820;
-  --accent: #9a85ff; --accent-soft: #221d3d; --warn: #ffcf6b; --warn-bg: #2b2310;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: var(--bg); color: var(--fg);
-  font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
-}
-.wrap { max-width: 860px; margin: 0 auto; padding: 28px 16px 80px; }
-header h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.02em; }
-header p { color: var(--muted); margin: 0 0 18px; }
-nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 18px 0 28px; }
-nav.toc b { display: block; margin-bottom: 6px; }
-nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
-@media (max-width: 620px) { nav.toc ol { columns: 1; } }
-nav.toc a { color: var(--fg); text-decoration: none; }
-nav.toc a:hover { color: var(--accent); }
-h2 { font-size: 22px; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); letter-spacing: -0.01em; }
-h3 { font-size: 17px; margin: 22px 0 6px; }
-a { color: var(--accent); }
-code { background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: 13px; word-break: break-all; }
-pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; }
-pre code { border: 0; padding: 0; background: none; }
-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
-th, td { text-align: left; vertical-align: top; padding: 7px 9px; border-bottom: 1px solid var(--line); }
-th { background: var(--card); }
-.tip, .warn { border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
-.tip { background: var(--accent-soft); }
-.warn { background: var(--warn-bg); color: var(--fg); }
-.warn b { color: var(--warn); }
-.steps { counter-reset: s; list-style: none; padding: 0; }
-.steps > li { counter-increment: s; position: relative; padding: 2px 0 10px 40px; }
-.steps > li::before {
-  content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 14px;
-}
-dl dt { font-weight: 650; margin-top: 12px; }
-dl dd { margin: 2px 0 0; color: var(--fg); }
-.kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; font-size: 13px; background: var(--card); }
-.lock { white-space: nowrap; font-size: 12px; background: var(--warn-bg); color: var(--warn); border-radius: 6px; padding: 1px 6px; }
-footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px solid var(--line); padding-top: 14px; }
-</style>
+<link rel="stylesheet" href="guia.css">
 </head>
 <body>
 <div class="wrap">
-<p><a href="index.html">← Volver a Kitclips</a></p>
+<p class="back"><a href="index.html">← Volver a Kitclips</a><a class="lang" data-lang="en" href="en/guide.html" hreflang="en">EN</a></p>
 <header>
   <h1>Guía de Kitclips</h1>
   <p>Todo lo que necesitas para convertir tus vídeos largos en clips cortos listos para TikTok, Reels y Shorts.</p>
@@ -242,7 +193,7 @@ footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px
 <h2 id="ajustes">12. Ajustes: B-roll</h2>
 <p>En <b>⚙ Ajustes → B-roll</b>:</p>
 <ul>
-  <li><b>Claves de Pexels y Pixabay</b>: Kitclips ya trae unas incluidas. Si un día dejan de ir, crea tu clave gratis en <a href="https://www.pexels.com/api/" target="_blank" rel="noopener">pexels.com/api</a> o <a href="https://pixabay.com/api/docs/" target="_blank" rel="noopener">pixabay.com/api/docs</a> y pégala aquí.</li>
+  <li><b>Claves de Pexels y Pixabay</b>: Kitclips ya trae unas incluidas. Si un día dejan de ir, crea tu clave gratis en <a href="https://www.pexels.com/api/" target="_blank" rel="noopener noreferrer">pexels.com/api</a> o <a href="https://pixabay.com/api/docs/" target="_blank" rel="noopener noreferrer">pixabay.com/api/docs</a> y pégala aquí.</li>
   <li><b>Tu carpeta de B-roll</b>: si eliges una carpeta con tus propios vídeos o fotos, Kitclips usa primero los que tengan un nombre relacionado con lo que se dice (por ejemplo, <code>playa.mp4</code> cuando se habla de la playa).</li>
 </ul>
 
@@ -272,7 +223,7 @@ footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px
   <dt>¿Mis vídeos se suben a algún sitio?</dt>
   <dd>No. Se procesan en tu ordenador. Solo se conecta a internet para lo que tú pidas: descargar un enlace, la licencia, el B-roll, las voces de doblaje o publicar en tus redes.</dd>
   <dt>¿Por qué Windows o el Mac avisan al instalarlo? ¿Es seguro?</dt>
-  <dd>Avisan con cualquier programa que no compra un certificado de Microsoft o de Apple, no porque haya un problema. Descarga Kitclips solo desde la web oficial (cristiancriscris00-tech.github.io/kitora) y sigue los pasos de <a href="#instalar">Instalar</a>. Kitclips no envía tus vídeos a ningún sitio, guarda tus claves cifradas y solo descarga sus componentes desde fuentes oficiales comprobando que no han sido modificados.</dd>
+  <dd>Avisan con cualquier programa que no compra un certificado de Microsoft o de Apple, no porque haya un problema. Descarga Kitclips solo desde la web oficial (cristiancriscris00-tech.github.io/kitora) y sigue los pasos de <a href="#instalar">Instalar</a>. También puedes comprobar que el archivo es el original con las sumas SHA-256 publicadas en la web. Kitclips no envía tus vídeos a ningún sitio, guarda tus claves cifradas y solo descarga sus componentes desde fuentes oficiales comprobando que no han sido modificados.</dd>
   <dt>¿Hay que pagar cada mes?</dt>
   <dd>No. Es un pago único, con todas las funciones y actualizaciones.</dd>
   <dt>¿Funciona sin tarjeta gráfica?</dt>
@@ -282,7 +233,7 @@ footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px
   <dt>¿Puedo usar vídeos de otras personas?</dt>
   <dd>Solo si tienes derecho a usarlos. Tú eres responsable del contenido que creas y publicas.</dd>
   <dt>¿En qué idiomas funciona?</dt>
-  <dd>Transcribe más de 90 idiomas, incluidos español, inglés, portugués, francés, italiano y alemán. La interfaz está en español.</dd>
+  <dd>Transcribe más de 90 idiomas, incluidos español, inglés, portugués, francés, italiano y alemán. La interfaz está en español y en inglés (botón ES · EN, arriba).</dd>
   <dt>¿Cómo me entero de las actualizaciones?</dt>
   <dd>Kitclips te avisa al abrirlo cuando hay una versión nueva. También puedes descargarla en cualquier momento desde el portal de cliente de Polar, con el enlace de tu email de compra. Al instalar la nueva versión encima, se conservan tu licencia, tus ajustes y tus proyectos.</dd>
 </dl>
@@ -312,41 +263,11 @@ footer { color: var(--muted); font-size: 13px; margin-top: 50px; border-top: 1px
 </dl>
 
 <h2 id="soporte">17. Soporte y reembolso</h2>
-<p><b>Soporte:</b> escribe a <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a>. Cuéntanos tu sistema (Windows, Mac o Linux) y qué ha pasado; si puedes, añade una captura.</p>
+<p><b>Soporte:</b> escribe a <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a> o entra en tu <a href="https://polar.sh/kitora/portal" target="_blank" rel="noopener noreferrer">portal de cliente de Polar</a>. Cuéntanos tu sistema (Windows, Mac o Linux) y qué ha pasado; si puedes, añade una captura.</p>
 <p><b>Reembolso:</b> si Kitclips no funciona en tu equipo, puedes pedir el reembolso en los 14 días siguientes a la compra desde el portal de cliente de Polar. Al reembolsar, la clave se desactiva.</p>
-<p>Las condiciones de uso completas están en la ventana de la licencia («Condiciones de uso»).</p>
+<p>Las condiciones de uso completas están en la ventana de la licencia y en <a href="condiciones.html">condiciones de uso</a>.</p>
 
 <footer>Kitclips · Kitora. Esta guía se actualiza con cada versión.</footer>
 </div>
-<script>
-(function () {
-  try {
-    var q = new URLSearchParams(location.search);
-    var email = q.get("support");
-    var portal = q.get("portal");
-    var el = document.querySelector("[data-support]");
-    if (el && (email || portal)) {
-      el.textContent = "";
-      if (email) {
-        var a = document.createElement("a");
-        a.href = "mailto:" + email;
-        a.textContent = email;
-        el.appendChild(document.createTextNode("escribe a "));
-        el.appendChild(a);
-      }
-      if (portal) {
-        var b = document.createElement("a");
-        b.href = portal;
-        b.target = "_blank";
-        b.rel = "noopener";
-        b.textContent = "portal de cliente";
-        el.appendChild(document.createTextNode(email ? " o entra en tu " : "entra en tu "));
-        el.appendChild(b);
-      }
-    }
-    if (q.get("theme")) document.documentElement.setAttribute("data-theme", q.get("theme"));
-  } catch (e) { /* sin parámetros */ }
-})();
-</script>
 </body>
 </html>

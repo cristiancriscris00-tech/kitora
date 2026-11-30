@@ -1,7 +1,12 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-en="en/">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="alternate" hreflang="es" href="https://cristiancriscris00-tech.github.io/kitora/">
+<link rel="alternate" hreflang="en" href="https://cristiancriscris00-tech.github.io/kitora/en/">
+<script src="sitio.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kitclips · De un vídeo largo a clips virales</title>
 <meta name="description" content="Kitclips convierte tus vídeos largos en clips cortos para TikTok, Reels y Shorts, con subtítulos animados, emojis, zoom y B-roll. Se ejecuta en tu ordenador. Pago único, sin cuotas.">
@@ -21,6 +26,7 @@
       <a href="#descargar">Descargar</a>
       <a href="guia.html">Guía</a>
     </nav>
+    <a class="lang" data-lang="en" href="en/" hreflang="en" title="English">EN</a>
     <a class="btn small" data-buy href="https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq">Comprar</a>
   </div>
 </header>
@@ -130,6 +136,7 @@
       <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/latest/download/Kitclips_1.0.0_amd64.AppImage"><b>Linux AppImage</b><span>Cualquier distribución</span></a>
     </div>
     <p class="muted small">¿Cuál es mi Mac? Menú  → «Acerca de este Mac». En Mac, la primera vez ábrelo con clic derecho → «Abrir». En Windows, si sale «Windows protegió su PC», pulsa «Más información» → «Ejecutar de todas formas». Todos los pasos están en la <a href="guia.html#instalar">guía</a>.</p>
+    <p class="muted small">Para comprobar que tu descarga es la original, compara su huella SHA-256 con la del archivo <a href="https://github.com/cristiancriscris00-tech/kitora/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> (en Windows: <code>certutil -hashfile archivo SHA256</code>; en Mac y Linux: <code>shasum -a 256 archivo</code>).</p>
 
     <h3 id="requisitos">Requisitos</h3>
     <table>
@@ -149,11 +156,11 @@
   <div class="wrap">
     <h2>Preguntas frecuentes</h2>
     <details><summary>¿Mis vídeos se suben a algún sitio?</summary><p>No. Kitclips trabaja en tu ordenador. Solo usa internet para lo que tú pidas: descargar un enlace, activar la licencia, el B-roll o las voces de doblaje.</p></details>
-    <details><summary>¿Es seguro? ¿Por qué Windows o el Mac avisan?</summary><p>Avisan con cualquier programa que no paga un certificado a Microsoft o Apple, no porque haya un problema. Descarga Kitclips solo desde esta web. No envía tus vídeos a ningún sitio, guarda tus claves cifradas y comprueba que lo que descarga no ha sido modificado.</p></details>
+    <details><summary>¿Es seguro? ¿Por qué Windows o el Mac avisan?</summary><p>Avisan con cualquier programa que no paga un certificado a Microsoft o Apple, no porque haya un problema. Descarga Kitclips solo desde esta web y, si quieres, comprueba su huella SHA-256. No envía tus vídeos a ningún sitio, guarda tus claves cifradas y comprueba que lo que descarga no ha sido modificado.</p></details>
     <details><summary>¿Hay que pagar cada mes?</summary><p>No. Es un pago único con todas las funciones y actualizaciones incluidas.</p></details>
     <details><summary>¿En cuántos ordenadores puedo usarlo?</summary><p>En 2 a la vez, de cualquier sistema. Puedes cambiar de equipo cuando quieras desactivándolo en el antiguo.</p></details>
     <details><summary>¿Necesito una tarjeta gráfica?</summary><p>No. Con una NVIDIA va más rápido, pero funciona en cualquier ordenador que cumpla los requisitos.</p></details>
-    <details><summary>¿Qué idiomas entiende?</summary><p>Transcribe más de 90 idiomas, entre ellos español, inglés, portugués, francés, italiano y alemán. El programa está en español.</p></details>
+    <details><summary>¿Qué idiomas entiende?</summary><p>Transcribe más de 90 idiomas, entre ellos español, inglés, portugués, francés, italiano y alemán. El programa está en español y en inglés.</p></details>
     <details><summary>¿Y si no me funciona?</summary><p>Si Kitclips no funciona en tu equipo, te devolvemos el dinero en los 14 días siguientes a la compra.</p></details>
   </div>
 </section>
@@ -177,10 +184,5 @@
     </nav>
   </div>
 </footer>
-<script>
-// Enlace de compra: se cambia aquí cuando esté el enlace de pago de Polar.
-var BUY_URL = "https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq";
-document.querySelectorAll("[data-buy]").forEach(function (a) { a.href = BUY_URL; });
-</script>
 </body>
 </html>

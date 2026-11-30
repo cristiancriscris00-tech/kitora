@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="alternate" hreflang="es" href="https://cristiancriscris00-tech.github.io/kitora/guia.html">
+<link rel="alternate" hreflang="en" href="https://cristiancriscris00-tech.github.io/kitora/en/guide.html">
+<script src="../sitio.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitclips guide</title>
+<link rel="stylesheet" href="../guia.css">
+</head>
+<body>
+<body>
+<div class="wrap">
+<p class="back"><a href="./">← Back to Kitclips</a><a class="lang" data-lang="es" href="../guia.html" hreflang="es">ES</a></p>
+<header>
+  <h1>Kitclips guide</h1>
+  <p>Everything you need to turn your long videos into short clips ready for TikTok, Reels and Shorts.</p>
+</header>
+
+<nav class="toc">
+  <b>Contents</b>
+  <ol>
+    <li><a href="#que-es">What Kitclips is</a></li>
+    <li><a href="#requisitos">Computer requirements</a></li>
+    <li><a href="#instalar">Install</a></li>
+    <li><a href="#licencia">Activate the license</a></li>
+    <li><a href="#primer-clip">Your first clip in 5 steps</a></li>
+    <li><a href="#opciones">Options when creating clips</a></li>
+    <li><a href="#funciones">Automatic features</a></li>
+    <li><a href="#proyecto">The project screen</a></li>
+    <li><a href="#editor">Editing a clip</a></li>
+    <li><a href="#marca">Brand kit</a></li>
+    <li><a href="#carpeta">Watch folder and audio</a></li>
+    <li><a href="#ajustes">Settings: B-roll</a></li>
+    <li><a href="#redes">Publishing to social (advanced)</a></li>
+    <li><a href="#planes">Free plan and Kitclips full</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#problemas">Common problems</a></li>
+    <li><a href="#soporte">Support and refunds</a></li>
+  </ol>
+</nav>
+
+<h2 id="que-es">1. What Kitclips is</h2>
+<p>Kitclips is a desktop app that analyzes a long video (a podcast, a stream, a tutorial, an interview…), finds the best moments and turns them into vertical clips with animated subtitles, emojis, zoom, B-roll and effects. Everything happens <b>on your computer</b>: your videos are never uploaded to any server.</p>
+<p>You pay once and it's yours forever, with every feature and update included. No subscription.</p>
+
+<h2 id="requisitos">2. Computer requirements</h2>
+<table>
+  <tr><th></th><th>Minimum</th><th>Recommended</th></tr>
+  <tr><td>System</td><td>64-bit Windows 10/11 · macOS 13 or later (Apple chip or Intel) · 64-bit Linux (Ubuntu 22.04, Debian 12 or later)</td><td>The same, up to date</td></tr>
+  <tr><td>Processor</td><td>4-core 64-bit (Intel or AMD from 2015 onwards)</td><td>8 cores or more, or a Mac with an M1, M2, M3 or M4 chip</td></tr>
+  <tr><td>RAM</td><td>8 GB</td><td>16 GB</td></tr>
+  <tr><td>Graphics card</td><td>Not needed</td><td>NVIDIA with 4 GB or more (transcribes 5 to 10 times faster)</td></tr>
+  <tr><td>Disk</td><td>3 GB free, plus about twice the size of the video</td><td>SSD with 20 GB free</td></tr>
+  <tr><td>Internet</td><td colspan="2">To activate the license, paste links, and download voices, languages or B-roll the first time. Everything else works offline.</td></tr>
+</table>
+<p><b>How long it takes</b> on a regular 4-core laptop without a graphics card: a 1-hour video is analyzed in about 20 minutes, and each clip takes about 30 seconds to create. With an NVIDIA card the analysis drops to 2-4 minutes.</p>
+<p>There are two Mac downloads: one for Macs with an Apple chip (M1, M2, M3, M4) and one for Macs with an Intel processor. To find out which one you have:  menu → <b>About This Mac</b>.</p>
+
+<h2 id="instalar">3. Install</h2>
+<h3>Windows</h3>
+<ol class="steps">
+  <li>Open the <code>Kitclips_…_x64-setup.exe</code> file.</li>
+  <li>If Windows shows «Windows protected your PC», click <b>More info</b> and then <b>Run anyway</b>. It appears because the app is new; it is not a virus.</li>
+  <li>Follow the installer and open Kitclips from the Start menu.</li>
+</ol>
+<h3>Mac</h3>
+<ol class="steps">
+  <li>Open the <code>.dmg</code> file and drag <b>Kitclips</b> into the <b>Applications</b> folder.</li>
+  <li>The first time, in Applications, <b>right-click</b> (or <span class="kbd">Control</span>-click) Kitclips and choose <b>Open</b>. In the warning, click <b>Open</b> again. From then on it opens normally.</li>
+  <li>If macOS says it «is damaged» or won't let you open it: go to <b>System Settings → Privacy &amp; Security</b>, scroll down to the Kitclips message and click <b>Open Anyway</b>.</li>
+  <li>If it still won't open, open the <b>Terminal</b> app, paste this line and press Enter:
+    <pre><code>xattr -dr com.apple.quarantine /Applications/Kitclips.app</code></pre>
+  </li>
+</ol>
+<h3>Linux</h3>
+<ol class="steps">
+  <li>With the <code>.deb</code> (Ubuntu, Debian, Mint…): open it with your software installer, or in a terminal:
+    <pre><code>sudo apt install ./Kitclips_*_amd64.deb</code></pre>
+  </li>
+  <li>With the <code>.AppImage</code> (any distribution): make it executable and open it:
+    <pre><code>chmod +x Kitclips_*.AppImage && ./Kitclips_*.AppImage</code></pre>
+  </li>
+</ol>
+<div class="tip">The first time you analyze a video, Kitclips downloads the transcription model (about 500 MB). After that it no longer needs internet for that.</div>
+
+<h2 id="licencia">4. Activate the license</h2>
+<ol class="steps">
+  <li>After buying, you'll get an email from Polar (the store) with your <b>license key</b>. You also have it in the Polar customer portal, linked in that email.</li>
+  <li>In Kitclips, click the plan button at the top right («Free plan»), or any <span class="lock">🔒 Paid</span> label.</li>
+  <li>Paste the key and click <b>Activate</b>. Everything unlocks right away.</li>
+</ol>
+<dl>
+  <dt>How many computers can I use it on?</dt>
+  <dd>On 2 computers at a time, on any system (for example, a Windows PC and a Mac).</dd>
+  <dt>I changed computers</dt>
+  <dd>On the old computer, open the license and click <b>Deactivate on this computer</b>. If you no longer have the old computer, go to the Polar customer portal (link in your purchase email) and remove that computer from your key, or contact support and we'll free it.</dd>
+  <dt>Do I always need internet?</dt>
+  <dd>No. Kitclips checks the license every few days when there's a connection, and keeps working for up to 14 days in a row offline.</dd>
+</dl>
+<div class="warn"><b>Important:</b> the key is personal. Sharing or reselling it goes against the terms of use and may get it deactivated.</div>
+
+<h2 id="primer-clip">5. Your first clip in 5 steps</h2>
+<ol class="steps">
+  <li><b>Choose the video.</b> Click to pick a file from your computer (video or audio), drag it into the window, or paste a YouTube, Twitch, Vimeo, TikTok… link.</li>
+  <li><b>Adjust the basics</b> (optional): length of each clip, how many clips you want, language, format (vertical 9:16, square, horizontal) and subtitle style. If you don't touch anything, Kitclips uses values that work well.</li>
+  <li>Click <b>Create clips</b>. You'll see the progress: download, transcribe, find the best moments and create each clip. Clips are saved in the <code>Videos/Kitclips</code> folder of your user, one folder per project.</li>
+  <li><b>Review the clips.</b> Each one has a virality score (hover over it to see why), plus a suggested title and hashtags.</li>
+  <li><b>Tweak and download.</b> Click <b>Edit</b> to change the start or end, the subtitles or the style; or use the MP4 file as is: click <b>Open folder</b> to see it.</li>
+</ol>
+<div class="tip">Tip: at the top you have <b>presets</b> («Fast viral», «Podcasts and interviews», «Tutorial», «Sports and gaming», «Minimal») that set everything in one click. You can also save your own presets.</div>
+
+<h2 id="opciones">6. Options when creating clips</h2>
+<table>
+  <tr><th>Option</th><th>What it's for</th></tr>
+  <tr><td>What moments are you looking for?</td><td>Describe in your own words what you want (for example «when they talk about money» or «the funniest moments») and Kitclips prioritizes those moments.</td></tr>
+  <tr><td>Length of each clip</td><td>From under 30 seconds up to 3 minutes, or custom.</td></tr>
+  <tr><td>Clips</td><td>The maximum number of clips you want.</td></tr>
+  <tr><td>Video language</td><td>The language spoken. «Detect» finds it automatically.</td></tr>
+  <tr><td>Format</td><td>Vertical 9:16 (TikTok, Reels, Shorts), square 1:1, 4:5 or horizontal 16:9.</td></tr>
+  <tr><td>Framing</td><td>How the video is cropped: follow the speaker's face, split screen for two people, webcam + gameplay, action, fit with borders… «Automatic» picks the best one for each clip.</td></tr>
+  <tr><td>Only one section</td><td>Analyzes only part of the video (for example, from 10:00 to 25:00).</td></tr>
+  <tr><td>Vocabulary</td><td>Names, brands or unusual words so the subtitles spell them right.</td></tr>
+  <tr><td>Subtitle style</td><td>Animated subtitle templates: word by word, highlight, karaoke… with their font, color and position.</td></tr>
+</table>
+
+<h2 id="funciones">7. Automatic features</h2>
+<p>You turn them on or off on the home screen, before creating the clips. You can change them later clip by clip in the editor.</p>
+<table>
+  <tr><th>Feature</th><th>What it does</th></tr>
+  <tr><td>Hook title at the start</td><td>Puts a catchy title in the first seconds.</td></tr>
+  <tr><td>Animated hook</td><td>Animates the opening to grab attention.</td></tr>
+  <tr><td>Remove filler words and pauses</td><td>Cuts the «uh», «um» and long silences. You choose how much pause to keep.</td></tr>
+  <tr><td>Remove repeated takes</td><td>If you repeat a sentence, the last one is kept.</td></tr>
+  <tr><td>Automatic emojis</td><td>Adds emojis that match what is said.</td></tr>
+  <tr><td>Numbers on screen</td><td>When a number is said («3 million», «50 %»), it appears big on screen.</td></tr>
+  <tr><td>Zoom on key phrases</td><td>Zooms in on the important moments.</td></tr>
+  <tr><td>Transition on cuts</td><td>A zoom or soft flash where something was cut.</td></tr>
+  <tr><td>Automatic B-roll</td><td>Inserts stock footage that illustrates what is said (from Pexels, Pixabay or your own folder).</td></tr>
+  <tr><td>Progress bar</td><td>A bar that moves during the clip so people watch it to the end.</td></tr>
+  <tr><td>Bleep swear words</td><td>Covers swear words with a beep.</td></tr>
+  <tr><td>Enhance the voice audio</td><td>Reduces noise and evens out the volume.</td></tr>
+  <tr><td>Sound effects</td><td>Subtle sounds on zooms, emojis and transitions.</td></tr>
+  <tr><td>Background music</td><td>Adds soft music under the voice.</td></tr>
+  <tr><td>Translate subtitles</td><td>Puts the subtitles in another language.</td></tr>
+  <tr><td>AI voice dubbing</td><td>Translates and dubs the voice into another language with a synthetic voice, keeping the original audio very low in the background. The voice is downloaded the first time.</td></tr>
+  <tr><td>The video already has subtitles</td><td>If your video already has burned-in subtitles, ours are moved so they don't cover them.</td></tr>
+</table>
+
+<h2 id="proyecto">8. The project screen</h2>
+<p>When the clips are done you'll see them all together, sorted by score. With each clip you can:</p>
+<ul>
+  <li><b>Edit</b>: opens the clip editor.</li>
+  <li><b>Copy title</b>: copies the title and hashtags to paste when you upload the video.</li>
+  <li><b>Export for editing</b>: SRT subtitles and an XML for Premiere, DaVinci Resolve or Final Cut.</li>
+  <li><b>Create thumbnail</b>: a thumbnail with the best frame and the title.</li>
+</ul>
+<p>And for the whole project:</p>
+<ul>
+  <li><b>Open folder</b>: see the MP4 files on your computer.</li>
+  <li><b>Merge clips</b>: pick several clips and their order, and one video with all of them is created.</li>
+  <li><b>Export all</b>: a ZIP with all the clips and a text with titles, descriptions and hashtags.</li>
+  <li><b>Transcript</b>: download the full text of the video as TXT, SRT or VTT.</li>
+</ul>
+<p>Recent projects appear on the home screen so you can come back to them whenever you want.</p>
+
+<h2 id="editor">9. Editing a clip</h2>
+<dl>
+  <dt>Timeline</dt>
+  <dd>Drag the edges to change where the clip starts and ends. You can mark sections to remove from the middle. The fine-tune buttons move the cut by tenths of a second.</dd>
+  <dt>Extend context</dt>
+  <dd>«+ previous sentence», «Snap to full sentences» and «+ next sentence» so the clip doesn't start or end mid-sentence.</dd>
+  <dt>Subtitles</dt>
+  <dd>Fix any word, change the template, font, size, color and position.</dd>
+  <dt>On-screen text</dt>
+  <dd>Add your own texts (top, center or bottom) for as long as you want.</dd>
+  <dt>Format and framing</dt>
+  <dd>Switch between vertical, square or horizontal and the framing: follow the speaker's face, split screen for two people, webcam + gameplay, fit with borders… By default Kitclips picks the best one for each clip.</dd>
+  <dt>B-roll, dubbing, emojis, zoom, music…</dt>
+  <dd>Turn each effect on or off just for this clip.</dd>
+</dl>
+<p>Click <b>Save and render again</b> and the clip is regenerated with the changes in a few seconds.</p>
+
+<h2 id="marca">10. Brand kit</h2>
+<p>In <b>Brand kit</b> (at the top) you save your logo (and where it goes), an intro with your logo and a text at the start of each clip, and an outro with a call to follow you at the end. They apply to every clip at once so they always have your style.</p>
+
+<h2 id="carpeta">11. Watch folder and audio</h2>
+<p><b>Watch folder</b>: choose a folder and Kitclips will automatically create clips from each new video you drop into it, with your current settings. Ideal if you record often.</p>
+<p><b>Audio only</b>: if you choose an audio file (MP3, WAV, M4A…), Kitclips creates a video with an animated waveform and subtitles (an audiogram), perfect for podcasts without video.</p>
+
+<h2 id="ajustes">12. Settings: B-roll</h2>
+<p>In <b>⚙ Settings → B-roll</b>:</p>
+<ul>
+  <li><b>Pexels and Pixabay keys</b>: Kitclips already includes some. If they ever stop working, create your free key at <a href="https://www.pexels.com/api/" target="_blank" rel="noopener noreferrer">pexels.com/api</a> or <a href="https://pixabay.com/api/docs/" target="_blank" rel="noopener noreferrer">pixabay.com/api/docs</a> and paste it here.</li>
+  <li><b>Your B-roll folder</b>: if you choose a folder with your own videos or photos, Kitclips first uses the ones whose name relates to what is said (for example, <code>beach.mp4</code> when the beach is mentioned).</li>
+</ul>
+
+<h2 id="redes">13. Publishing to social (advanced)</h2>
+<p>The usual way is to download the clip and upload it yourself from the TikTok, Instagram or YouTube app, copying the text with the <b>Copy title</b> button.</p>
+<p>If you want Kitclips to publish or <b>schedule</b> the clips for you, you can connect your accounts with your own developer keys (they're free). Go to <b>⚙ Settings → Publish to social (advanced)</b>: each network has its step-by-step guide there. Once you save your keys, the <b>Publish</b>, <b>Schedule all</b> and <b>Posts</b> (with the calendar) buttons appear.</p>
+<table>
+  <tr><th>Network</th><th>What you need</th><th>Limits</th></tr>
+  <tr><td>YouTube</td><td>A free Google Cloud project with «YouTube Data API v3» and a «Desktop app» client ID.</td><td>About 6 videos a day per project. Google warns that the app «isn't verified»: that's normal, because it's yours.</td></tr>
+  <tr><td>TikTok</td><td>An app in TikTok for Developers (Desktop) with Login Kit and Content Posting API, in Sandbox mode with your account as a test user.</td><td>Without TikTok's audit, videos are posted as <b>private</b>; then you make them public from the TikTok app.</td></tr>
+  <tr><td>Instagram</td><td>A professional account (business or creator) and an app in Meta for Developers with the Instagram API.</td><td>50 posts a day. When connecting, the browser ends on a page that doesn't load: copy that address and paste it into Kitclips.</td></tr>
+</table>
+<p>Your keys and sessions are stored only on your computer. Videos are uploaded straight from your computer to each network.</p>
+
+<h2 id="planes">14. Free plan and Kitclips full</h2>
+<table>
+  <tr><th></th><th>Free plan</th><th>Kitclips full (one-time payment)</th></tr>
+  <tr><td>Clips per video</td><td>3</td><td>Unlimited</td></tr>
+  <tr><td>Watermark</td><td>Yes</td><td>No</td></tr>
+  <tr><td>Features marked <span class="lock">🔒 Paid</span></td><td>Visible, but locked</td><td>All unlocked</td></tr>
+  <tr><td>Updates</td><td>Yes</td><td>All included</td></tr>
+  <tr><td>Computers</td><td>As many as you want</td><td>2 at a time, on any system</td></tr>
+</table>
+
+<h2 id="faq">15. FAQ</h2>
+<dl>
+  <dt>Are my videos uploaded anywhere?</dt>
+  <dd>No. They're processed on your computer. It only connects to the internet for what you ask for: downloading a link, the license, B-roll, dubbing voices or publishing to your accounts.</dd>
+  <dt>Why does Windows or the Mac show a warning when installing it? Is it safe?</dt>
+  <dd>They warn about any app that doesn't buy a certificate from Microsoft or Apple, not because there's a problem. Download Kitclips only from the official website (cristiancriscris00-tech.github.io/kitora) and follow the steps in <a href="#instalar">Install</a>. You can also check that the file is the original with the SHA-256 checksums published on the website. Kitclips doesn't send your videos anywhere, stores your keys encrypted and only downloads its components from official sources, checking they haven't been modified.</dd>
+  <dt>Do I have to pay every month?</dt>
+  <dd>No. It's a one-time payment, with every feature and update.</dd>
+  <dt>Does it work without a graphics card?</dt>
+  <dd>Yes. It's faster with an NVIDIA card, but it's not needed.</dd>
+  <dt>Which videos does it accept?</dt>
+  <dd>Almost any: MP4, MOV, MKV, WEBM, AVI… and MP3, WAV, M4A audio. Also links from YouTube, Twitch, Vimeo, TikTok, X and many more sites.</dd>
+  <dt>Can I use other people's videos?</dt>
+  <dd>Only if you have the right to use them. You are responsible for the content you create and publish.</dd>
+  <dt>Which languages does it work in?</dt>
+  <dd>It transcribes more than 90 languages, including English, Spanish, Portuguese, French, Italian and German. The interface is in English and Spanish (ES · EN button at the top).</dd>
+  <dt>How do I find out about updates?</dt>
+  <dd>Kitclips tells you when you open it if there's a new version. You can also download it at any time from the Polar customer portal, with the link in your purchase email. Installing the new version over the old one keeps your license, settings and projects.</dd>
+</dl>
+
+<h2 id="problemas">16. Common problems</h2>
+<dl>
+  <dt>«The engine is not responding» or the app keeps loading</dt>
+  <dd>Close Kitclips and open it again. If nothing changes, restart the computer. Some antivirus programs block the engine the first time: add Kitclips to the exceptions.</dd>
+  <dt>It stays on «Transcribing» for a long time</dt>
+  <dd>It's the slowest part: on a computer without a graphics card, a 1-hour video takes about 20 minutes. To go faster, analyze only the section you care about with «Only one section».</dd>
+  <dt>A link won't download</dt>
+  <dd>Check your connection and that the video is public. If the site protects it, download it yourself and choose the file.</dd>
+  <dt>«No space» or creating the clips fails</dt>
+  <dd>Free up disk space: Kitclips needs about twice the size of the video while it works.</dd>
+  <dt>The license says it's already on 2 computers</dt>
+  <dd>Deactivate it on one of them (in the license window) or contact support.</dd>
+  <dt>The license went back to the free plan</dt>
+  <dd>That happens after more than 14 days offline: connect to the internet and open the license window. If the problem continues, contact support.</dd>
+  <dt>On Mac it says the app «is damaged»</dt>
+  <dd>It isn't: it's macOS's warning for apps that aren't from the App Store. Follow the steps in <a href="#instalar">Install → Mac</a>.</dd>
+  <dt>On Windows it says «Windows protected your PC»</dt>
+  <dd>Click «More info» → «Run anyway».</dd>
+  <dt>The subtitles have mistakes</dt>
+  <dd>Set the video language instead of «Detect» and add unusual names under «Vocabulary». You can always fix words in the editor.</dd>
+  <dt>Dubbing or B-roll doesn't show up</dt>
+  <dd>The first time they need internet to download the voice or find videos. If there was no connection, the clip is still created and you get a notice below it.</dd>
+</dl>
+
+<h2 id="soporte">17. Support and refunds</h2>
+<p><b>Support:</b> email <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a> or go to your <a href="https://polar.sh/kitora/portal" target="_blank" rel="noopener noreferrer">Polar customer portal</a>. Tell us your system (Windows, Mac or Linux) and what happened; if you can, add a screenshot.</p>
+<p><b>Refund:</b> if Kitclips doesn't work on your computer, you can request a refund within 14 days of purchase from the Polar customer portal. When refunded, the key is deactivated.</p>
+<p>The full terms of use are in the license window and on the <a href="terms.html">terms of use</a> page.</p>
+
+<footer>Kitclips · Kitora. This guide is updated with every version.</footer>
+</div>
+</body>
+</html>
