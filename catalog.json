@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 3,
+  "seq": 4,
   "issued": "2026-11-30",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -96,8 +96,8 @@
         "en": "Studio voice, mastering, transcription and dubbing"
       },
       "replaces": "Adobe Podcast, Auphonic",
-      "price": 49,
-      "launch_price": 39,
+      "price": 39,
+      "launch_price": 29,
       "buy": "",
       "download": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#descargar",
       "benefits": [],
