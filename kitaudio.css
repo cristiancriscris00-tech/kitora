@@ -1,0 +1,5 @@
+/* KitAudio: colores propios (se suma a estilo.css y kitora.css) */
+:root{--accent:#5ad1ff}
+.hero{background:radial-gradient(900px 500px at 80% 30%,#123a52 0%,transparent 60%)}
+.btn{color:#04121a}
+.shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
