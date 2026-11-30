@@ -1,0 +1,213 @@
+{
+  "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
+  "v": 1,
+  "seq": 3,
+  "issued": "2026-11-30",
+  "currency": "EUR",
+  "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
+  "web": "https://cristiancriscris00-tech.github.io/kitora/",
+  "portal": "https://polar.sh/kitora/portal",
+  "support_email": "cristiancriscris00@gmail.com",
+  "sections": [
+    {
+      "id": "creadores",
+      "name": {
+        "es": "Creadores",
+        "en": "Creators"
+      },
+      "desc": {
+        "es": "Vídeo y audio para redes, podcasts y directos.",
+        "en": "Video and audio for social media, podcasts and streams."
+      }
+    },
+    {
+      "id": "imagen",
+      "name": {
+        "es": "Imagen",
+        "en": "Image"
+      },
+      "desc": {
+        "es": "Fotos de producto, fondos y restauración.",
+        "en": "Product photos, backgrounds and restoration."
+      }
+    },
+    {
+      "id": "oficina",
+      "name": {
+        "es": "Oficina",
+        "en": "Office"
+      },
+      "desc": {
+        "es": "PDF, documentos y facturas.",
+        "en": "PDF, documents and invoices."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "kitclips",
+      "name": "Kitclips",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "🎬",
+      "color": "#ffd23f",
+      "tagline": {
+        "es": "Clips verticales con IA desde vídeos largos",
+        "en": "AI vertical clips from long videos"
+      },
+      "replaces": "OpusClip, Vizard, Klap",
+      "price": 79,
+      "launch_price": 69,
+      "buy": "https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitclips.html#descargar",
+      "benefits": [],
+      "legacy_any_key": true,
+      "launch": {
+        "linux": [
+          "kitclips"
+        ],
+        "windows": [
+          "Kitclips\\Kitclips.exe"
+        ],
+        "macos": [
+          "Kitclips.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitclips.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64-setup.exe",
+        "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_aarch64.dmg",
+        "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64.dmg",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.AppImage"
+      }
+    },
+    {
+      "id": "kitaudio",
+      "name": "KitAudio",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "🎙️",
+      "color": "#5ad1ff",
+      "tagline": {
+        "es": "Voz de estudio, masterización, transcripción y doblaje",
+        "en": "Studio voice, mastering, transcription and dubbing"
+      },
+      "replaces": "Adobe Podcast, Auphonic",
+      "price": 49,
+      "launch_price": 39,
+      "buy": "",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#descargar",
+      "benefits": [],
+      "launch": {
+        "linux": [
+          "kitaudio"
+        ],
+        "windows": [
+          "KitAudio\\KitAudio.exe"
+        ],
+        "macos": [
+          "KitAudio.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_x64-setup.exe",
+        "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_aarch64.dmg",
+        "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_x64.dmg",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.AppImage"
+      }
+    },
+    {
+      "id": "kitphoto",
+      "name": "KitPhoto",
+      "section": "imagen",
+      "status": "soon",
+      "icon": "🖼️",
+      "color": "#ff7ab6",
+      "tagline": {
+        "es": "Quitar fondos y fotos de producto con IA",
+        "en": "AI background removal and product photos"
+      },
+      "replaces": "PhotoRoom, Pixelcut",
+      "benefits": []
+    },
+    {
+      "id": "kitrestore",
+      "name": "KitRestore",
+      "section": "imagen",
+      "status": "soon",
+      "icon": "✨",
+      "color": "#9b8cff",
+      "tagline": {
+        "es": "Restaurar fotos y vídeos, más resolución y nitidez",
+        "en": "Restore photos and videos, upscale and sharpen"
+      },
+      "replaces": "Topaz, Remini",
+      "benefits": []
+    },
+    {
+      "id": "kitpdf",
+      "name": "KitPDF",
+      "section": "oficina",
+      "status": "soon",
+      "icon": "📄",
+      "color": "#ff8a5c",
+      "tagline": {
+        "es": "Editar PDF, OCR, traducir y resumir documentos",
+        "en": "Edit PDF, OCR, translate and summarise documents"
+      },
+      "replaces": "Adobe Acrobat, iLovePDF",
+      "benefits": []
+    },
+    {
+      "id": "kitoffice",
+      "name": "KitOffice",
+      "section": "oficina",
+      "status": "soon",
+      "icon": "🧾",
+      "color": "#3ddc84",
+      "tagline": {
+        "es": "Facturas y tickets a Excel automáticamente",
+        "en": "Invoices and receipts to spreadsheets automatically"
+      },
+      "replaces": "Nanonets, Rossum",
+      "benefits": []
+    }
+  ],
+  "packs": [
+    {
+      "id": "pack-creadores",
+      "name": {
+        "es": "Pack Creadores",
+        "en": "Creators Pack"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio"
+      ],
+      "tagline": {
+        "es": "Kitclips + KitAudio: uno te sale gratis",
+        "en": "Kitclips + KitAudio: one of them is free"
+      },
+      "price": 79,
+      "launch_price": 69,
+      "buy": "",
+      "benefits": []
+    }
+  ],
+  "revoked": [],
+  "panel": {
+    "version": "1.0.0",
+    "downloads": {
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_x64-setup.exe",
+      "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_aarch64.dmg",
+      "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_x64.dmg",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_amd64.AppImage"
+    }
+  }
+}
