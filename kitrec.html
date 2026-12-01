@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KitRec · Grabador de pantalla con zoom automático, pago único</title>
+<meta name="description" content="KitRec graba tu pantalla, tu cámara y tu voz, y lo convierte en un vídeo bonito solo: zoom automático donde haces clic, cursor suave, fondos, cámara redonda, subtítulos, edición por texto y vertical. En tu ordenador, pago único. Alternativa a Screen Studio, Loom y Camtasia.">
+<meta property="og:title" content="KitRec · Graba la pantalla y sale un vídeo bonito solo">
+<meta property="og:description" content="Alternativa de pago único a Screen Studio, Loom y Camtasia. Windows y Linux.">
+<meta property="og:image" content="img/kr-editor.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff4d5e'/%3E%3Crect x='12' y='18' width='30' height='28' rx='6' fill='%23fff'/%3E%3Cpath d='M44 28l10-6v20l-10-6z' fill='%23fff'/%3E%3Ccircle cx='27' cy='32' r='6' fill='%23ff4d5e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="kitora.css">
+<style>:root{--accent:#ff4d5e}.hero{background:radial-gradient(900px 500px at 80% 30%,#4a1420 0%,transparent 60%)}.btn{color:#fff}.shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a class="brand" href="index.html"><span>●</span>KitRec</a>
+    <nav>
+      <a href="#funciones" data-en="Features">Funciones</a>
+      <a href="#precio" data-en="Price">Precio</a>
+      <a href="#descargar" data-en="Download">Descargar</a>
+      <a href="index.html" data-en="More programs">Más programas</a>
+    </nav>
+    <select id="lang" class="lang" onchange="kitoraSetLang(this.value)" aria-label="Idioma / Language"><option value="es">ES</option><option value="en">EN</option></select>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-en="Record your screen. <em>It edits itself.</em>">Graba tu pantalla. <em>Se edita sola.</em></h1>
+      <p class="lead" data-en="KitRec records your screen, camera and voice and turns it into a polished video on its own: it zooms in where you click, smooths the cursor, adds a background and a round camera. Then cut by crossing out words, add captions and export for YouTube, TikTok or Reels. Everything on your computer.">KitRec graba tu pantalla, tu cámara y tu voz y lo convierte solo en un vídeo cuidado: hace zoom donde haces clic, suaviza el cursor, pone un fondo bonito y tu cámara redonda. Luego cortas tachando palabras, añades subtítulos y lo sacas para YouTube, TikTok o Reels. Todo en tu ordenador.</p>
+      <div class="cta">
+        <a class="btn" data-buy-of="kitrec" href="#precio" style="display:none" data-en="Buy now">Comprar ahora</a>
+        <a class="btn ghost" href="#descargar" data-en="Try free">Probar gratis</a>
+      </div>
+      <p class="muted small" data-en="One-time payment, no subscription · Windows and Linux · Your recordings never leave your computer">Pago único, sin cuotas · Windows y Linux · Tus grabaciones no salen de tu ordenador</p>
+    </div>
+    <img class="shot" src="img/kr-editor.jpg" alt="KitRec">
+  </div>
+</section>
+
+<section id="funciones">
+  <div class="wrap">
+    <h2 data-en="Screen Studio, Loom and Camtasia in one program, without subscription">Screen Studio, Loom y Camtasia en un solo programa, sin suscripción</h2>
+    <div class="grid">
+      <div class="f"><h3 data-en="🔍 Automatic zoom">🔍 Zoom automático</h3><p data-en="KitRec remembers where you click and type and zooms in smoothly there, following your mouse. Change, move or remove any zoom on the timeline.">KitRec recuerda dónde haces clic y escribes y se acerca ahí con suavidad, siguiendo tu ratón. Cambia, mueve o quita cualquier zoom en la línea de tiempo.</p></div>
+      <div class="f"><h3 data-en="🖱️ Smooth cursor">🖱️ Cursor suave</h3><p data-en="The mouse glides instead of jumping, can be bigger, and each click shows a soft ripple. Or hide it.">El ratón se desliza en vez de dar saltos, puede ser más grande y cada clic se marca con una onda. O escóndelo.</p></div>
+      <div class="f"><h3 data-en="🎨 Backgrounds and rounded corners">🎨 Fondos y esquinas redondeadas</h3><p data-en="Your screen floats on a gradient, a colour or your own image, with margin, rounded corners and shadow.">Tu pantalla flota sobre un degradado, un color o tu imagen, con margen, esquinas redondeadas y sombra.</p></div>
+      <div class="f"><h3 data-en="🙂 Round camera">🙂 Cámara redonda</h3><p data-en="Your webcam as a circle or rounded square, in any corner, with size and mirror. It moves out of the way and can go full screen in your intro.">Tu webcam en círculo o cuadrado redondeado, en cualquier esquina, con tamaño y espejo. Se aparta sola y puede ocupar toda la pantalla en tu presentación.</p></div>
+      <div class="f"><h3 data-en="🎬 Scenes, pause and retake">🎬 Escenas, pausa y repetir</h3><p data-en="Pause whenever you want: each part is a scene you can reorder, duplicate or delete. Messed up? Repeat just that part.">Pausa cuando quieras: cada parte es una escena que puedes ordenar, duplicar o borrar. ¿Te has equivocado? Repite solo esa parte.</p></div>
+      <div class="f"><h3 data-en="✍️ Edit by text">✍️ Editar por texto</h3><p data-en="KitRec writes down what you say. Cross out words and they are cut from the video. It marks “uh”, “um”, long silences and repeated takes for you.">KitRec escribe lo que dices. Tachas palabras y se cortan del vídeo. Te marca los «eh», «em», los silencios largos y las tomas repetidas.</p></div>
+      <div class="f"><h3 data-en="💬 Captions">💬 Subtítulos</h3><p data-en="Animated captions burned into the video, word by word, plus an SRT file. In 16 languages, without internet.">Subtítulos animados dentro del vídeo, palabra a palabra, y además archivo SRT. En 16 idiomas, sin internet.</p></div>
+      <div class="f"><h3 data-en="📱 Vertical with one click">📱 Vertical con un clic</h3><p data-en="16:9 for YouTube, 9:16 for TikTok, Reels and Shorts (screen above, camera below), 1:1 and 4:5. The view follows your mouse.">16:9 para YouTube, 9:16 para TikTok, Reels y Shorts (pantalla arriba, cámara abajo), 1:1 y 4:5. La vista sigue a tu ratón.</p></div>
+      <div class="f"><h3 data-en="🎮 Game quality">🎮 Calidad para juegos</h3><p data-en="60 fps with your graphics card's encoder (NVIDIA, Intel, AMD or Apple) so the game does not slow down.">60 fps con el codificador de tu tarjeta gráfica (NVIDIA, Intel, AMD o Apple) para que el juego no se ralentice.</p></div>
+      <div class="f"><h3 data-en="🔊 Your voice and the computer sound">🔊 Tu voz y el sonido del ordenador</h3><p data-en="Microphone and system sound on separate tracks, in sync. Noise reduction, voice boost and volume ready for social media.">Micrófono y sonido del ordenador en pistas separadas y sincronizadas. Reducción de ruido, voz más clara y volumen listo para redes.</p></div>
+      <div class="f"><h3 data-en="⌨️ Shortcuts on screen">⌨️ Atajos en pantalla</h3><p data-en="Shows the shortcuts you press (Ctrl + C) for tutorials. It never stores what you type.">Muestra los atajos que pulsas (Ctrl + C) para tutoriales. Nunca guarda lo que escribes.</p></div>
+      <div class="f"><h3 data-en="✂️ Cut and speed up">✂️ Recortar y acelerar</h3><p data-en="Cut pieces, speed up boring parts ×2 or ×4 and trim the start and end, all on one timeline.">Corta trozos, acelera las partes aburridas ×2 o ×4 y recorta el principio y el final, todo en una línea de tiempo.</p></div>
+      <div class="f"><h3 data-en="📥 Edit other recordings">📥 Edita otras grabaciones</h3><p data-en="Bring in a video from OBS or your phone and give it background, zoom, captions and vertical format.">Trae un vídeo de OBS o del móvil y ponle fondo, zoom, subtítulos y formato vertical.</p></div>
+      <div class="f"><h3 data-en="🖼️ MP4, GIF and 4K">🖼️ MP4, GIF y 4K</h3><p data-en="Export MP4 up to 4K and 60 fps, or a light GIF for documentation and chats.">Exporta MP4 hasta 4K y 60 fps, o un GIF ligero para documentación y chats.</p></div>
+      <div class="f"><h3 data-en="🪶 Light">🪶 Ligero</h3><p data-en="Works on normal computers without a graphics card. Speech-to-text is the only AI, it is optional and runs offline.">Funciona en ordenadores normales sin tarjeta gráfica. La única IA es la transcripción, es opcional y va sin internet.</p></div>
+      <div class="f"><h3 data-en="🔒 Private">🔒 Privado</h3><p data-en="No account, no cloud, no upload. Recordings go to your Videos/KitRec folder.">Sin cuenta, sin nube y sin subir nada. Las grabaciones van a tu carpeta Vídeos/KitRec.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="shots">
+  <div class="wrap">
+    <figure><img src="img/kr-record.jpg" alt="KitRec" loading="lazy"><figcaption data-en="Choose screen, camera and microphone, and record.">Elige pantalla, cámara y micrófono, y graba.</figcaption></figure>
+    <figure><img src="img/kr-text.jpg" alt="KitRec" loading="lazy"><figcaption data-en="Edit by text: cross out words and silences and they disappear from the video.">Editar por texto: tacha palabras y silencios y desaparecen del vídeo.</figcaption></figure>
+    <figure><img src="img/kr-vertical.jpg" alt="KitRec" loading="lazy"><figcaption data-en="Vertical for TikTok, Reels and Shorts, with captions.">Vertical para TikTok, Reels y Shorts, con subtítulos.</figcaption></figure>
+  </div>
+</section>
+
+<section id="precio" class="price-sec">
+  <div class="wrap">
+    <h2 data-en="One payment. Yours forever.">Un solo pago. Tuyo para siempre.</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3 data-en="Free version">Versión gratis</h3>
+        <p class="amount">0 €</p>
+        <ul>
+          <li data-en="Record screen, camera, microphone and system sound">Graba pantalla, cámara, micrófono y sonido del ordenador</li>
+          <li data-en="Automatic zoom, smooth cursor and backgrounds">Zoom automático, cursor suave y fondos</li>
+          <li data-en="Export 16:9 up to 1080p 30 fps, with the “Made with KitRec” mark">Exporta en 16:9 hasta 1080p 30 fps, con la marca «Hecho con KitRec»</li>
+          <li data-en="See every paid feature (locked)">Ves todas las funciones de pago (bloqueadas)</li>
+        </ul>
+        <a class="btn ghost" href="#descargar" data-en="Download free">Descargar gratis</a>
+      </div>
+      <div class="plan main">
+        <span class="tag" data-en="Launch offer">Oferta de lanzamiento</span>
+        <h3 data-en="Full KitRec">KitRec completo</h3>
+        <p class="amount" id="kr-price">49 € <s>59 €</s></p>
+        <p class="muted" data-en="One-time payment: you pay once and it is yours forever. No subscription, no recording limits.">Pago único: lo pagas una vez y es tuyo para siempre. Sin suscripción ni límites de grabación.</p>
+        <ul>
+          <li data-en="No watermark, 4K and 60 fps">Sin marca de agua, 4K y 60 fps</li>
+          <li data-en="Vertical 9:16, square 1:1 and 4:5">Vertical 9:16, cuadrado 1:1 y 4:5</li>
+          <li data-en="Edit by text, fillers and silences">Editar por texto, muletillas y silencios</li>
+          <li data-en="Animated captions and SRT">Subtítulos animados y SRT</li>
+          <li data-en="Game quality and GIF">Calidad para juegos y GIF</li>
+          <li data-en="2 computers (Windows or Linux)">2 equipos a la vez (Windows o Linux)</li>
+          <li data-en="Refund within 14 days if it does not work on your computer">Reembolso en 14 días si no funciona en tu equipo</li>
+        </ul>
+        <a class="btn" data-buy-of="kitrec" href="#" style="display:none" data-en="Buy now">Comprar ahora</a>
+        <p class="muted small" data-en="Even better: <a href='crea-tu-pack.html?lang=en&amp;p=kitrec,kitclips'>build your bundle</a> with another program and save 25% (30% with three).">Mejor aún: <a href="crea-tu-pack.html?p=kitrec,kitclips">crea tu pack</a> con otro programa y ahorras un 25 % (un 30 % con tres).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="descargar">
+  <div class="wrap">
+    <h2 data-en="Download KitRec">Descargar KitRec</h2>
+    <p data-en="Download it free and try it. To unlock everything, paste your license key in the program or in the Kitora panel.">Descárgalo gratis y pruébalo. Para desbloquearlo todo, pega tu clave en el programa o en el panel Kitora.</p>
+    <div class="dl">
+      <a class="dl-btn" data-dl="kitrec.windows" href="#"><b>Windows</b><span>10 / 11 · 64 bits</span></a>
+      <a class="dl-btn" data-dl="kitrec.deb" href="#"><b>Linux .deb</b><span>Ubuntu, Debian, Mint</span></a>
+      <a class="dl-btn" data-dl="kitrec.appimage" href="#"><b>Linux AppImage</b><span data-en="Any distribution">Cualquier distribución</span></a>
+    </div>
+    <p class="muted small" data-en="On Windows, if “Windows protected your PC” appears, click “More info” → “Run anyway”. On Linux it works with X11 and Wayland (GNOME, KDE).">En Windows, si sale «Windows protegió su PC», pulsa «Más información» → «Ejecutar de todas formas». En Linux funciona con X11 y Wayland (GNOME, KDE).</p>
+    <table>
+      <tr><th></th><th data-en="Minimum">Mínimo</th><th data-en="Recommended">Recomendado</th></tr>
+      <tr><td data-en="System">Sistema</td><td>Windows 10/11 64 bits · Linux 64 bits</td><td data-en="Same, up to date">Lo mismo, actualizado</td></tr>
+      <tr><td data-en="CPU">Procesador</td><td data-en="4 cores">4 núcleos</td><td data-en="6 cores, or a graphics card for games at 60 fps">6 núcleos, o tarjeta gráfica para juegos a 60 fps</td></tr>
+      <tr><td data-en="Memory">Memoria</td><td>8 GB</td><td>16 GB</td></tr>
+      <tr><td data-en="Disk">Disco</td><td data-en="2 GB free + about 1 GB per 10 minutes recorded">2 GB libres + 1 GB por cada 10 minutos grabados</td><td data-en="SSD">SSD</td></tr>
+      <tr><td>Internet</td><td colspan="2" data-en="Only to activate the license and, if you use captions or edit by text, to download the transcription model the first time (500 MB).">Solo para activar la licencia y, si usas subtítulos o editar por texto, descargar el modelo de transcripción la primera vez (500 MB).</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <span>© Kitora</span>
+    <nav>
+      <a href="index.html">Kitora</a>
+      <a href="kitclips.html">Kitclips</a>
+      <a href="kitaudio.html">KitAudio</a>
+      <a href="condiciones.html" data-en="Terms">Condiciones</a>
+      <a href="privacidad.html" data-en="Privacy">Privacidad</a>
+      <a href="https://polar.sh/kitora/portal" data-en="Customer portal">Portal de cliente</a>
+    </nav>
+  </div>
+</footer>
+<script src="kitora.js"></script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+/* Kitora web: idioma (es/en) y tarjetas de programas y packs a partir de catalog.json (el mismo catálogo firmado que usan los programas). */
+(function () {
+  var KEY = "kitora.lang";
+  function detect() {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "es" || q === "en") return q;
+    try { var s = localStorage.getItem(KEY); if (s === "es" || s === "en") return s; } catch (e) {}
+    return (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+  }
+  var lang = detect();
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-en]").forEach(function (el) {
+      if (!el.hasAttribute("data-es")) el.setAttribute("data-es", el.innerHTML);
+      el.innerHTML = el.getAttribute(lang === "en" ? "data-en" : "data-es");
+    });
+    document.querySelectorAll("[data-href-en]").forEach(function (a) {
+      if (!a.hasAttribute("data-href-es")) a.setAttribute("data-href-es", a.getAttribute("href"));
+      a.setAttribute("href", a.getAttribute(lang === "en" ? "data-href-en" : "data-href-es"));
+    });
+    var sel = document.getElementById("lang");
+    if (sel) sel.value = lang;
+  }
+  window.kitoraSetLang = function (l) {
+    lang = l;
+    try { localStorage.setItem(KEY, l); } catch (e) {}
+    applyLang();
+    render();
+  };
+  var T = {
+    es: { buy: "Comprar", soon: "Próximamente", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
+      b_pick: "Marca los programas que quieres", b_your: "Tu pack", b_sep: "Por separado", b_save: "Ahorras ", b_buy_pack: "Comprar mi pack", b_buy_one: "Comprar ",
+      b_one: "Añade otro programa y ahorras un 25 %", b_add_all: "Por {d} más añade {x}: todos por {p}",
+      b_add_next: "Añade otro y el descuento sube al {d} %", b_have: "¿Ya tienes alguno de estos programas?", b_have_sub: "Márcalo y te descontamos lo que pagaste.",
+      b_own: "Ya lo tengo", b_owned_all: "Ya tienes todo lo que has marcado.", b_up_title: "Tu precio con lo que ya pagaste",
+      b_up_note: "Te mandamos un enlace de pago con lo que ya pagaste descontado, y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
+      b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
+      b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_2: "2 programas: −{d} %", b_rule_3: "3 programas: −{d} %", b_rule_all: "Todos: {p}",
+      b_off: "−{d} %" },
+    en: { buy: "Buy", soon: "Coming soon", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
+      b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
+      b_one: "Add another program and save 25%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
+      b_add_next: "Add another one and the discount goes up to {d}%", b_have: "Already own one of these programs?", b_have_sub: "Tick it and we take off what you paid.",
+      b_own: "I own it", b_owned_all: "You already own everything you ticked.", b_up_title: "Your price after what you already paid",
+      b_up_note: "We send you a payment link with what you paid already taken off, and one new key for all of them.", b_up_btn: "Get my discounted link",
+      b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
+      b_approx: "approx.", b_key: "One single key for all your programs", b_rule_2: "2 programs: −{d}%", b_rule_3: "3 programs: −{d}%", b_rule_all: "All of them: {p}",
+      b_off: "−{d}%" }
+  };
+  var cat = null;
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : ""; }
+  function eur(n) { return lang === "en" ? "€" + n : n + " €"; }
+  function price(p) {
+    if (!p.price) return "";
+    var t = T[lang];
+    if (p.launch_price && p.launch_price < p.price)
+      return '<div class="price">' + eur(p.launch_price) + '<s>' + eur(p.price) + '</s> <span class="offer">' + t.launch + '</span></div><div class="muted small">' + t.pay + "</div>";
+    return '<div class="price">' + eur(p.price) + '</div><div class="muted small">' + t.pay + "</div>";
+  }
+  function card(p) {
+    var t = T[lang];
+    var acts = "";
+    if (p.status === "available") {
+      if (safeUrl(p.page)) acts += '<a class="btn ghost" href="' + esc(p.page) + '">' + t.more + "</a>";
+      if (safeUrl(p.buy)) acts += '<a class="btn" href="' + esc(p.buy) + '">' + t.buy + "</a>";
+      else if (p.price) acts += '<span class="badge-k">' + t.buysoon + "</span>";
+    }
+    return '<div class="pcard ' + esc(p.status) + '" style="--c:' + esc(p.color || "#333") + '">' +
+      '<div class="ico">' + esc(p.icon) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
+      "<p>" + esc((p.tagline || {})[lang] || (p.tagline || {}).es) + "</p>" +
+      (p.replaces ? '<div class="alt">' + t.alt + esc(p.replaces) + "</div>" : "") +
+      (p.status === "available" ? price(p) : "") + '<div class="acts">' + acts + "</div></div>";
+  }
+
+  /* «Crea tu pack»: el cliente marca programas y el precio sale del pack de esa combinación en el catálogo firmado. */
+  var picked = null, owned = {};
+  function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] == null ? "" : o[k]; }); }
+  function nowPrice(p) { return p.launch_price && p.launch_price < p.price ? p.launch_price : p.price; }
+  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price; }); }
+  function packFor(ids) {
+    var key = ids.slice().sort().join(",");
+    return (cat.packs || []).filter(function (k) { return k.products.slice().sort().join(",") === key; })[0] || null;
+  }
+  function packPrice(k) { return k.launch_price || k.price; }
+  function ruleText() {
+    var b = cat.bundle || {}, d = b.discount || {}, t = T[lang], out = [];
+    if (d["2"]) out.push(fmt(t.b_rule_2, { d: d["2"] }));
+    if (d["3"]) out.push(fmt(t.b_rule_3, { d: d["3"] }));
+    if (b.all_price) out.push(fmt(t.b_rule_all, { p: eur(b.all_price) }));
+    return out.join(" · ");
+  }
+  function names(list) { return list.map(function (p) { return p.name; }).join(" + "); }
+  function syncUrl() {
+    if (!document.getElementById("crea-pack") || !history.replaceState) return;
+    var q = new URLSearchParams(location.search);
+    var ids = Object.keys(picked).filter(function (k) { return picked[k]; });
+    if (ids.length) q.set("p", ids.join(",")); else q.delete("p");
+    var own = Object.keys(owned).filter(function (k) { return owned[k]; });
+    if (own.length) q.set("own", own.join(",")); else q.delete("own");
+    var s = q.toString();
+    history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
+  }
+  /* Hasta que los packs existen en Polar (bundle.ready), se enseñan los packs de antes. */
+  function bundleReady() { return !!(cat && cat.bundle && cat.bundle.ready); }
+  function builder(byId) {
+    var box = document.getElementById("crea-pack");
+    if (!box) return;
+    var t = T[lang], prods = sellable();
+    if (picked === null) {
+      picked = {};
+      var q = (new URLSearchParams(location.search).get("p") || "").split(",");
+      prods.forEach(function (p) { picked[p.id] = q.indexOf(p.id) >= 0; });
+      (new URLSearchParams(location.search).get("own") || "").split(",").forEach(function (x) { if (byId[x]) { owned[x] = true; picked[x] = false; } });
+      if (!q.some(function (x) { return !!byId[x]; }) && box.hasAttribute("data-default")) {
+        box.getAttribute("data-default").split(",").forEach(function (x) { if (byId[x]) picked[x] = true; });
+      }
+    }
+    var rows = prods.map(function (p) {
+      var on = !!picked[p.id] && !owned[p.id], own = !!owned[p.id];
+      var np = nowPrice(p);
+      return '<label class="b-item' + (on ? " on" : "") + (own ? " own" : "") + '" style="--c:' + esc(p.color || "#333") + '">' +
+        '<input type="checkbox" data-pick="' + esc(p.id) + '"' + (on ? " checked" : "") + (own ? " disabled" : "") + ">" +
+        '<span class="b-ico">' + esc(p.icon) + '</span><span class="b-txt"><b>' + esc(p.name) + "</b><span>" +
+        esc((p.tagline || {})[lang] || (p.tagline || {}).es) + '</span></span><span class="b-pr">' +
+        (own ? '<span class="badge-k">✓ ' + t.b_own + "</span>" : eur(np) + (np < p.price ? "<s>" + eur(p.price) + "</s>" : "")) + "</span></label>";
+    }).join("");
+    var have = prods.filter(function (p) { return owned[p.id]; });
+    var want = prods.filter(function (p) { return picked[p.id] && !owned[p.id]; });
+    var sep = want.reduce(function (a, p) { return a + nowPrice(p); }, 0);
+    var sum = "", cta = "", hint = "";
+    if (!want.length) {
+      sum = '<div class="b-empty muted">' + (have.length && prods.some(function (p) { return picked[p.id]; }) ? t.b_owned_all : t.b_pick) + "</div>";
+    } else if (have.length) {
+      /* ya tiene alguno: el pack de todo lo que tendrá, menos lo que pagó (estimado con los precios de hoy) */
+      var all = have.concat(want), k = all.length > 1 ? packFor(all.map(function (p) { return p.id; })) : null;
+      var full = k ? packPrice(k) : sep + have.reduce(function (a, p) { return a + nowPrice(p); }, 0);
+      var paid = have.reduce(function (a, p) { return a + nowPrice(p); }, 0);
+      var est = Math.max(0, full - paid);
+      sum = '<div class="b-names">' + esc(names(want)) + '</div><div class="b-price">' + eur(est) + (est < sep ? "<s>" + eur(sep) + "</s>" : "") +
+        ' <span class="b-approx muted small">' + t.b_approx + "</span></div>" +
+        (est < sep ? '<div class="save">' + t.b_save + eur(sep - est) + "</div>" : "") +
+        '<div class="muted small">' + t.b_up_title + ". " + t.b_up_note + "</div>";
+      var subj = fmt(t.b_up_subject, { have: names(have) });
+      var body = fmt(t.b_up_body, { have: names(have), want: names(want) });
+      cta = '<a class="btn b-cta" href="mailto:' + esc(cat.support_email || "") + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body) + '">' + t.b_up_btn + "</a>";
+    } else if (want.length === 1) {
+      var one = want[0];
+      sum = '<div class="b-names">' + esc(one.name) + "</div>" + price(one);
+      cta = safeUrl(one.buy) ? '<a class="btn b-cta" href="' + esc(one.buy) + '">' + t.b_buy_one + esc(one.name) + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>";
+      hint = t.b_one;
+    } else {
+      var pk = packFor(want.map(function (p) { return p.id; }));
+      var pr = pk ? packPrice(pk) : sep;
+      var off = sep ? Math.round(100 * (sep - pr) / sep) : 0;
+      if (pk && pk.discount_pct) off = pk.discount_pct;
+      sum = '<div class="b-names">' + esc(names(want)) + '</div><div class="b-price">' + eur(pr) + (pr < sep ? "<s>" + eur(sep) + "</s>" : "") +
+        (off ? ' <span class="b-off">' + fmt(t.b_off, { d: off }) + "</span>" : "") + "</div>" +
+        (pr < sep ? '<div class="save">' + t.b_save + eur(sep - pr) + "</div>" : "") +
+        '<div class="muted small"><span class="offer-k">' + t.launch + "</span> · " + t.pay + "</div>";
+      cta = pk && safeUrl(pk.buy) ? '<a class="btn b-cta" href="' + esc(pk.buy) + '">' + t.b_buy_pack + " · " + eur(pr) + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>";
+    }
+    /* empujoncito: con uno menos que todos, enseña lo que cuesta llevarse todos */
+    if (!have.length && want.length >= 1 && want.length === prods.length - 1) {
+      var miss = prods.filter(function (p) { return !picked[p.id]; })[0];
+      var allPk = packFor(prods.map(function (p) { return p.id; }));
+      var cur = want.length === 1 ? nowPrice(want[0]) : (packFor(want.map(function (p) { return p.id; })) ? packPrice(packFor(want.map(function (p) { return p.id; }))) : sep);
+      if (miss && allPk) {
+        var diff = packPrice(allPk) - cur;
+        hint = '<button type="button" class="link-k" data-add="' + esc(miss.id) + '">' + fmt(t.b_add_all, { x: miss.name, p: eur(packPrice(allPk)), d: eur(Math.max(0, diff)) }) + "</button>";
+      }
+    } else if (!have.length && want.length >= 2 && want.length < prods.length - 1) {
+      var nd = ((cat.bundle || {}).discount || {})[String(want.length + 1)];
+      if (nd) hint = fmt(t.b_add_next, { d: nd });
+    } else if (!have.length && want.length === 1) {
+      var d2 = ((cat.bundle || {}).discount || {})["2"];
+      if (d2) hint = fmt(t.b_add_next, { d: d2 });
+    }
+    var owns = prods.map(function (p) {
+      return '<label class="b-own"><input type="checkbox" data-own="' + esc(p.id) + '"' + (owned[p.id] ? " checked" : "") + "> " + esc(p.name) + "</label>";
+    }).join("");
+    box.innerHTML = '<div class="b-grid"><div class="b-list">' + rows + "</div>" +
+      '<aside class="b-sum"><div class="b-head">' + t.b_your + '</div><div class="b-rule muted small">' + esc(ruleText()) + "</div>" + sum +
+      (hint ? '<div class="b-hint">' + hint + "</div>" : "") + '<div class="b-acts">' + cta + "</div>" +
+      '<div class="muted small">🔑 ' + t.b_key + "</div>" +
+      "<details" + (have.length ? " open" : "") + '><summary>' + t.b_have + '</summary><p class="small">' + t.b_have_sub + '</p><div class="b-owns">' + owns + "</div></details></aside></div>";
+    box.onchange = function (e) {
+      var el = e.target;
+      if (el.hasAttribute("data-pick")) picked[el.getAttribute("data-pick")] = el.checked;
+      else if (el.hasAttribute("data-own")) { owned[el.getAttribute("data-own")] = el.checked; if (el.checked) picked[el.getAttribute("data-own")] = false; }
+      else return;
+      syncUrl(); builder(byId);
+    };
+    box.onclick = function (e) {
+      var b = e.target.closest ? e.target.closest("[data-add]") : null;
+      if (!b) return;
+      picked[b.getAttribute("data-add")] = true; syncUrl(); builder(byId);
+    };
+  }
+  function render() {
+    if (!cat) return;
+    var byId = {};
+    cat.products.forEach(function (p) { byId[p.id] = p; });
+    var box = document.getElementById("sections");
+    if (box) {
+      box.innerHTML = cat.sections.map(function (s) {
+        var items = cat.products.filter(function (p) { return p.section === s.id; });
+        if (!items.length) return "";
+        return '<section id="' + esc(s.id) + '"><div class="wrap"><div class="sec-head"><h2>' + esc(s.name[lang] || s.name.es) + '</h2><span class="muted">' +
+          esc(s.desc[lang] || s.desc.es) + '</span></div><div class="cards">' + items.map(card).join("") + "</div></div></section>";
+      }).join("");
+    }
+    var pk = document.getElementById("packs-cards");
+    if (pk) {
+      var t = T[lang];
+      pk.innerHTML = cat.packs.filter(function (k) { return bundleReady() ? !k.combo : !!safeUrl(k.buy); }).map(function (k) {
+        var launch = !!k.launch_price;
+        var sum = k.products.reduce(function (a, x) { var q = byId[x] || {}; return a + ((launch ? (q.launch_price || q.price) : q.price) || 0); }, 0);
+        var pr = k.launch_price || k.price;
+        return '<div class="pcard"><div class="ico">' + k.products.map(function (x) { return esc((byId[x] || {}).icon); }).join("") + "</div><h3>" +
+          esc(k.name[lang] || k.name.es) + "</h3><p>" + esc(k.tagline[lang] || k.tagline.es) + '</p><div class="alt">' +
+          k.products.map(function (x) { return esc((byId[x] || {}).name); }).join(" + ") + "</div>" + price(k) +
+          (sum > pr ? '<div class="save">' + t.save + eur(sum - pr) + "</div>" : "") +
+          '<div class="acts">' + (safeUrl(k.buy) ? '<a class="btn" href="' + esc(k.buy) + '">' + t.buy + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>") + "</div></div>";
+      }).join("");
+    }
+    var on = bundleReady();
+    document.querySelectorAll("[data-bundle]").forEach(function (el) { el.hidden = (el.getAttribute("data-bundle") === "on") !== on; });
+    if (!on && document.body.hasAttribute("data-bundle-page")) { location.replace("index.html" + (lang === "en" ? "?lang=en" : "") + "#packs"); return; }
+    if (on) builder(byId);
+    document.querySelectorAll("[data-bundle-rule]").forEach(function (el) { el.textContent = ruleText(); });
+    document.querySelectorAll("[data-dl]").forEach(function (a) {
+      var parts = a.getAttribute("data-dl").split(".");
+      var src = parts[0] === "panel" ? cat.panel : byId[parts[0]];
+      var u = src && src.downloads && src.downloads[parts[1]];
+      if (safeUrl(u)) a.href = u;
+    });
+    document.querySelectorAll("[data-buy-of]").forEach(function (a) {
+      var p = byId[a.getAttribute("data-buy-of")];
+      if (p && safeUrl(p.buy)) { a.href = p.buy; a.style.display = ""; } else a.style.display = "none";
+    });
+  }
+  applyLang();
+  fetch("catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { cat = c; render(); }).catch(function () {});
+})();

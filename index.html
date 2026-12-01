@@ -1,190 +1,119 @@
 <!doctype html>
-<html lang="es" data-en="en/">
+<html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="alternate" hreflang="es" href="https://cristiancriscris00-tech.github.io/kitora/">
-<link rel="alternate" hreflang="en" href="https://cristiancriscris00-tech.github.io/kitora/en/">
-<script src="sitio.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kitclips · De un vídeo largo a clips virales</title>
-<meta name="description" content="Kitclips convierte tus vídeos largos en clips cortos para TikTok, Reels y Shorts, con subtítulos animados, emojis, zoom y B-roll. Se ejecuta en tu ordenador. Pago único, sin cuotas.">
-<meta property="og:title" content="Kitclips · De un vídeo largo a clips virales">
-<meta property="og:description" content="Clips con IA en tu ordenador. Windows, Mac y Linux. Pago único, sin cuotas.">
+<title>Kitora · Programas con IA de pago único</title>
+<meta name="description" content="Kitora: programas con IA que funcionan en tu ordenador. Clips para redes, voz de estudio, imagen y oficina. Pago único, sin cuotas.">
+<meta property="og:title" content="Kitora · Programas con IA de pago único">
+<meta property="og:description" content="Alternativas de pago único a OpusClip, Adobe Podcast, Auphonic y más. Todo en tu ordenador.">
 <meta property="og:image" content="img/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffd23f'/%3E%3Ctext x='32' y='46' font-size='40' font-family='Arial' font-weight='900' text-anchor='middle' fill='%23111'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='kbg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2323262f'/%3E%3Cstop offset='1' stop-color='%23111318'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='url%28%23kbg%29'/%3E%3Crect x='15' y='14' width='10' height='36' rx='5' fill='%23ffd23f'/%3E%3Crect x='27' y='14' width='10' height='24' rx='5' fill='%235ad1ff' transform='rotate%2842 32 32%29'/%3E%3Crect x='30' y='31' width='10' height='22' rx='5' fill='%23ff7ab6' transform='rotate%28-38 35 42%29'/%3E%3Ccircle cx='47' cy='17' r='4' fill='%233ddc84'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="kitora.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap row">
-    <a class="brand" href="#"><span>K</span>Kitclips</a>
+    <a class="brand" href="#"><span class="klogo"><svg width="30" height="30" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="kbgw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23262f"/><stop offset="1" stop-color="#111318"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#kbgw)"/><rect x="15" y="14" width="10" height="36" rx="5" fill="#ffd23f"/><rect x="27" y="14" width="10" height="24" rx="5" fill="#5ad1ff" transform="rotate(42 32 32)"/><rect x="30" y="31" width="10" height="22" rx="5" fill="#ff7ab6" transform="rotate(-38 35 42)"/><circle cx="47" cy="17" r="4" fill="#3ddc84"/></svg></span>Kitora</a>
     <nav>
-      <a href="#funciones">Funciones</a>
-      <a href="#precio">Precio</a>
-      <a href="#descargar">Descargar</a>
-      <a href="guia.html">Guía</a>
+      <a href="#creadores" data-en="Creators">Creadores</a>
+      <a href="#imagen" data-en="Image">Imagen</a>
+      <a href="#oficina" data-en="Office">Oficina</a>
+      <a href="#packs" data-en="Build your bundle" data-bundle="on" hidden>Crea tu pack</a>
+      <a href="#packs" data-en="Bundles" data-bundle="off">Packs</a>
+      <a href="#descargar" data-en="Download">Descargar</a>
     </nav>
-    <a class="lang" data-lang="en" href="en/" hreflang="en" title="English">EN</a>
-    <a class="btn small" data-buy href="https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq">Comprar</a>
+    <select id="lang" class="lang" onchange="kitoraSetLang(this.value)" aria-label="Idioma / Language"><option value="es">ES</option><option value="en">EN</option></select>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>De un vídeo largo a <em>clips virales</em> en minutos</h1>
-      <p class="lead">Kitclips encuentra los mejores momentos de tus pódcast, directos, entrevistas y tutoriales, y los convierte en clips verticales para TikTok, Reels y Shorts, con subtítulos animados, emojis, zoom y B-roll.</p>
-      <div class="cta">
-        <a class="btn" data-buy href="https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq">Comprar por 69 €</a>
-        <a class="btn ghost" href="#descargar">Probar gratis</a>
-      </div>
-      <p class="muted small">Pago único, sin cuotas · Windows, Mac y Linux · Tus vídeos no salen de tu ordenador</p>
+<section class="hero-k">
+  <div class="wrap">
+    <h1 data-en="AI programs you <em>pay for once</em> and own forever">Programas con IA que <em>pagas una vez</em> y son tuyos para siempre</h1>
+    <p class="lead" data-en="Kitora makes one-time-payment alternatives to subscription apps. Everything runs on your computer: no minute limits and your files never leave it.">Kitora crea alternativas de pago único a las apps de suscripción. Todo funciona en tu ordenador: sin límites de minutos y tus archivos no salen de él.</p>
+    <div class="cta">
+      <a class="btn" href="#creadores" data-en="See the programs">Ver los programas</a>
+      <a class="btn ghost" href="#packs" data-en="Build your bundle and save" data-bundle="on" hidden>Crea tu pack y ahorra</a>
+      <a class="btn ghost" href="#packs" data-en="Save with bundles" data-bundle="off">Ahorra con los packs</a>
     </div>
-    <div class="phones">
-      <img class="ph ph1" src="img/hi-01-3.jpg" alt="Clip vertical con subtítulos animados">
-      <img class="ph ph2" src="img/hi-02-3.jpg" alt="Clip vertical con una cifra destacada en pantalla">
+    <div class="pills">
+      <span data-en="No subscriptions">Sin suscripciones</span><span>Windows · Linux</span><span data-en="Local AI, private">IA local y privada</span><span data-en="Free version of every program">Versión gratis de cada programa</span>
     </div>
   </div>
 </section>
 
-<section class="steps-sec">
+<div id="sections">
+  <noscript><section><div class="wrap"><p>Kitclips (alternativa a OpusClip) · KitAudio (alternativa a Adobe Podcast y Auphonic) · KitRec (alternativa a Screen Studio y Loom). Activa JavaScript para ver precios y enlaces.</p></div></section></noscript>
+</div>
+
+<section id="packs" class="packs">
   <div class="wrap">
-    <h2>Así de fácil</h2>
-    <div class="steps">
-      <div><b>1</b><h3>Elige tu vídeo</h3><p>Arrastra un archivo de vídeo o audio, o pega un enlace de YouTube, Twitch, Vimeo, TikTok…</p></div>
-      <div><b>2</b><h3>Pulsa «Crear clips»</h3><p>La IA transcribe, elige los momentos con más gancho y monta cada clip con su título y hashtags.</p></div>
-      <div><b>3</b><h3>Retoca y publica</h3><p>Ajusta el corte en la línea de tiempo, corrige subtítulos y descarga en MP4 listo para subir.</p></div>
+    <div class="sec-head" data-bundle="off"><h2 data-en="Bundles">Packs</h2><span class="muted" data-en="Buy them together and save. One key unlocks all of them.">Cómpralos juntos y ahorra. Una sola clave los desbloquea todos.</span></div>
+    <div class="sec-head" data-bundle="on" hidden><h2 data-en="Build your bundle">Crea tu pack</h2><span class="muted" data-en="Pick the programs you want: the more you take, the bigger the discount. One key unlocks all of them.">Elige los programas que quieras: cuantos más te llevas, más descuento. Una sola clave los desbloquea todos.</span></div>
+    <p class="b-rule-line" data-bundle="on" hidden><b data-bundle-rule></b></p>
+    <div id="crea-pack" data-default="kitclips,kitrec"></div>
+    <p class="small muted" data-bundle="on" hidden><a href="crea-tu-pack.html" data-en="Full page and FAQ">Página completa y preguntas frecuentes</a></p>
+    <div class="cards" id="packs-cards"></div>
+  </div>
+</section>
+
+<section id="ahorro" class="alt-teaser">
+  <div class="wrap">
+    <h2 data-en="How much do subscriptions cost you?">¿Cuánto te cuestan las suscripciones?</h2>
+    <p class="muted" data-en="Compare what you pay every month with paying once in Kitora.">Compara lo que pagas cada mes con pagar una sola vez en Kitora.</p>
+    <div class="cta">
+      <a class="btn" href="ahorro.html" data-en="Savings calculator" data-href-en="en/savings.html">Calculadora de ahorro</a>
+    </div>
+    <p class="small muted alt-links">
+      <a href="alternativa-opusclip.html" data-href-en="en/opusclip-alternative.html" data-en="OpusClip alternative">Alternativa a OpusClip</a> ·
+      <a href="alternativa-adobe-podcast.html" data-href-en="en/adobe-podcast-alternative.html" data-en="Adobe Podcast alternative">Alternativa a Adobe Podcast</a> ·
+      <a href="alternativa-screen-studio.html" data-href-en="en/screen-studio-alternative.html" data-en="Screen Studio alternative">Alternativa a Screen Studio</a> ·
+      <a href="alternativa-canva-miniaturas.html" data-href-en="en/canva-thumbnail-alternative.html" data-en="Canva alternative for thumbnails">Alternativa a Canva para miniaturas</a>
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-en="Why Kitora">Por qué Kitora</h2>
+    <div class="why">
+      <div><h3 data-en="💸 Pay once">💸 Pagas una vez</h3><p data-en="No monthly fees. All features and updates of your version included.">Sin cuotas mensuales. Todas las funciones y actualizaciones de tu versión incluidas.</p></div>
+      <div><h3 data-en="🔒 Private">🔒 Privado</h3><p data-en="Your videos, audio and documents are processed on your computer.">Tus vídeos, audios y documentos se procesan en tu ordenador.</p></div>
+      <div><h3 data-en="♾️ No limits">♾️ Sin límites</h3><p data-en="No minutes, credits or queues. Use it as much as you want.">Sin minutos, créditos ni colas. Úsalo todo lo que quieras.</p></div>
+      <div><h3 data-en="🧩 One panel">🧩 Un solo panel</h3><p data-en="The Kitora panel shows your programs, opens them and keeps your keys in one place.">El panel Kitora te enseña tus programas, los abre y guarda tus claves en un solo sitio.</p></div>
     </div>
   </div>
 </section>
 
-<section id="funciones">
+<section id="descargar" class="panel-sec">
   <div class="wrap">
-    <h2>Todo lo que necesitas para tus clips</h2>
-    <div class="grid">
-      <div class="f"><h3>🎯 Mejores momentos con IA</h3><p>Puntúa cada momento por gancho, emoción y ritmo, y te explica por qué. También detecta gritos, risas y jugadas, aunque nadie hable. Dile qué buscas y lo prioriza.</p></div>
-      <div class="f"><h3>💬 Subtítulos animados</h3><p>Palabra a palabra, resaltados y con estilo propio. Corrige cualquier palabra con un clic.</p></div>
-      <div class="f"><h3>🧑 Reencuadre inteligente</h3><p>Sigue la cara de quien habla, pantalla dividida para dos personas, encuadre de acción para deportes, y para directos: webcam + juego, webcam en burbuja o el juego entero.</p></div>
-      <div class="f"><h3>✂️ Sin muletillas ni pausas</h3><p>Quita los «eh», los silencios largos y las tomas repetidas automáticamente.</p></div>
-      <div class="f"><h3>🎬 B-roll automático</h3><p>Inserta vídeos de recurso que ilustran lo que se dice, de bancos gratuitos o de tu propia carpeta.</p></div>
-      <div class="f"><h3>🔢 Gancho y cifras en pantalla</h3><p>Título animado al empezar y las cifras importantes en grande cuando se dicen.</p></div>
-      <div class="f"><h3>😀 Emojis, zoom y sonidos</h3><p>Emojis que encajan con lo que se dice, zoom en frases clave y efectos de sonido sutiles.</p></div>
-      <div class="f"><h3>🌍 Traducción y doblaje</h3><p>Subtítulos en otro idioma y doblaje con voz de IA que funciona en tu equipo.</p></div>
-      <div class="f"><h3>🎨 Kit de marca</h3><p>Tu logo, una entrada y una salida con tu marca, y el rótulo de tu canal (@usuario con el icono de Twitch, YouTube, TikTok…) en todos los clips.</p></div>
-      <div class="f"><h3>🎞️ Línea de tiempo</h3><p>Miniaturas y onda de audio para mover el inicio y el final, cortar tramos y ampliar contexto.</p></div>
-      <div class="f"><h3>📦 Exporta como quieras</h3><p>MP4 9:16, 1:1, 4:5 o 16:9, todos en un ZIP con sus textos, SRT y XML para Premiere, DaVinci y Final Cut.</p></div>
-      <div class="f"><h3>🤖 Conecta con tu Claude o ChatGPT</h3><p>Pídele a tu IA «sácame 5 clips del último vídeo» y Kitclips lo hace en tu ordenador. Usa tu propia suscripción: nada de cuotas extra.</p></div>
-      <div class="f"><h3>📂 Carpeta vigilada y audios</h3><p>Deja vídeos en una carpeta y salen los clips solos. Convierte pódcast de solo audio en vídeo.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="shots">
-  <div class="wrap">
-    <h2>Así se ve</h2>
-    <figure><img src="img/ui-editor.jpg" alt="Editor de clips de Kitclips con línea de tiempo"><figcaption>Editor con línea de tiempo, ajuste fino y ampliar contexto.</figcaption></figure>
-    <div class="two">
-      <figure><img src="img/ui-project.jpg" alt="Clips creados por Kitclips con su puntuación"><figcaption>Tus clips con puntuación, título y hashtags.</figcaption></figure>
-      <figure><img src="img/ui-home.jpg" alt="Pantalla de inicio de Kitclips"><figcaption>Elige el vídeo, una receta y listo.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="precio" class="price-sec">
-  <div class="wrap">
-    <h2>Un solo pago. Tuyo para siempre.</h2>
-    <div class="plans">
-      <div class="plan">
-        <h3>Plan gratis</h3>
-        <p class="amount">0 €</p>
-        <ul>
-          <li>3 clips por vídeo</li>
-          <li>Con marca de agua</li>
-          <li>Ves todas las funciones de pago bloqueadas</li>
-        </ul>
-        <a class="btn ghost" href="#descargar">Descargar gratis</a>
-      </div>
-      <div class="plan main">
-        <span class="tag">Oferta de lanzamiento</span>
-        <h3>Kitclips completo</h3>
-        <p class="amount">69 € <s>79 €</s></p>
-        <p class="muted"><b>Pago único · tuyo para siempre.</b> Sin cuotas, sin renovaciones y sin límites de minutos.</p>
-        <ul>
-          <li>Clips ilimitados y sin marca de agua</li>
-          <li>Todas las funciones desbloqueadas</li>
-          <li>Todas las actualizaciones incluidas</li>
-          <li>2 equipos a la vez (Windows, Mac o Linux)</li>
-          <li>Reembolso en 14 días si no funciona en tu equipo</li>
-        </ul>
-        <a class="btn" data-buy href="https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq">Comprar ahora</a>
-        <p class="muted small">Pago seguro con Polar. Recibes la clave de licencia al momento por email.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="descargar">
-  <div class="wrap">
-    <h2>Descargar Kitclips</h2>
-    <p>Descárgalo gratis y pruébalo con el plan gratis. Para desbloquearlo todo, pega tu clave de licencia en el programa.</p>
+    <h2 data-en="Kitora panel">Panel Kitora</h2>
+    <p data-en="Free. All your programs and your license in one place: open the ones you have, download or buy the rest. Paste your key once and it unlocks every program it includes.">Gratis. Todos tus programas y tu licencia en un solo sitio: abre los que tienes, descarga o compra los demás. Pegas tu clave una vez y desbloquea todos los programas que incluye.</p>
     <div class="dl">
-      <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64-setup.exe"><b>Windows</b><span>10 y 11 · 64 bits</span></a>
-      <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_aarch64.dmg"><b>Mac con chip Apple</b><span>M1, M2, M3, M4 · macOS 13+</span></a>
-      <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64.dmg"><b>Mac con Intel</b><span>macOS 13+</span></a>
-      <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.deb"><b>Linux .deb</b><span>Ubuntu, Debian, Mint</span></a>
-      <a class="dl-btn" href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.AppImage"><b>Linux AppImage</b><span>Cualquier distribución</span></a>
+      <a class="dl-btn" data-dl="panel.windows" href="#"><b>Windows</b><span>10 / 11 · 64 bits</span></a>
+      <a class="dl-btn" data-dl="panel.deb" href="#"><b>Linux .deb</b><span>Ubuntu, Debian, Mint</span></a>
+      <a class="dl-btn" data-dl="panel.appimage" href="#"><b>Linux AppImage</b><span data-en="Any distribution">Cualquier distribución</span></a>
     </div>
-    <p class="muted small">¿Te sale un aviso de Windows o Mac al instalar? Es normal la primera vez: <a href="instalar.html">mira cómo abrirlo en 1 minuto</a>.</p>
-    <p class="muted small">¿Cuál es mi Mac? Menú  → «Acerca de este Mac». En Mac, la primera vez ábrelo con clic derecho → «Abrir». En Windows, si sale «Windows protegió su PC», pulsa «Más información» → «Ejecutar de todas formas». Todos los pasos están en la <a href="guia.html#instalar">guía</a>.</p>
-    <p class="muted small">Para comprobar que tu descarga es la original, compara su huella SHA-256 con la del archivo <a href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a> (en Windows: <code>certutil -hashfile archivo SHA256</code>; en Mac y Linux: <code>shasum -a 256 archivo</code>).</p>
-
-    <h3 id="requisitos">Requisitos</h3>
-    <table>
-      <tr><th></th><th>Mínimo</th><th>Recomendado</th></tr>
-      <tr><td>Sistema</td><td>Windows 10/11 de 64 bits · macOS 13+ (chip Apple o Intel) · Linux de 64 bits</td><td>Lo mismo, actualizado</td></tr>
-      <tr><td>Procesador</td><td>4 núcleos (Intel o AMD de 2015 en adelante)</td><td>8 núcleos o Mac M1 o superior</td></tr>
-      <tr><td>Memoria</td><td>8 GB de RAM</td><td>16 GB de RAM</td></tr>
-      <tr><td>Tarjeta gráfica</td><td>No hace falta</td><td>NVIDIA con 4 GB (5-10 veces más rápido)</td></tr>
-      <tr><td>Disco</td><td>3 GB libres + 2 veces el tamaño del vídeo</td><td>SSD con 20 GB libres</td></tr>
-      <tr><td>Internet</td><td colspan="2">Para activar la licencia, pegar enlaces y descargar voces o B-roll la primera vez.</td></tr>
-    </table>
-    <p class="muted small">En un portátil de 4 núcleos sin tarjeta gráfica, un vídeo de 1 hora se analiza en unos 20 minutos y cada clip tarda unos 30 segundos.</p>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <h2>Preguntas frecuentes</h2>
-    <details><summary>¿Mis vídeos se suben a algún sitio?</summary><p>No. Kitclips trabaja en tu ordenador. Solo usa internet para lo que tú pidas: descargar un enlace, activar la licencia, el B-roll o las voces de doblaje.</p></details>
-    <details><summary>¿Es seguro? ¿Por qué Windows o el Mac avisan?</summary><p>Avisan con cualquier programa que no paga un certificado a Microsoft o Apple, no porque haya un problema. Descarga Kitclips solo desde esta web y, si quieres, comprueba su huella SHA-256. No envía tus vídeos a ningún sitio, guarda tus claves cifradas y comprueba que lo que descarga no ha sido modificado.</p></details>
-    <details><summary>¿Hay que pagar cada mes?</summary><p>No. Es un pago único con todas las funciones y actualizaciones incluidas.</p></details>
-    <details><summary>¿En cuántos ordenadores puedo usarlo?</summary><p>En 2 a la vez, de cualquier sistema. Puedes cambiar de equipo cuando quieras desactivándolo en el antiguo.</p></details>
-    <details><summary>¿Necesito una tarjeta gráfica?</summary><p>No. Con una NVIDIA va más rápido, pero funciona en cualquier ordenador que cumpla los requisitos.</p></details>
-    <details><summary>¿Qué idiomas entiende?</summary><p>Transcribe más de 90 idiomas, entre ellos español, inglés, portugués, francés, italiano y alemán. El programa está en español y en inglés.</p></details>
-    <details><summary>¿Y si no me funciona?</summary><p>Si Kitclips no funciona en tu equipo, te devolvemos el dinero en los 14 días siguientes a la compra.</p></details>
-  </div>
-</section>
-
-<section id="soporte" class="support">
-  <div class="wrap">
-    <h2>Soporte</h2>
-    <p>¿Dudas o problemas? Escríbenos a <a href="mailto:cristiancriscris00@gmail.com">cristiancriscris00@gmail.com</a> y te respondemos lo antes posible. También tienes la <a href="guia.html">guía completa</a>.</p>
+    <p class="muted small" data-en="Each program can also be downloaded and used on its own from its page.">Cada programa también se puede descargar y usar por separado desde su página.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap row">
-    <span>© 2026 Kitora · Kitclips</span>
+    <span>© Kitora</span>
     <nav>
-      <a href="guia.html">Guía</a>
-      <a href="condiciones.html">Condiciones de uso</a>
-      <a href="condiciones.html#reembolsos">Reembolsos</a>
-      <a href="privacidad.html">Privacidad</a>
-      <a href="mailto:cristiancriscris00@gmail.com">Contacto</a>
+      <a href="kitclips.html">Kitclips</a>
+      <a href="kitaudio.html">KitAudio</a>
+      <a href="kitthumb.html">KitThumb</a>
+      <a href="kitrec.html">KitRec</a>
+      <a href="condiciones.html" data-en="Terms">Condiciones</a>
+      <a href="privacidad.html" data-en="Privacy">Privacidad</a>
+      <a href="https://polar.sh/kitora/portal" data-en="Customer portal">Portal de cliente</a>
     </nav>
   </div>
 </footer>
+<script src="kitora.js"></script>
 </body>
 </html>

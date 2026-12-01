@@ -1,0 +1,26 @@
+/* Páginas de alternativas y calculadora de ahorro (se suma a estilo.css y kitora.css) */
+.alt-hero{padding:64px 0 24px}
+.kicker{color:var(--accent);font-weight:700;margin:0 0 10px;letter-spacing:.02em}
+.alt-price{margin-top:14px;font-size:15px}.alt-price .price{font-size:30px;font-weight:800}.alt-price .price s{font-size:18px;color:var(--muted);margin-left:6px;font-weight:600}
+.alt-price .offer{display:inline-block;vertical-align:middle;font-size:12px;font-weight:700;color:#ffd23f;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px}
+.lang-link{color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px;text-decoration:none}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.cmp td.ours{color:var(--fg);font-weight:600}table.cmp td:first-child{color:var(--muted);white-space:nowrap}
+table.cmp th:nth-child(2){color:var(--accent)}
+.save-sec{background:linear-gradient(180deg,#12141a,#0e0f13)}.save-line{font-size:19px;max-width:820px}
+.save-price .price{display:inline;font-size:inherit;font-weight:800}.save-price .price s{font-size:.8em;color:var(--muted);margin-left:4px}
+.narrow{max-width:820px}
+footer .wrap>p{margin:0 0 14px}footer .wrap>p a{margin-right:14px}
+.calc{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:start}
+.calc-in,.calc-out{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.calc-in h2{font-size:24px;margin:0 0 14px}
+.sub{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.sub:last-child{border-bottom:0}.sub input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+.sub .amt{display:flex;align-items:center;gap:6px}
+.sub .price{width:96px;background:#0e0f13;color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:7px 8px;font:inherit;text-align:right}
+.kpi{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.kpi span{color:var(--muted)}.kpi b{font-size:22px}.kpi small{flex-basis:100%;text-align:right}
+.kpi.big b{font-size:32px;color:var(--accent)}
+.calc-out .btn{margin-top:14px;width:100%;text-align:center}
+.alt-list{padding-left:20px}.alt-list li{margin:8px 0}
+@media (max-width:860px){.calc{grid-template-columns:1fr}.alt-hero{padding:40px 0 16px}.sub{grid-template-columns:auto 1fr}.sub .amt{grid-column:2}}

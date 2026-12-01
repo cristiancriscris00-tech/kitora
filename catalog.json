@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 5,
-  "issued": "2026-11-30",
+  "seq": 8,
+  "issued": "2026-12-01",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://cristiancriscris00-tech.github.io/kitora/",
@@ -78,10 +78,25 @@
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitclips.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64-setup.exe",
-        "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_aarch64.dmg",
-        "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64.dmg",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.deb",
         "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.AppImage"
+      },
+      "guide": {
+        "es": "https://cristiancriscris00-tech.github.io/kitora/guia.html",
+        "en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      },
+      "module": {
+        "version": "1.0.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-linux.zip",
+          "sha256": "a8cb1f200e098b58d78cc2f6be362f8b890096836345cbe82f5ce609ba4c9ebf",
+          "size": 379033148
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-windows.zip",
+          "sha256": "8b100d6b0d2f3561c577103497d30526f5b28a5ebd91cbcbea5293d2677b71bd",
+          "size": 230422620
+        }
       }
     },
     {
@@ -93,12 +108,12 @@
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
-        "es": "Voz de estudio, masterización, transcripción y doblaje",
-        "en": "Studio voice, mastering, transcription and dubbing"
+        "es": "Voz de estudio, edición por texto, voz IA, transcripción y doblaje",
+        "en": "Studio voice, edit by text, AI voice, transcription and dubbing"
       },
-      "replaces": "Adobe Podcast, Auphonic",
-      "price": 39,
-      "launch_price": 29,
+      "replaces": "Adobe Podcast, Auphonic, Descript, ElevenLabs",
+      "price": 49,
+      "launch_price": 39,
       "buy": "https://buy.polar.sh/polar_cl_RTCV105758j7g3wJSgKgB26xCyvIDwRncjmaD2DXRMr",
       "download": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#descargar",
       "benefits": [
@@ -118,10 +133,127 @@
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_x64-setup.exe",
-        "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_aarch64.dmg",
-        "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_x64.dmg",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.deb",
         "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.AppImage"
+      },
+      "guide": {
+        "es": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#funciones",
+        "en": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html?lang=en#funciones"
+      },
+      "module": {
+        "version": "1.0.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.0-linux.zip",
+          "sha256": "9f819c6b8a2ce7cead871e14147da8d5295a73a8a2821ed89447c7b1079277ef",
+          "size": 261368657
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.0-windows.zip",
+          "sha256": "6673bcbd4c5a72590c89152d3c6cd1730dd2383cde389d8f7ef1729f85fe95e1",
+          "size": 176062475
+        }
+      }
+    },
+    {
+      "id": "kitthumb",
+      "name": "KitThumb",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "🖼️",
+      "color": "#ff4f6d",
+      "tagline": {
+        "es": "Miniaturas y portadas para YouTube, TikTok e Instagram: quita el fondo, mejores fotogramas, pruebas A/B",
+        "en": "Thumbnails and covers for YouTube, TikTok and Instagram: background removal, best frames, A/B tests"
+      },
+      "replaces": "Canva, Pikzels, Thumbnail.ai, vidIQ",
+      "price": 35,
+      "launch_price": 25,
+      "buy": "https://buy.polar.sh/polar_cl_qtk9TqhzhqyZzbMWCV3CosE3dhpJM6Hxphcec2cwxnW",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html#descargar",
+      "benefits": [
+        "1c02c204-eed6-4a29-9d1b-05ebdf3eb151"
+      ],
+      "launch": {
+        "linux": [
+          "kitthumb"
+        ],
+        "windows": [
+          "KitThumb\\KitThumb.exe"
+        ],
+        "macos": [
+          "KitThumb.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_amd64.AppImage"
+      },
+      "module": {
+        "version": "1.0.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.0-linux.zip",
+          "sha256": "51d68afe4c9df78db8500b02b870315885d805945a1cc4e659fd9ebbbb8f0312",
+          "size": 227819086
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.0-windows.zip",
+          "sha256": "27329f0f7fa20017bdc92311dfd4a5fb81aa9bc8d30af905e43e0d392c7d3d4b",
+          "size": 156357373
+        }
+      }
+    },
+    {
+      "id": "kitrec",
+      "name": "KitRec",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "🎥",
+      "color": "#ff4d5e",
+      "tagline": {
+        "es": "Graba pantalla y cámara con zoom automático, edítalo por texto y expórtalo en vertical",
+        "en": "Record screen and camera with auto zoom, edit by text and export vertical"
+      },
+      "replaces": "Screen Studio, Loom, Camtasia",
+      "price": 59,
+      "launch_price": 49,
+      "buy": "https://buy.polar.sh/polar_cl_CDdX96Xne9Q7GwvrF8wqO07CIgfsTPZOQ1cvQ07LcJN",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitrec.html#descargar",
+      "benefits": [
+        "a163646b-9c45-44f6-a1af-420202076da5"
+      ],
+      "launch": {
+        "linux": [
+          "kitrec"
+        ],
+        "windows": [
+          "KitRec\\KitRec.exe"
+        ],
+        "macos": [
+          "KitRec.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitrec.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_amd64.AppImage"
+      },
+      "module": {
+        "version": "1.0.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.0-linux.zip",
+          "sha256": "bb327f4991d52c96a52043b22649ff3a0e1700c83209e7e1ed7c0656e48ce497",
+          "size": 348133156
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.0-windows.zip",
+          "sha256": "3effe2ab742c53146afbf891269065cdccdbc843740a5bfcbe199d5379f8077e",
+          "size": 209008905
+        }
       }
     },
     {
@@ -184,35 +316,414 @@
   "packs": [
     {
       "id": "pack-creadores",
+      "combo": true,
       "name": {
-        "es": "Pack Creadores",
-        "en": "Creators Pack"
+        "es": "Pack Creadores: los 4",
+        "en": "Creators Pack: all 4"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec: todo para crear por 119 €",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec: everything to create for €119"
+      },
+      "price": 182,
+      "launch_price": 119,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_bjaoXsV8vOySQ9DfGuz3OuTNLCgromc2aMzBd2x4jDt",
+      "benefits": [
+        "8311d8ed-9a2c-4dad-8367-7f7ebe98896e"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb",
+        "en": "Kitclips + KitAudio + KitThumb"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 133,
+      "launch_price": 93,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_wO9s0CHLAzn4aW9gKchn8g3kWMWiqOdP2EBrQ0jEkg6",
+      "benefits": [
+        "c398baff-3390-4837-a5fe-74b08f993add"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec",
+        "en": "Kitclips + KitAudio + KitRec"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 157,
+      "launch_price": 110,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_mpixfM0XCOjTbnG8I19ZgKRQzaUE4ZKIvS2DE0q3jC5",
+      "benefits": [
+        "0a32cc5a-8102-4297-a246-f52821a7e9bd"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec",
+        "en": "Kitclips + KitThumb + KitRec"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 143,
+      "launch_price": 100,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_cO3HiwuctDfDwSxpJWH161quadBGR6ukqRc7L2QlfX3",
+      "benefits": [
+        "9b4c5679-e001-48ee-bbf2-93a168b35767"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec",
+        "en": "KitAudio + KitThumb + KitRec"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 113,
+      "launch_price": 79,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_4CEORaVPGDExMNXRtM7miY05GYxuQhGYTn3cC2l4zpJ",
+      "benefits": [
+        "9305cdd5-90e3-4bda-bc88-4cfb67d47155"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio",
+        "en": "Kitclips + KitAudio"
       },
       "products": [
         "kitclips",
         "kitaudio"
       ],
       "tagline": {
-        "es": "Kitclips + KitAudio: uno te sale gratis",
-        "en": "Kitclips + KitAudio: one of them is free"
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
       },
-      "price": 79,
-      "launch_price": 69,
-      "buy": "https://buy.polar.sh/polar_cl_bjaoXsV8vOySQ9DfGuz3OuTNLCgromc2aMzBd2x4jDt",
+      "price": 108,
+      "launch_price": 81,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_nyDB9l6n8JQwA4OZgUYEx5qDk0R4IssMZ3LAL2WAQL4",
       "benefits": [
-        "8311d8ed-9a2c-4dad-8367-7f7ebe98896e"
+        "ae67a9cd-f49b-4747-ac71-2288aa829e23"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb",
+        "en": "Kitclips + KitThumb"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
+      },
+      "price": 94,
+      "launch_price": 71,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_w1luLjaOkzQ1hBe0QZzuT2c22plmeEjMw4GVd2zwy59",
+      "benefits": [
+        "943dce00-8028-4c66-8084-35efe520fac1"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec",
+        "en": "Kitclips + KitRec"
+      },
+      "products": [
+        "kitclips",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
+      },
+      "price": 118,
+      "launch_price": 89,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_2w2eGYQGzehjixGXNcoTNzEHnzwt5dpeOUbMp2Lt9Wh",
+      "benefits": [
+        "e1b63b6b-c5ee-478e-8c9a-f0f446b48ea2"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb",
+        "en": "KitAudio + KitThumb"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
+      },
+      "price": 64,
+      "launch_price": 48,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_QnHY1acyVX7XyW9GRDi3j4KwvEe1SUIJNB9gc3LVuGB",
+      "benefits": [
+        "fc801ba7-09eb-4daa-a2fd-0c9d80c2f711"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec",
+        "en": "KitAudio + KitRec"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
+      },
+      "price": 88,
+      "launch_price": 66,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_8lfwiTsdd6bnvtB6eP2Qpce0qXSlBm7Biqf1D0DEDFO",
+      "benefits": [
+        "8ad208a2-734d-4fa4-a9b5-43c9361b1e6e"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitthumb",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec",
+        "en": "KitThumb + KitRec"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 25 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 25% off. One single key."
+      },
+      "price": 74,
+      "launch_price": 56,
+      "discount_pct": 25,
+      "buy": "https://buy.polar.sh/polar_cl_Ynby5Zy0JH1YdwTwFPhS3NLEQhEwJaLGQriqR3VXBO1",
+      "benefits": [
+        "38dc76a4-8231-415c-8746-e633e8a03a09"
       ]
     }
   ],
   "revoked": [],
   "panel": {
-    "version": "1.0.0",
+    "version": "2.0.0",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_x64-setup.exe",
-      "mac_arm": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_aarch64.dmg",
-      "mac_intel": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_x64.dmg",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v1.0.0/Kitora_1.0.0_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_amd64.AppImage"
     }
+  },
+  "news": [
+    {
+      "id": "2026-12-kitora-2",
+      "date": "2026-12-01",
+      "kind": "new",
+      "title": {
+        "es": "Kitora 2.0: todos tus programas en una sola app",
+        "en": "Kitora 2.0: all your programs in one app"
+      },
+      "body": {
+        "es": "Instala Kitora y trabaja sin salir: cada programa es una sección del menú, se descarga cuando lo abres y todos comparten la licencia, los modelos de IA y los conectores con Claude, ChatGPT o tu IA local.",
+        "en": "Install Kitora and work without leaving it: each program is a section of the menu, downloads when you open it, and they all share your license, AI models and connectors with Claude, ChatGPT or your local AI."
+      }
+    },
+    {
+      "id": "2026-12-kitthumb",
+      "date": "2026-12-01",
+      "kind": "new",
+      "product": "kitthumb",
+      "title": {
+        "es": "Nuevo: KitThumb, miniaturas que se clican",
+        "en": "New: KitThumb, thumbnails that get clicks"
+      },
+      "body": {
+        "es": "Quita el fondo con IA, saca los mejores fotogramas de tus vídeos de Kitclips y KitRec, usa plantillas probadas y mira cómo queda en YouTube, TikTok e Instagram antes de subirla.",
+        "en": "Remove backgrounds with AI, grab the best frames from your Kitclips and KitRec videos, use proven templates and see how it looks on YouTube, TikTok and Instagram before uploading."
+      }
+    },
+    {
+      "id": "2026-12-kitaudio-11",
+      "date": "2026-12-01",
+      "kind": "update",
+      "product": "kitaudio",
+      "title": {
+        "es": "KitAudio: voz IA y editar por texto",
+        "en": "KitAudio: AI voice and edit by text"
+      },
+      "body": {
+        "es": "Convierte texto en voz natural en español e inglés y recorta tu grabación borrando palabras de la transcripción, como en un documento.",
+        "en": "Turn text into natural speech in Spanish and English, and trim your recording by deleting words from the transcript, like a document."
+      }
+    },
+    {
+      "id": "2026-12-tip-ia",
+      "date": "2026-12-01",
+      "kind": "tip",
+      "title": {
+        "es": "Pídele los clips a tu IA",
+        "en": "Ask your AI for the clips"
+      },
+      "body": {
+        "es": "En Conectores IA, pulsa Conectar junto a Claude y podrás pedirle «sácame 5 clips del último vídeo de Descargas».",
+        "en": "In AI connectors, press Connect next to Claude and you can ask it to “make 5 clips from the latest video in Downloads”."
+      }
+    }
+  ],
+  "tutorials": [
+    {
+      "product": "kitclips",
+      "title": {
+        "es": "Tu primer clip en 5 minutos",
+        "en": "Your first clip in 5 minutes"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#primer-clip",
+      "minutes": 5,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+    },
+    {
+      "product": "kitclips",
+      "title": {
+        "es": "El editor: subtítulos, cortes y encuadre",
+        "en": "The editor: subtitles, cuts and framing"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#editor",
+      "minutes": 6,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+    },
+    {
+      "product": "kitclips",
+      "title": {
+        "es": "Tu marca: logo, colores y estilos",
+        "en": "Your brand: logo, colours and styles"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#marca",
+      "minutes": 3,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+    },
+    {
+      "product": "kitclips",
+      "title": {
+        "es": "Carpeta vigilada: clips automáticos",
+        "en": "Watched folder: automatic clips"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#carpeta",
+      "minutes": 3,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+    },
+    {
+      "product": "kitclips",
+      "title": {
+        "es": "Problemas frecuentes",
+        "en": "Troubleshooting"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#problemas",
+      "minutes": 4,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+    },
+    {
+      "product": "kitaudio",
+      "title": {
+        "es": "Todas las funciones de KitAudio",
+        "en": "Every KitAudio feature"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#funciones",
+      "minutes": 4,
+      "kind": "guide",
+      "url_en": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html?lang=en#funciones"
+    },
+    {
+      "product": "kitthumb",
+      "title": {
+        "es": "Tu primera miniatura en 3 minutos",
+        "en": "Your first thumbnail in 3 minutes"
+      },
+      "url": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html#descargar",
+      "minutes": 3,
+      "kind": "guide"
+    }
+  ],
+  "bundle": {
+    "page": "https://cristiancriscris00-tech.github.io/kitora/crea-tu-pack.html",
+    "discount": {
+      "2": 25,
+      "3": 30
+    },
+    "all_price": 119,
+    "ready": true
   }
 }
