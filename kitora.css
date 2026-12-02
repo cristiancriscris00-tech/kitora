@@ -40,3 +40,6 @@
 @media (max-width:860px){.b-grid{grid-template-columns:1fr}.b-sum{position:static}.b-item{grid-template-columns:auto auto 1fr;}.b-pr{grid-column:3;text-align:left}.b-pr s{display:inline;margin-left:6px}}
 .b-rule-line{margin:-6px 0 18px;color:var(--accent);font-size:17px}
 [hidden]{display:none!important}
+
+/* logo: la mascota K viva (igual que en Kitora) */
+.brand{color:#fff}.brand .kmascot{width:34px;height:34px;background:none;border-radius:0;display:block;overflow:visible}.brand .kmascot svg{overflow:visible;display:block}.kmascot .km-body{animation:km-bob 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:50% 100%}.kmascot .km-eyes{animation:km-blink 5s infinite;transform-box:view-box;transform-origin:42px 40px}@keyframes km-bob{50%{transform:translateY(-4px)}}@keyframes km-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}@media (prefers-reduced-motion:reduce){.kmascot *{animation:none!important}}
