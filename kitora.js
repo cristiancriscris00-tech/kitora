@@ -77,7 +77,7 @@
   var picked = null, owned = {};
   function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] == null ? "" : o[k]; }); }
   function nowPrice(p) { return p.launch_price && p.launch_price < p.price ? p.launch_price : p.price; }
-  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price; }); }
+  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price && (p.section || "creadores") === "creadores"; }); }
   function packFor(ids) {
     var key = ids.slice().sort().join(",");
     return (cat.packs || []).filter(function (k) { return k.products.slice().sort().join(",") === key; })[0] || null;
@@ -234,6 +234,14 @@
       var src = parts[0] === "panel" ? cat.panel : byId[parts[0]];
       var u = src && src.downloads && src.downloads[parts[1]];
       if (safeUrl(u)) a.href = u;
+      else if (src && a.getAttribute("href") === "#") {
+        // este sistema aún no tiene instalador (p. ej. Windows mientras no se compila): se dice, no se deja un botón muerto
+        a.classList.add("dl-soon");
+        a.setAttribute("aria-disabled", "true");
+        a.removeAttribute("href");
+        var sp = a.querySelector("span");
+        if (sp) sp.textContent = T[lang].soon;
+      }
     });
     document.querySelectorAll("[data-buy-of]").forEach(function (a) {
       var p = byId[a.getAttribute("data-buy-of")];

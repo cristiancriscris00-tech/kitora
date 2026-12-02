@@ -32,7 +32,7 @@ h1{font-size:60px;line-height:1.05;letter-spacing:-.03em;margin:0 0 20px}h1 em{f
 .plan ul{padding-left:20px;margin:14px 0 22px}.plan li{margin:6px 0}
 .dl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}
 .dl-btn{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--fg);display:flex;flex-direction:column;gap:2px}
-.dl-btn:hover{border-color:var(--accent)}.dl-btn span{color:var(--muted);font-size:13px}
+.dl-btn:hover{border-color:var(--accent)}.dl-btn.dl-soon{opacity:.55;cursor:default}.dl-btn.dl-soon:hover{border-color:var(--line)}.dl-btn span{color:var(--muted);font-size:13px}
 table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}th,td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid var(--line)}th{background:var(--card)}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:10px 0 0}

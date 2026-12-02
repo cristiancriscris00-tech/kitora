@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KitRestore · Amplía y restaura fotos con IA, pago único (alternativa a Topaz)</title>
+<meta name="description" content="KitRestore amplía fotos hasta ×8 sin pixelar, devuelve el detalle a caras borrosas, quita ruido, arañazos y polvo, y recupera el color de fotos antiguas. Todo en tu ordenador y con pago único. Alternativa a Topaz Photo AI, Gigapixel, Remini y Let's Enhance.">
+<meta property="og:title" content="KitRestore · Tus fotos como nuevas, pago único">
+<meta property="og:description" content="Topaz Photo cuesta 199 $ al año. KitRestore: 49 € una vez. Ampliar, caras, ruido, arañazos y fotos antiguas, en Windows y Linux.">
+<meta property="og:image" content="img/kre-antes-despues.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239b8cff'/%3E%3Cstop offset='1' stop-color='%236fd3ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='14' y='16' width='36' height='32' rx='5' fill='%23fff'/%3E%3Cpath d='M18 44l9-12 6 7 4-5 9 10z' fill='%239b8cff'/%3E%3Cpath d='M49 8l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="kitora.css">
+<style>:root{--accent:#9b8cff}.hero{background:radial-gradient(900px 500px at 80% 30%,#2b2360 0%,transparent 60%)}.btn{color:#120c33}.shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}.vs div{padding:18px;border-radius:14px;border:1px solid var(--line)}.vs .us{border-color:var(--accent)}.vs b{font-size:28px;display:block}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a class="brand" href="index.html"><span>✨</span>KitRestore</a>
+    <nav>
+      <a href="#funciones" data-en="Features">Funciones</a>
+      <a href="#precio" data-en="Price">Precio</a>
+      <a href="#descargar" data-en="Download">Descargar</a>
+      <a href="index.html" data-en="More programs">Más programas</a>
+    </nav>
+    <select id="lang" class="lang" onchange="kitoraSetLang(this.value)" aria-label="Idioma / Language"><option value="es">ES</option><option value="en">EN</option></select>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-en="Your photos <em>like new</em>, on your computer">Tus fotos <em>como nuevas</em>, en tu ordenador</h1>
+      <p class="lead" data-en="KitRestore enlarges photos up to ×8 without pixels, brings back detail to blurry faces, removes noise, grain, scratches and dust, and recovers the colour of old photos. Autopilot looks at each photo and picks the settings for you. Nothing leaves your computer.">KitRestore amplía fotos hasta ×8 sin que se vean los píxeles, devuelve el detalle a las caras borrosas, quita ruido, grano, arañazos y polvo, y recupera el color de las fotos antiguas. El piloto automático mira cada foto y elige los ajustes por ti. Nada sale de tu ordenador.</p>
+      <div class="cta">
+        <a class="btn" data-buy-of="kitrestore" href="#precio" style="display:none" data-en="Buy now">Comprar ahora</a>
+        <a class="btn ghost" href="#descargar" data-en="Try free">Probar gratis</a>
+      </div>
+      <p class="muted small" data-en="One-time payment, no subscription · Windows and Linux · Your photos never leave your computer">Pago único, sin cuotas · Windows y Linux · Tus fotos no salen de tu ordenador</p>
+    </div>
+    <img class="shot" src="img/kre-editor.jpg" alt="KitRestore">
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-en="Topaz went subscription-only. We did the opposite.">Topaz se pasó a suscripción. Nosotros, al revés.</h2>
+    <p data-en="Since October 2025 Topaz no longer sells lifetime licenses: Topaz Photo is $199 a year and Topaz Studio up to $399 a year. KitRestore is paid once and works forever, even offline.">Desde octubre de 2025 Topaz ya no vende licencias para siempre: Topaz Photo cuesta 199 $ al año y Topaz Studio hasta 399 $ al año. KitRestore se paga una vez y funciona para siempre, también sin internet.</p>
+    <div class="vs">
+      <div><span class="muted" data-en="Topaz Photo">Topaz Photo</span><b data-en="$199 / year">199 $ / año</b><span class="muted small" data-en="Subscription. Stops working if you stop paying.">Suscripción. Si dejas de pagar, se acaba.</span></div>
+      <div class="us"><span class="muted">KitRestore</span><b data-en="€49 once">49 € una vez</b><span class="muted small" data-en="One-time payment. Yours forever, 2 computers.">Pago único. Tuyo para siempre, 2 equipos.</span></div>
+    </div>
+    <figure><img class="shot" src="img/kre-antes-despues.jpg" alt="Antes y después con KitRestore" loading="lazy" style="width:100%"><figcaption class="muted small" data-en="Real results from KitRestore on test photos (public-domain images, degraded for the demo).">Resultados reales de KitRestore con fotos de prueba (imágenes de dominio público, estropeadas para la demostración).</figcaption></figure>
+  </div>
+</section>
+
+<section id="funciones">
+  <div class="wrap">
+    <h2 data-en="Topaz Photo AI, Gigapixel, Remini and Let's Enhance in one program without subscription">Topaz Photo AI, Gigapixel, Remini y Let's Enhance en un solo programa y sin suscripción</h2>
+    <div class="grid">
+      <div class="f"><h3 data-en="✨ Autopilot">✨ Piloto automático</h3><p data-en="Detects whether the photo is small, noisy, blurry, old, faded or has faces, and sets everything for you. You can change any setting.">Detecta si la foto es pequeña, tiene ruido, está borrosa, es antigua, está apagada o tiene caras, y lo ajusta todo solo. Puedes cambiar cualquier ajuste.</p></div>
+      <div class="f"><h3 data-en="🔍 Enlarge up to ×8">🔍 Amplía hasta ×8</h3><p data-en="×1, ×2, ×4, ×6 or ×8, an exact width, or the print size in cm and dpi. Above ×4 it does a second AI pass for real detail.">×1, ×2, ×4, ×6 u ×8, un ancho exacto o el tamaño para imprimir en cm y ppp. Por encima de ×4 hace una segunda pasada de IA para que el detalle sea real.</p></div>
+      <div class="f"><h3 data-en="🙂 Recover faces">🙂 Recupera caras</h3><p data-en="Eyes, mouth and skin come back on blurry, small or old faces, with adjustable strength so they still look like the person.">Ojos, boca y piel vuelven en caras borrosas, pequeñas o antiguas, con la intensidad regulable para que sigan pareciéndose a la persona.</p></div>
+      <div class="f"><h3 data-en="🧹 Noise and grain">🧹 Ruido y grano</h3><p data-en="Three levels: none, medium and strong. Night photos, old mobiles, WhatsApp images and high ISO.">Tres niveles: nada, medio y fuerte. Fotos de noche, móviles antiguos, imágenes de WhatsApp e ISO alto.</p></div>
+      <div class="f"><h3 data-en="🩹 Scratches and dust">🩹 Arañazos y polvo</h3><p data-en="Finds thin scratches and dust specks on scanned photos and fills them in. For big stains or creases, paint over them.">Encuentra los arañazos finos y las motas de polvo de las fotos escaneadas y los rellena. Para manchas o pliegues grandes, píntalos encima.</p></div>
+      <div class="f"><h3 data-en="🖼️ Old photos">🖼️ Fotos antiguas</h3><p data-en="Removes the yellow tint and the haze, brings back contrast and cleans black-and-white photos.">Quita el tono amarillento y el velo, devuelve el contraste y limpia las fotos en blanco y negro.</p></div>
+      <div class="f"><h3 data-en="🎨 Three AI models">🎨 Tres modelos de IA</h3><p data-en="Photo (fast), Maximum quality (more detail) and Drawings &amp; anime (illustrations, comics, logos and screenshots).">Foto (rápido), Máxima calidad (más detalle) y Dibujos y anime (ilustraciones, cómics, logos y capturas).</p></div>
+      <div class="f"><h3 data-en="↔️ Before and after at full size">↔️ Antes y después a tamaño real</h3><p data-en="Slider or side by side. Click any area of the photo to see it pixel by pixel before saving.">Deslizador o lado a lado. Haz clic en cualquier zona de la foto para verla píxel a píxel antes de guardar.</p></div>
+      <div class="f"><h3 data-en="📚 Hundreds of photos at once">📚 Cientos de fotos a la vez</h3><p data-en="Drop a whole folder. Each photo keeps its own settings, or use the same ones for all.">Arrastra una carpeta entera. Cada foto guarda sus ajustes, o usa los mismos para todas.</p></div>
+      <div class="f"><h3 data-en="💾 Keeps everything">💾 No pierde nada</h3><p data-en="JPG, PNG, WebP, TIFF, AVIF and iPhone photos (HEIC). Keeps the date, camera data, colour profile and transparency.">JPG, PNG, WebP, TIFF, AVIF y fotos del iPhone (HEIC). Conserva la fecha, los datos de la cámara, el perfil de color y la transparencia.</p></div>
+      <div class="f"><h3 data-en="🔒 Private">🔒 Privado</h3><p data-en="Your family photos are not uploaded anywhere. The AI runs on your processor, no graphics card needed.">Tus fotos familiares no se suben a ningún sitio. La IA funciona en tu procesador, sin tarjeta gráfica.</p></div>
+      <div class="f"><h3 data-en="🎨 Colourise">🎨 Colorear</h3><p data-en="Gives colour with AI to black-and-white or sepia photos, like Remini or MyHeritage, but on your computer and with no credits. You choose how strong.">Da color con IA a fotos en blanco y negro o sepia, como Remini o MyHeritage, pero en tu ordenador y sin créditos. Tú eliges la intensidad.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="precio" class="price-sec">
+  <div class="wrap">
+    <h2 data-en="One payment. Yours forever.">Un solo pago. Tuyo para siempre.</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3 data-en="Free version">Versión gratis</h3>
+        <p class="amount">0 €</p>
+        <ul>
+          <li data-en="Try everything in the before/after preview (faces, ×8, maximum quality…)">Prueba todo en la vista previa antes/después (caras, ×8, máxima calidad…)</li>
+          <li data-en="Save one photo at a time up to ×2, with noise, scratches and colour">Guarda de una en una hasta ×2, con ruido, arañazos y color</li>
+          <li data-en="With a small “Mejorado con KitRestore” mark">Con una marca pequeña «Mejorado con KitRestore»</li>
+        </ul>
+        <a class="btn ghost" href="#descargar" data-en="Download free">Descargar gratis</a>
+      </div>
+      <div class="plan main">
+        <span class="tag" data-en="Launch offer">Oferta de lanzamiento</span>
+        <h3 data-en="Full KitRestore">KitRestore completo</h3>
+        <p class="amount">49 € <s>59 €</s></p>
+        <p class="muted" data-en="One-time payment: you pay once and it is yours forever. No subscription, no credits.">Pago único: lo pagas una vez y es tuyo para siempre. Sin suscripción ni créditos.</p>
+        <ul>
+          <li data-en="No watermark">Sin marca de agua</li>
+          <li data-en="Enlarge up to ×8 and print sizes">Ampliar hasta ×8 y tamaños para imprimir</li>
+          <li data-en="Face recovery and maximum-quality model">Recuperar caras y modelo de máxima calidad</li>
+          <li data-en="Hundreds of photos at once">Cientos de fotos a la vez</li>
+          <li data-en="2 computers (Windows or Linux)">2 equipos a la vez (Windows o Linux)</li>
+          <li data-en="Refund within 14 days if it does not work on your computer">Reembolso en 14 días si no funciona en tu equipo</li>
+        </ul>
+        <a class="btn" data-buy-of="kitrestore" href="#" style="display:none" data-en="Buy now">Comprar ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="descargar">
+  <div class="wrap">
+    <h2 data-en="Download KitRestore">Descargar KitRestore</h2>
+    <p data-en="Download it free and try it. To unlock everything, paste your license key in the program or in the Kitora app. This installer works on its own: you do not need the Kitora app, and the license never expires or needs internet.">Descárgalo gratis y pruébalo. Para desbloquearlo todo, pega tu clave en el programa o en la app Kitora. Este instalador funciona solo: no necesitas la app Kitora, y la licencia no caduca ni necesita internet.</p>
+    <div class="dl">
+      <a class="dl-btn" data-dl="kitrestore.windows" href="#"><b>Windows</b><span>10 / 11 · 64 bits</span></a>
+      <a class="dl-btn" data-dl="kitrestore.deb" href="#"><b>Linux .deb</b><span>Ubuntu, Debian, Mint</span></a>
+      <a class="dl-btn" data-dl="kitrestore.appimage" href="#"><b>Linux AppImage</b><span data-en="Any distribution">Cualquier distribución</span></a>
+    </div>
+    <p class="muted small" data-en="On Windows, if “Windows protected your PC” appears, click “More info” → “Run anyway”.">En Windows, si sale «Windows protegió su PC», pulsa «Más información» → «Ejecutar de todas formas».</p>
+    <table>
+      <tr><th></th><th data-en="Minimum">Mínimo</th><th data-en="Recommended">Recomendado</th></tr>
+      <tr><td data-en="System">Sistema</td><td>Windows 10/11 64 bits · Linux 64 bits</td><td data-en="Same, up to date">Lo mismo, actualizado</td></tr>
+      <tr><td data-en="CPU">Procesador</td><td data-en="4 cores">4 núcleos</td><td data-en="8 cores">8 núcleos</td></tr>
+      <tr><td data-en="Memory">Memoria</td><td>8 GB</td><td>16 GB</td></tr>
+      <tr><td data-en="Graphics card">Tarjeta gráfica</td><td colspan="2" data-en="Not needed">No hace falta</td></tr>
+      <tr><td data-en="Disk">Disco</td><td data-en="1 GB free">1 GB libre</td><td data-en="SSD with 2 GB free">SSD con 2 GB libres</td></tr>
+      <tr><td>Internet</td><td colspan="2" data-en="To activate the license and, only if you use them, download the face model (340 MB) and the maximum-quality model (70 MB) the first time.">Para activar la licencia y, solo si los usas, descargar el modelo de caras (340 MB) y el de máxima calidad (70 MB) la primera vez.</td></tr>
+    </table>
+    <p class="muted small" data-en="Speed with 4 cores: a 1-megapixel photo to ×4 in about 10 seconds with the Photo model; Maximum quality is about 10 times slower.">Velocidad con 4 núcleos: una foto de 1 megapíxel a ×4 en unos 10 segundos con el modelo Foto; Máxima calidad es unas 10 veces más lento.</p>
+    <h3 data-en="Quick guide">Guía rápida</h3>
+    <ol>
+      <li data-en="Drop your photos or a folder in the window.">Arrastra tus fotos o una carpeta a la ventana.</li>
+      <li data-en="Autopilot chooses the settings. Look at the before/after and click the photo to check other areas.">El piloto automático elige los ajustes. Mira el antes/después y haz clic en la foto para revisar otras zonas.</li>
+      <li data-en="Change what you want on the right: size, noise, faces, colour, sharpness, scratches.">Cambia lo que quieras a la derecha: tamaño, ruido, caras, color, nitidez, arañazos.</li>
+      <li data-en="Press “Save” (or “Save all”). They go to Pictures/KitRestore.">Pulsa «Guardar» (o «Guardar todas»). Van a Imágenes/KitRestore.</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <span>© Kitora</span>
+    <nav>
+      <a href="index.html">Kitora</a>
+      <a href="kitthumb.html">KitThumb</a>
+      <a href="alternativa-topaz.html" data-en="Topaz alternative">Alternativa a Topaz</a>
+      <a href="condiciones.html" data-en="Terms">Condiciones</a>
+      <a href="privacidad.html" data-en="Privacy">Privacidad</a>
+      <a href="https://polar.sh/kitora/portal" data-en="Customer portal">Portal de cliente</a>
+    </nav>
+  </div>
+</footer>
+<script src="kitora.js"></script>
+</body>
+</html>
