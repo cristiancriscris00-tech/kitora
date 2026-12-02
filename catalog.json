@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 9,
+  "seq": 10,
   "issued": "2026-12-02",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -275,7 +275,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -303,21 +303,21 @@
       },
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.0/KitRestore_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.0/KitRestore_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.0/KitRestore_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.0-linux.zip",
-          "sha256": "e602e159897f4ca35be0281e7320a99c62586376969e823800e34564069cf77f",
-          "size": 187500366
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.1-linux.zip",
+          "sha256": "c954b27d590be3b16049ef86889e7e70d2e8a70458e30e43eb1c1e0f9150551f",
+          "size": 187501121
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.0-windows.zip",
-          "sha256": "783b0b855b019a0b970b649e0c436bc1accee67a479bc04927a07fa71f23571b",
-          "size": 119101636
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.1-windows.zip",
+          "sha256": "f530289cfe3b9716827bc4bf3293cee73d2c81e8f354864c62b5e6d4586605aa",
+          "size": 119101825
         }
       }
     },
@@ -613,11 +613,11 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.1/Kitora_2.0.1_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.1/Kitora_2.0.1_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.1/Kitora_2.0.1_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_amd64.AppImage"
     }
   },
   "news": [
