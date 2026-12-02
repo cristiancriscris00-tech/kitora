@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 10,
+  "seq": 11,
   "issued": "2026-12-02",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -86,16 +86,16 @@
         "en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-linux.zip",
-          "sha256": "a8cb1f200e098b58d78cc2f6be362f8b890096836345cbe82f5ce609ba4c9ebf",
-          "size": 379033148
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-linux.zip",
+          "sha256": "f705dd80afcd66caa90e7cefd1714f81796c7a62a7601ffefec5e2699ac5f676",
+          "size": 379033532
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-windows.zip",
-          "sha256": "8b100d6b0d2f3561c577103497d30526f5b28a5ebd91cbcbea5293d2677b71bd",
-          "size": 230422620
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-windows.zip",
+          "sha256": "56fdf7e2e800f07ec423848663418915056a3df4a9415756f8ff94c9afb4ebd7",
+          "size": 230422914
         }
       }
     },
@@ -257,17 +257,17 @@
       }
     },
     {
-      "id": "kitphoto",
-      "name": "KitPhoto",
+      "id": "pronto-imagen",
+      "name": "Imagen",
       "section": "imagen",
       "status": "soon",
       "icon": "🖼️",
       "color": "#ff7ab6",
       "tagline": {
-        "es": "Quitar fondos y fotos de producto con IA",
-        "en": "AI background removal and product photos"
+        "es": "Nuevos programas de imagen. Muy pronto.",
+        "en": "New image programs. Very soon."
       },
-      "replaces": "PhotoRoom, Pixelcut",
+      "replaces": "",
       "benefits": []
     },
     {
@@ -275,7 +275,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -303,50 +303,36 @@
       },
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.1/KitRestore_1.0.1_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.1-linux.zip",
-          "sha256": "c954b27d590be3b16049ef86889e7e70d2e8a70458e30e43eb1c1e0f9150551f",
-          "size": 187501121
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-linux.zip",
+          "sha256": "d8ca07632a8835ee6299117424383494bf1ab7d7fef00dcd8f6691138e5fc5a2",
+          "size": 187501349
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.1-windows.zip",
-          "sha256": "f530289cfe3b9716827bc4bf3293cee73d2c81e8f354864c62b5e6d4586605aa",
-          "size": 119101825
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-windows.zip",
+          "sha256": "8500acd25b6aeaba765a8af9629185e4dfe72b3f4b3ecec3f54be544f1583b61",
+          "size": 119102258
         }
       }
     },
     {
-      "id": "kitpdf",
-      "name": "KitPDF",
+      "id": "pronto-oficina",
+      "name": "Oficina",
       "section": "oficina",
       "status": "soon",
       "icon": "📄",
       "color": "#ff8a5c",
       "tagline": {
-        "es": "Editar PDF, OCR, traducir y resumir documentos",
-        "en": "Edit PDF, OCR, translate and summarise documents"
+        "es": "Nuevos programas de oficina. Muy pronto.",
+        "en": "New office programs. Very soon."
       },
-      "replaces": "Adobe Acrobat, iLovePDF",
-      "benefits": []
-    },
-    {
-      "id": "kitoffice",
-      "name": "KitOffice",
-      "section": "oficina",
-      "status": "soon",
-      "icon": "🧾",
-      "color": "#3ddc84",
-      "tagline": {
-        "es": "Facturas y tickets a Excel automáticamente",
-        "en": "Invoices and receipts to spreadsheets automatically"
-      },
-      "replaces": "Nanonets, Rossum",
+      "replaces": "",
       "benefits": []
     }
   ],
@@ -613,11 +599,11 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.2/Kitora_2.0.2_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_amd64.AppImage"
     }
   },
   "news": [
