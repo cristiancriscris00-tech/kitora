@@ -1,13 +1,13 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 8,
-  "issued": "2026-12-01",
+  "seq": 11,
+  "issued": "2026-12-02",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://cristiancriscris00-tech.github.io/kitora/",
   "portal": "https://polar.sh/kitora/portal",
-  "support_email": "cristiancriscris00@gmail.com",
+  "support_email": "soporte@kitora.email",
   "sections": [
     {
       "id": "creadores",
@@ -86,16 +86,16 @@
         "en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-linux.zip",
-          "sha256": "a8cb1f200e098b58d78cc2f6be362f8b890096836345cbe82f5ce609ba4c9ebf",
-          "size": 379033148
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-linux.zip",
+          "sha256": "f705dd80afcd66caa90e7cefd1714f81796c7a62a7601ffefec5e2699ac5f676",
+          "size": 379033532
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.0-windows.zip",
-          "sha256": "8b100d6b0d2f3561c577103497d30526f5b28a5ebd91cbcbea5293d2677b71bd",
-          "size": 230422620
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-windows.zip",
+          "sha256": "56fdf7e2e800f07ec423848663418915056a3df4a9415756f8ff94c9afb4ebd7",
+          "size": 230422914
         }
       }
     },
@@ -104,7 +104,7 @@
       "name": "KitAudio",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
@@ -132,25 +132,25 @@
       },
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.0/KitAudio_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.AppImage"
       },
       "guide": {
         "es": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#funciones",
         "en": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html?lang=en#funciones"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.0-linux.zip",
-          "sha256": "9f819c6b8a2ce7cead871e14147da8d5295a73a8a2821ed89447c7b1079277ef",
-          "size": 261368657
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.1-linux.zip",
+          "sha256": "a55b7037e2e5147a970bbe8e2f5b7c2b6f2b1cb5028fdf515c8513e74888b35b",
+          "size": 258392943
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.0-windows.zip",
-          "sha256": "6673bcbd4c5a72590c89152d3c6cd1730dd2383cde389d8f7ef1729f85fe95e1",
-          "size": 176062475
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.1-windows.zip",
+          "sha256": "096438a41482e69fdeeccba2c2d6c5a1b913a557a5f86a81d5c0d90de62c04e9",
+          "size": 176501064
         }
       }
     },
@@ -159,7 +159,7 @@
       "name": "KitThumb",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "🖼️",
       "color": "#ff4f6d",
       "tagline": {
@@ -187,21 +187,21 @@
       },
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.0/KitThumb_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.0-linux.zip",
-          "sha256": "51d68afe4c9df78db8500b02b870315885d805945a1cc4e659fd9ebbbb8f0312",
-          "size": 227819086
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.1-linux.zip",
+          "sha256": "09b9aa69d17b8f32403ef5a464088417ca19815c2f70cb99351dae4d55ce25b0",
+          "size": 227544072
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.0-windows.zip",
-          "sha256": "27329f0f7fa20017bdc92311dfd4a5fb81aa9bc8d30af905e43e0d392c7d3d4b",
-          "size": 156357373
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.1-windows.zip",
+          "sha256": "a3768558e435c269e4be87b8460774f64eb2dab0fef22dd42acd11b39a40f87c",
+          "size": 164399581
         }
       }
     },
@@ -210,7 +210,7 @@
       "name": "KitRec",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "🎥",
       "color": "#ff4d5e",
       "tagline": {
@@ -238,78 +238,101 @@
       },
       "page": "https://cristiancriscris00-tech.github.io/kitora/kitrec.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.0/KitRec_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.0-linux.zip",
-          "sha256": "bb327f4991d52c96a52043b22649ff3a0e1700c83209e7e1ed7c0656e48ce497",
-          "size": 348133156
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.1-linux.zip",
+          "sha256": "3858fcf175bfcd0cd24d9d2842f82feb453f0c53a6d5bd0969177bafad9c1017",
+          "size": 345207330
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.0-windows.zip",
-          "sha256": "3effe2ab742c53146afbf891269065cdccdbc843740a5bfcbe199d5379f8077e",
-          "size": 209008905
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.1-windows.zip",
+          "sha256": "8ee067f2b5935abe16c375d8b7c935ac9f82039c0dcd3a77899750e40c6331a3",
+          "size": 221407186
         }
       }
     },
     {
-      "id": "kitphoto",
-      "name": "KitPhoto",
+      "id": "pronto-imagen",
+      "name": "Imagen",
       "section": "imagen",
       "status": "soon",
       "icon": "🖼️",
       "color": "#ff7ab6",
       "tagline": {
-        "es": "Quitar fondos y fotos de producto con IA",
-        "en": "AI background removal and product photos"
+        "es": "Nuevos programas de imagen. Muy pronto.",
+        "en": "New image programs. Very soon."
       },
-      "replaces": "PhotoRoom, Pixelcut",
+      "replaces": "",
       "benefits": []
     },
     {
       "id": "kitrestore",
       "name": "KitRestore",
       "section": "imagen",
-      "status": "soon",
+      "status": "available",
+      "version": "1.0.2",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
-        "es": "Restaurar fotos y vídeos, más resolución y nitidez",
-        "en": "Restore photos and videos, upscale and sharpen"
+        "es": "Amplía, enfoca y restaura fotos con IA: hasta ×8, caras borrosas, fotos antiguas, ruido y arañazos",
+        "en": "Upscale, sharpen and restore photos with AI: up to ×8, blurry faces, old photos, noise and scratches"
       },
-      "replaces": "Topaz, Remini",
-      "benefits": []
+      "replaces": "Topaz Photo AI, Gigapixel, Remini, Let's Enhance",
+      "price": 59,
+      "launch_price": 49,
+      "buy": "https://buy.polar.sh/polar_cl_tbR9BzdFtRhSLK6qyWPW2LvoH8EDXlM7mBniZ3H2372",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html#descargar",
+      "benefits": [
+        "976c367a-fa07-40e4-849f-099a278017c1"
+      ],
+      "launch": {
+        "linux": [
+          "kitrestore"
+        ],
+        "windows": [
+          "KitRestore\\KitRestore.exe"
+        ],
+        "macos": [
+          "KitRestore.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.AppImage"
+      },
+      "module": {
+        "version": "1.0.2",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-linux.zip",
+          "sha256": "d8ca07632a8835ee6299117424383494bf1ab7d7fef00dcd8f6691138e5fc5a2",
+          "size": 187501349
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-windows.zip",
+          "sha256": "8500acd25b6aeaba765a8af9629185e4dfe72b3f4b3ecec3f54be544f1583b61",
+          "size": 119102258
+        }
+      }
     },
     {
-      "id": "kitpdf",
-      "name": "KitPDF",
+      "id": "pronto-oficina",
+      "name": "Oficina",
       "section": "oficina",
       "status": "soon",
       "icon": "📄",
       "color": "#ff8a5c",
       "tagline": {
-        "es": "Editar PDF, OCR, traducir y resumir documentos",
-        "en": "Edit PDF, OCR, translate and summarise documents"
+        "es": "Nuevos programas de oficina. Muy pronto.",
+        "en": "New office programs. Very soon."
       },
-      "replaces": "Adobe Acrobat, iLovePDF",
-      "benefits": []
-    },
-    {
-      "id": "kitoffice",
-      "name": "KitOffice",
-      "section": "oficina",
-      "status": "soon",
-      "icon": "🧾",
-      "color": "#3ddc84",
-      "tagline": {
-        "es": "Facturas y tickets a Excel automáticamente",
-        "en": "Invoices and receipts to spreadsheets automatically"
-      },
-      "replaces": "Nanonets, Rossum",
+      "replaces": "",
       "benefits": []
     }
   ],
@@ -576,14 +599,28 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.0",
+    "version": "2.0.3",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.0/Kitora_2.0.0_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.3/Kitora_2.0.3_amd64.AppImage"
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitrestore",
+      "date": "2026-12-02",
+      "kind": "new",
+      "product": "kitrestore",
+      "title": {
+        "es": "Nuevo: KitRestore, tus fotos como nuevas",
+        "en": "New: KitRestore, your photos like new"
+      },
+      "body": {
+        "es": "Amplía fotos hasta ×8, devuelve el detalle a caras borrosas, quita ruido y arañazos y recupera el color de fotos antiguas. Todo en tu ordenador y con pago único: Topaz Photo cuesta 199 $ al año.",
+        "en": "Upscale photos up to ×8, bring back detail to blurry faces, remove noise and scratches and recover the colour of old photos. All on your computer, one-time payment: Topaz Photo costs $199 a year."
+      }
+    },
     {
       "id": "2026-12-kitora-2",
       "date": "2026-12-01",
