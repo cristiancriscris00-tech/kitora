@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 16,
+  "seq": 17,
   "issued": "2026-12-03",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -961,14 +961,45 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.7",
+    "version": "2.0.8",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.7/Kitora_2.0.7_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.7/Kitora_2.0.7_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.7/Kitora_2.0.7_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_amd64.AppImage"
+    },
+    "files": {
+      "windows": {
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_x64-setup.exe",
+        "sha256": "60bf6ca39b1db14fea19e8fb935f5291bb2ad898e89d35b0578fd6529d51948c",
+        "size": 2586467
+      },
+      "deb": {
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_amd64.deb",
+        "sha256": "abfbe08e9a91938195218f3ad9ae59688615db8aed164489d10f276458d2d58b",
+        "size": 3864346
+      },
+      "appimage": {
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.8/Kitora_2.0.8_amd64.AppImage",
+        "sha256": "80508e7d4b774d564f0e2c2a26cf7f8e9461cc8c70976774c8c979ac8642d07b",
+        "size": 82180600
+      }
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitthumb-gratis",
+      "date": "2026-12-04",
+      "kind": "offer",
+      "product": "kitthumb",
+      "title": {
+        "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
+        "en": "Launch gift: KitThumb free with any purchase"
+      },
+      "body": {
+        "es": "Hasta el 31 de diciembre, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 €), para siempre. Te llega su clave en el mismo correo de la compra.",
+        "en": "Until 31 December, buy any Kitora program or bundle and you also get KitThumb (€25), yours forever. Its key arrives in the same purchase email."
+      }
+    },
     {
       "id": "2026-12-kitrestore",
       "date": "2026-12-02",
@@ -1125,5 +1156,24 @@
       "5": 40
     },
     "ready": true
+  },
+  "offer": {
+    "id": "2026-12-kitthumb-gratis",
+    "free": "kitthumb",
+    "from": "2026-12-04",
+    "until": "2026-12-31T23:59:59+01:00",
+    "on": true,
+    "title": {
+      "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
+      "en": "Launch gift: KitThumb free with any purchase"
+    },
+    "body": {
+      "es": "Hasta el 31 de diciembre, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 €), para siempre. Te llega su clave en el mismo correo de la compra.",
+      "en": "Until 31 December, buy any Kitora program or bundle and you also get KitThumb (€25), yours forever. Its key arrives in the same purchase email."
+    },
+    "short": {
+      "es": "🎁 Hasta el 31-dic: KitThumb gratis con cualquier compra",
+      "en": "🎁 Until 31 Dec: KitThumb free with any purchase"
+    }
   }
 }

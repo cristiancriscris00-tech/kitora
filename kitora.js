@@ -36,7 +36,8 @@
       b_up_note: "Te mandamos un enlace de pago con lo que ya pagaste descontado, y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
       b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
       b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
-      b_off: "−{d} %" },
+      b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-dic", gift_plus: "🎁 + {x} gratis de regalo",
+      gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-dic: no hace falta marcarlo." },
     en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
       b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
@@ -45,7 +46,8 @@
       b_up_note: "We send you a payment link with what you paid already taken off, and one new key for all of them.", b_up_btn: "Get my discounted link",
       b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
       b_approx: "approx.", b_key: "One single key for all your programs", b_rule_n: "{n} programs: −{d}%", b_rule_more: "{n} or more: −{d}%",
-      b_off: "−{d}%" }
+      b_off: "−{d}%", gift_free: "🎁 Free with any other purchase until 31 Dec", gift_plus: "🎁 + {x} free as a gift",
+      gift_pack: "🎁 {x} comes free with any purchase until 31 Dec: no need to tick it." }
   };
   var cat = null;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -57,6 +59,32 @@
     if (p.launch_price && p.launch_price < p.price)
       return '<div class="price">' + eur(p.launch_price) + '<s>' + eur(p.price) + '</s> <span class="offer">' + t.launch + '</span></div><div class="muted small">' + t.pay + "</div>";
     return '<div class="price">' + eur(p.price) + '</div><div class="muted small">' + t.pay + "</div>";
+  }
+  /* Oferta del catálogo (polar_oferta.py): solo mientras está puesta en Polar (on) y no ha pasado su fecha. */
+  function offer() {
+    var o = cat && cat.offer;
+    if (!o || !o.on || !o.free || !(Date.now() < Date.parse(o.until))) return null;
+    var f = (cat.products || []).filter(function (p) { return p.id === o.free; })[0];
+    return f ? { o: o, free: f } : null;
+  }
+  function giftNote(p) {
+    var of = offer(), t = T[lang];
+    if (!of || p.status !== "available" || !p.price) return "";
+    var txt = p.id === of.free.id ? t.gift_free : fmt(t.gift_plus, { x: of.free.name });
+    return '<div class="gift-k" style="margin:6px 0;font-weight:600;color:#ffd23f">' + esc(txt) + "</div>";
+  }
+  function offerBar() {
+    var of = offer(), bar = document.getElementById("offer-bar");
+    if (!of) { if (bar) bar.remove(); return; }
+    if (!bar) {
+      bar = document.createElement("a");
+      bar.id = "offer-bar";
+      bar.setAttribute("style", "display:block;text-align:center;padding:10px 16px;background:#ffd23f;color:#14110f;font-weight:600;text-decoration:none;font-size:15px");
+      document.body.insertBefore(bar, document.body.firstChild);
+    }
+    if (document.getElementById("crea-pack")) bar.removeAttribute("href");   // ya estás en «Crea tu pack»
+    else bar.href = "crea-tu-pack.html" + (lang === "en" ? "?lang=en" : "");
+    bar.textContent = (of.o.short || {})[lang] || (of.o.short || {}).es || "";
   }
   function card(p) {
     var t = T[lang];
@@ -70,7 +98,7 @@
       '<div class="ico">' + esc(p.icon) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
       "<p>" + esc((p.tagline || {})[lang] || (p.tagline || {}).es) + "</p>" +
       (p.replaces ? '<div class="alt">' + t.alt + esc(p.replaces) + "</div>" : "") +
-      (p.status === "available" ? price(p) : "") + '<div class="acts">' + acts + "</div></div>";
+      (p.status === "available" ? price(p) + giftNote(p) : "") + '<div class="acts">' + acts + "</div></div>";
   }
 
   /* «Crea tu pack»: el cliente marca programas y el precio sale del pack de esa combinación en el catálogo firmado. */
@@ -78,7 +106,10 @@
   function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] == null ? "" : o[k]; }); }
   function nowPrice(p) { return p.launch_price && p.launch_price < p.price ? p.launch_price : p.price; }
   /* Todos los programas de Kitora entran en el pack, de cualquier sección (también los que salgan). */
-  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price; }); }
+  function sellable() {
+    var of = offer();   // con la oferta, el programa regalado no se marca: va gratis con cualquier compra
+    return cat.products.filter(function (p) { return p.status === "available" && p.price && !(of && p.id === of.free.id); });
+  }
   /* Descuento de un pack de n programas: el de su tramo o, por encima del último, el último («5 o más»). */
   function discTiers() {
     var d = (cat.bundle || {}).discount || {};
@@ -190,6 +221,9 @@
     var owns = prods.map(function (p) {
       return '<label class="b-own"><input type="checkbox" data-own="' + esc(p.id) + '"' + (owned[p.id] ? " checked" : "") + "> " + esc(p.name) + "</label>";
     }).join("");
+    var of = offer();
+    if (of && want.length) sum += '<div class="gift-k" style="margin:6px 0;font-weight:600;color:#ffd23f">' + esc(fmt(t.gift_plus, { x: of.free.name })) + "</div>";
+    if (of) rows += '<p class="muted small" style="margin:8px 4px">' + esc(fmt(t.gift_pack, { x: of.free.name })) + "</p>";
     box.innerHTML = '<div class="b-grid"><div class="b-list">' + rows + "</div>" +
       '<aside class="b-sum"><div class="b-head">' + t.b_your + '</div><div class="b-rule muted small">' + esc(ruleText()) + "</div>" + sum +
       (hint ? '<div class="b-hint">' + hint + "</div>" : "") + '<div class="b-acts">' + cta + "</div>" +
@@ -210,6 +244,7 @@
   }
   function render() {
     if (!cat) return;
+    offerBar();
     var byId = {};
     cat.products.forEach(function (p) { byId[p.id] = p; });
     var box = document.getElementById("sections");
