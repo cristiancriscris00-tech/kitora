@@ -28,23 +28,23 @@
     render();
   };
   var T = {
-    es: { buy: "Comprar", soon: "Próximamente", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
+    es: { buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
       b_pick: "Marca los programas que quieres", b_your: "Tu pack", b_sep: "Por separado", b_save: "Ahorras ", b_buy_pack: "Comprar mi pack", b_buy_one: "Comprar ",
-      b_one: "Añade otro programa y ahorras un 25 %", b_add_all: "Por {d} más añade {x}: todos por {p}",
+      b_one: "Añade otro programa y ahorras un {d} %", b_add_all: "Por {d} más añade {x}: todos por {p}",
       b_add_next: "Añade otro y el descuento sube al {d} %", b_have: "¿Ya tienes alguno de estos programas?", b_have_sub: "Márcalo y te descontamos lo que pagaste.",
       b_own: "Ya lo tengo", b_owned_all: "Ya tienes todo lo que has marcado.", b_up_title: "Tu precio con lo que ya pagaste",
       b_up_note: "Te mandamos un enlace de pago con lo que ya pagaste descontado, y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
       b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
-      b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_2: "2 programas: −{d} %", b_rule_3: "3 programas: −{d} %", b_rule_all: "Todos: {p}",
+      b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
       b_off: "−{d} %" },
-    en: { buy: "Buy", soon: "Coming soon", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
+    en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
-      b_one: "Add another program and save 25%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
+      b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
       b_add_next: "Add another one and the discount goes up to {d}%", b_have: "Already own one of these programs?", b_have_sub: "Tick it and we take off what you paid.",
       b_own: "I own it", b_owned_all: "You already own everything you ticked.", b_up_title: "Your price after what you already paid",
       b_up_note: "We send you a payment link with what you paid already taken off, and one new key for all of them.", b_up_btn: "Get my discounted link",
       b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
-      b_approx: "approx.", b_key: "One single key for all your programs", b_rule_2: "2 programs: −{d}%", b_rule_3: "3 programs: −{d}%", b_rule_all: "All of them: {p}",
+      b_approx: "approx.", b_key: "One single key for all your programs", b_rule_n: "{n} programs: −{d}%", b_rule_more: "{n} or more: −{d}%",
       b_off: "−{d}%" }
   };
   var cat = null;
@@ -77,18 +77,29 @@
   var picked = null, owned = {};
   function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] == null ? "" : o[k]; }); }
   function nowPrice(p) { return p.launch_price && p.launch_price < p.price ? p.launch_price : p.price; }
-  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price && (p.section || "creadores") === "creadores"; }); }
+  /* Todos los programas de Kitora entran en el pack, de cualquier sección (también los que salgan). */
+  function sellable() { return cat.products.filter(function (p) { return p.status === "available" && p.price; }); }
+  /* Descuento de un pack de n programas: el de su tramo o, por encima del último, el último («5 o más»). */
+  function discTiers() {
+    var d = (cat.bundle || {}).discount || {};
+    return Object.keys(d).map(Number).filter(function (n) { return n > 1 && d[n]; }).sort(function (a, b) { return a - b; })
+      .map(function (n) { return [n, d[n]]; });
+  }
+  function discFor(n) {
+    var out = 0;
+    discTiers().forEach(function (t) { if (n >= t[0]) out = t[1]; });
+    return n > 1 ? out : 0;
+  }
   function packFor(ids) {
     var key = ids.slice().sort().join(",");
     return (cat.packs || []).filter(function (k) { return k.products.slice().sort().join(",") === key; })[0] || null;
   }
   function packPrice(k) { return k.launch_price || k.price; }
   function ruleText() {
-    var b = cat.bundle || {}, d = b.discount || {}, t = T[lang], out = [];
-    if (d["2"]) out.push(fmt(t.b_rule_2, { d: d["2"] }));
-    if (d["3"]) out.push(fmt(t.b_rule_3, { d: d["3"] }));
-    if (b.all_price) out.push(fmt(t.b_rule_all, { p: eur(b.all_price) }));
-    return out.join(" · ");
+    var t = T[lang], tiers = discTiers();
+    return tiers.map(function (x, i) {
+      return fmt(i === tiers.length - 1 && tiers.length > 1 ? t.b_rule_more : t.b_rule_n, { n: x[0], d: x[1] });
+    }).join(" · ");
   }
   function names(list) { return list.map(function (p) { return p.name; }).join(" + "); }
   function syncUrl() {
@@ -148,7 +159,7 @@
       var one = want[0];
       sum = '<div class="b-names">' + esc(one.name) + "</div>" + price(one);
       cta = safeUrl(one.buy) ? '<a class="btn b-cta" href="' + esc(one.buy) + '">' + t.b_buy_one + esc(one.name) + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>";
-      hint = t.b_one;
+      hint = fmt(t.b_one, { d: discFor(2) });
     } else {
       var pk = packFor(want.map(function (p) { return p.id; }));
       var pr = pk ? packPrice(pk) : sep;
@@ -170,10 +181,10 @@
         hint = '<button type="button" class="link-k" data-add="' + esc(miss.id) + '">' + fmt(t.b_add_all, { x: miss.name, p: eur(packPrice(allPk)), d: eur(Math.max(0, diff)) }) + "</button>";
       }
     } else if (!have.length && want.length >= 2 && want.length < prods.length - 1) {
-      var nd = ((cat.bundle || {}).discount || {})[String(want.length + 1)];
-      if (nd) hint = fmt(t.b_add_next, { d: nd });
+      var nd = discFor(want.length + 1);
+      if (nd > discFor(want.length)) hint = fmt(t.b_add_next, { d: nd });
     } else if (!have.length && want.length === 1) {
-      var d2 = ((cat.bundle || {}).discount || {})["2"];
+      var d2 = discFor(2);
       if (d2) hint = fmt(t.b_add_next, { d: d2 });
     }
     var owns = prods.map(function (p) {
@@ -209,6 +220,8 @@
         return '<section id="' + esc(s.id) + '"><div class="wrap"><div class="sec-head"><h2>' + esc(s.name[lang] || s.name.es) + '</h2><span class="muted">' +
           esc(s.desc[lang] || s.desc.es) + '</span></div><div class="cards">' + items.map(card).join("") + "</div></div></section>";
       }).join("");
+      /* «Próximamente» enseña solo algunas categorías: que nadie piense que Kitora se queda ahí */
+      box.innerHTML += '<section class="more-coming" style="padding-top:0;padding-bottom:0"><div class="wrap"><p class="muted" style="margin:0">✨ ' + T[lang].more_coming + "</p></div></section>";
     }
     var pk = document.getElementById("packs-cards");
     if (pk) {
