@@ -39,7 +39,7 @@
     <li><a href="#planes">Plan gratis y Kitclips completo</a></li>
     <li><a href="#faq">Preguntas frecuentes</a></li>
     <li><a href="#problemas">Problemas comunes</a></li>
-    <li><a href="#soporte">Soporte y reembolso</a></li>
+    <li><a href="#soporte">Soporte y devoluciones</a></li>
   </ol>
 </nav>
 
@@ -50,15 +50,14 @@
 <h2 id="requisitos">2. Requisitos del ordenador</h2>
 <table>
   <tr><th></th><th>Mínimo</th><th>Recomendado</th></tr>
-  <tr><td>Sistema</td><td>Windows 10/11 de 64 bits · macOS 13 o posterior (chip Apple o Intel) · Linux de 64 bits (Ubuntu 22.04, Debian 12 o posteriores)</td><td>Lo mismo, actualizado</td></tr>
-  <tr><td>Procesador</td><td>4 núcleos de 64 bits (Intel o AMD de 2015 en adelante)</td><td>8 núcleos o más, o Mac con chip M1, M2, M3 o M4</td></tr>
+  <tr><td>Sistema</td><td>Windows 10/11 de 64 bits · Linux de 64 bits (Ubuntu 22.04, Debian 12 o posteriores)</td><td>Lo mismo, actualizado</td></tr>
+  <tr><td>Procesador</td><td>4 núcleos de 64 bits (Intel o AMD de 2015 en adelante)</td><td>8 núcleos o más</td></tr>
   <tr><td>Memoria RAM</td><td>8 GB</td><td>16 GB</td></tr>
   <tr><td>Tarjeta gráfica</td><td>No hace falta</td><td>NVIDIA con 4 GB o más (transcribe de 5 a 10 veces más rápido)</td></tr>
   <tr><td>Disco</td><td>3 GB libres, más unas 2 veces el tamaño del vídeo</td><td>SSD con 20 GB libres</td></tr>
   <tr><td>Internet</td><td colspan="2">Para activar la licencia, pegar enlaces, y descargar voces, idiomas o B-roll la primera vez. Lo demás funciona sin conexión.</td></tr>
 </table>
 <p><b>Cuánto tarda</b> en un portátil normal de 4 núcleos sin tarjeta gráfica: un vídeo de 1 hora se analiza en unos 20 minutos, y cada clip tarda unos 30 segundos en crearse. Con una tarjeta NVIDIA el análisis baja a 2-4 minutos.</p>
-<p>En Mac hay dos descargas: una para Mac con chip Apple (M1, M2, M3, M4) y otra para Mac con procesador Intel. Para saber cuál es el tuyo: menú  → <b>Acerca de este Mac</b>.</p>
 
 <h2 id="instalar">3. Instalar</h2>
 <h3>Windows</h3>
@@ -66,15 +65,6 @@
   <li>Abre el archivo <code>Kitclips_…_x64-setup.exe</code> (o el <code>.msi</code>).</li>
   <li>Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Sale porque el programa es nuevo; no es un virus.</li>
   <li>Sigue el instalador y abre Kitclips desde el menú Inicio.</li>
-</ol>
-<h3>Mac</h3>
-<ol class="steps">
-  <li>Abre el archivo <code>.dmg</code> y arrastra <b>Kitclips</b> a la carpeta <b>Aplicaciones</b>.</li>
-  <li>La primera vez, en Aplicaciones, haz <b>clic derecho</b> (o <span class="kbd">Control</span> + clic) sobre Kitclips y elige <b>Abrir</b>. En el aviso, pulsa <b>Abrir</b> otra vez. Desde entonces se abre normal.</li>
-  <li>Si macOS dice que «está dañado» o no te deja abrirlo: ve a <b>Ajustes del Sistema → Privacidad y seguridad</b>, baja hasta el aviso de Kitclips y pulsa <b>Abrir igualmente</b>.</li>
-  <li>Si aun así no abre, abre la app <b>Terminal</b>, pega esta línea y pulsa Intro:
-    <pre><code>xattr -dr com.apple.quarantine /Applications/Kitclips.app</code></pre>
-  </li>
 </ol>
 <h3>Linux</h3>
 <ol class="steps">
@@ -95,7 +85,7 @@
 </ol>
 <dl>
   <dt>¿En cuántos equipos puedo usarla?</dt>
-  <dd>En 2 equipos a la vez, de cualquier sistema (por ejemplo, un PC con Windows y un Mac).</dd>
+  <dd>En 2 equipos a la vez, de cualquier sistema (por ejemplo, un PC con Windows y otro con Linux).</dd>
   <dt>Me he cambiado de ordenador</dt>
   <dd>En el equipo antiguo, abre la licencia y pulsa <b>Desactivar en este equipo</b>. Si ya no tienes el equipo antiguo, entra en el portal de cliente de Polar (enlace en tu email de compra) y quita ese equipo de tu clave, o escribe a soporte y lo liberamos.</dd>
   <dt>¿Necesito internet siempre?</dt>
@@ -232,8 +222,8 @@
 <dl>
   <dt>¿Mis vídeos se suben a algún sitio?</dt>
   <dd>No. Se procesan en tu ordenador. Solo se conecta a internet para lo que tú pidas: descargar un enlace, la licencia, el B-roll, las voces de doblaje o publicar en tus redes.</dd>
-  <dt>¿Por qué Windows o el Mac avisan al instalarlo? ¿Es seguro?</dt>
-  <dd>Avisan con cualquier programa que no compra un certificado de Microsoft o de Apple, no porque haya un problema. Descarga Kitclips solo desde la web oficial (kitora.website) y sigue los pasos de <a href="#instalar">Instalar</a>. También puedes comprobar que el archivo es el original con las sumas SHA-256 publicadas en la web. Kitclips no envía tus vídeos a ningún sitio, guarda tus claves cifradas y solo descarga sus componentes desde fuentes oficiales comprobando que no han sido modificados.</dd>
+  <dt>¿Por qué Windows avisa al instalarlo? ¿Es seguro?</dt>
+  <dd>Avisa con cualquier programa que no compra un certificado de Microsoft, no porque haya un problema. Descarga Kitclips solo desde la web oficial (kitora.website) y sigue los pasos de <a href="#instalar">Instalar</a>. También puedes comprobar que el archivo es el original con las sumas SHA-256 publicadas en la web. Kitclips no envía tus vídeos a ningún sitio, guarda tus claves cifradas y solo descarga sus componentes desde fuentes oficiales comprobando que no han sido modificados.</dd>
   <dt>¿Hay que pagar cada mes?</dt>
   <dd>No. Es un pago único, con todas las funciones y actualizaciones.</dd>
   <dt>¿Funciona sin tarjeta gráfica?</dt>
@@ -262,8 +252,6 @@
   <dd>Desactívala en uno de ellos (en la ventana de la licencia) o escribe a soporte.</dd>
   <dt>La licencia volvió al plan gratis</dt>
   <dd>Pasa si lleva más de 14 días sin conexión: conéctate a internet y abre la ventana de la licencia. Si el problema sigue, escribe a soporte.</dd>
-  <dt>En Mac dice que la app «está dañada»</dt>
-  <dd>No lo está: es el aviso de macOS para programas que no son de la App Store. Sigue los pasos de <a href="#instalar">Instalar → Mac</a>.</dd>
   <dt>En Windows sale «Windows protegió su PC»</dt>
   <dd>Pulsa «Más información» → «Ejecutar de todas formas».</dd>
   <dt>Los subtítulos tienen errores</dt>
@@ -272,9 +260,9 @@
   <dd>La primera vez necesitan internet para descargar la voz o buscar vídeos. Si no había conexión, el clip se crea igual y te avisa debajo.</dd>
 </dl>
 
-<h2 id="soporte">18. Soporte y reembolso</h2>
+<h2 id="soporte">18. Soporte y devoluciones</h2>
 <p><b>Soporte:</b> escribe a <a href="mailto:soporte@kitora.email">soporte@kitora.email</a> o entra en tu <a href="https://polar.sh/kitora/portal" target="_blank" rel="noopener noreferrer">portal de cliente de Polar</a>. Cuéntanos tu sistema (Windows o Linux) y qué ha pasado; si puedes, añade una captura.</p>
-<p><b>Reembolso:</b> si Kitclips no funciona en tu equipo, puedes pedir el reembolso en los 14 días siguientes a la compra desde el portal de cliente de Polar. Al reembolsar, la clave se desactiva.</p>
+<p><b>Sin devoluciones:</b> al pagar marcas una casilla con la que recibes la clave al momento y renuncias a los 14 días de desistimiento, como en casi todo el software descargable. Por eso, <b>prueba antes la versión gratis</b> (más limitada) para comprobar que funciona en tu ordenador. Si el programa no funciona como se anuncia, escribe a soporte: lo corregimos y, si no es posible, te devolvemos el dinero, como marca la ley.</p>
 <p>Las condiciones de uso completas están en la ventana de la licencia y en <a href="condiciones.html">condiciones de uso</a>.</p>
 
 <footer>Kitclips · Kitora. Esta guía se actualiza con cada versión.</footer>

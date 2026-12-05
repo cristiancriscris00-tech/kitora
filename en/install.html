@@ -8,7 +8,7 @@
 <header class="top"><div class="wrap row"><a class="brand" href="./"><span>K</span>Kitora</a><a class="lang" data-lang="es" href="../instalar.html" hreflang="es" title="Español">ES</a></div></header>
 <main class="doc">
 <h1>How to install Kitora programs</h1>
-<p class="lead">This works for Kitclips, KitAudio and the Kitora panel. They are new programs and don't carry Microsoft's and Apple's paid signature yet, so the first time your system shows a warning. That's normal: here is how to open them in 1 minute and how to check that your download is the original.</p>
+<p class="lead">This works for Kitclips, KitAudio and the Kitora panel. They are new programs and don't carry Microsoft's paid signature yet, so the first time your system shows a warning. That's normal: here is how to open them in 1 minute and how to check that your download is the original.</p>
 
 <h2 id="windows">Windows 10 and 11</h2>
 <ol>
@@ -18,17 +18,6 @@
 <li>If your browser says the file "isn't commonly downloaded", open the downloads list, click the three dots next to the file and choose <b>Keep</b> (in Edge, then <b>Show more → Keep anyway</b>).</li>
 </ol>
 <p class="muted small">Only the first time. After that it opens normally from the Start menu.</p>
-
-<h2 id="mac">Mac (Apple M1–M4 chip and Intel)</h2>
-<p>Pick the right download: Apple menu  → <b>About This Mac</b>. If it says "Chip Apple M…", download the <b>Apple</b> version (<code>aarch64</code>); if it says "Intel processor", the <b>Intel</b> version (<code>x64</code>).</p>
-<ol>
-<li>Open the <code>.dmg</code> and drag the program into the <b>Applications</b> folder.</li>
-<li>Open the program from Applications. A warning will say macOS cannot verify the developer. Click <b>OK</b> or <b>Done</b> (don't move it to the Trash).</li>
-<li>Go to <b>System Settings → Privacy &amp; Security</b>, scroll down to the program's notice and click <b>Open Anyway</b>. Confirm with your password or Touch ID and click <b>Open</b>.</li>
-</ol>
-<p>On macOS 14 or earlier this also works: in Applications, <b>right-click</b> (or Control-click) the program → <b>Open</b> → <b>Open</b>.</p>
-<p><b>If it says it "is damaged and can't be opened"</b> (this sometimes happens on Apple chip Macs), it isn't damaged: it's the "downloaded from the internet" flag. Open the <b>Terminal</b> app, paste this line (change the name for another program) and press Enter. Then open it normally.</p>
-<pre class="cmd"><code>xattr -dr com.apple.quarantine /Applications/Kitclips.app</code></pre>
 
 <h2 id="linux">Linux</h2>
 <ul>
@@ -40,7 +29,6 @@
 <p>Each release publishes a <a href="https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a> file with the fingerprint of every installer. Compute your file's and compare: if they match, it is exactly the one we published.</p>
 <ul>
 <li><b>Windows</b> (PowerShell): <code>Get-FileHash .\Kitclips_1.0.0_x64-setup.exe</code></li>
-<li><b>Mac</b> (Terminal): <code>shasum -a 256 Kitclips_1.0.0_aarch64.dmg</code></li>
 <li><b>Linux</b>: <code>sha256sum -c SHA256SUMS.txt --ignore-missing</code></li>
 </ul>
 
