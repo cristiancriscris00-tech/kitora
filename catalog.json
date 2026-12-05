@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 18,
-  "issued": "2026-12-03",
+  "seq": 19,
+  "issued": "2026-12-05",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://cristiancriscris00-tech.github.io/kitora/",
@@ -318,6 +318,55 @@
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-windows.zip",
           "sha256": "8500acd25b6aeaba765a8af9629185e4dfe72b3f4b3ecec3f54be544f1583b61",
           "size": 119102258
+        }
+      }
+    },
+    {
+      "id": "kitvid",
+      "name": "KitVid",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "🎞️",
+      "color": "#2ee6a6",
+      "tagline": {
+        "es": "Vídeos cortos automáticos para TikTok, Reels y Shorts: de una idea, un texto o un enlace a vídeo con voz, subtítulos y música",
+        "en": "Automatic short videos for TikTok, Reels and Shorts: from an idea, a text or a link to a video with voice, captions and music"
+      },
+      "replaces": "QuickTok, Revid, AutoShorts, Pictory, InVideo",
+      "price": 59,
+      "launch_price": 49,
+      "buy": "",
+      "download": "https://cristiancriscris00-tech.github.io/kitora/kitvid.html#descargar",
+      "benefits": [],
+      "launch": {
+        "linux": [
+          "kitvid"
+        ],
+        "windows": [
+          "KitVid\\KitVid.exe"
+        ],
+        "macos": [
+          "KitVid.app"
+        ]
+      },
+      "page": "https://cristiancriscris00-tech.github.io/kitora/kitvid.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_amd64.AppImage"
+      },
+      "module": {
+        "version": "1.0.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.0-linux.zip",
+          "sha256": "b42950435e006668dc323889a74f6f06b9aeadaa62a67ba712cc9cd9d4724f4d",
+          "size": 120066057
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.0-windows.zip",
+          "sha256": "0f31c3bd4e715490a2547a132131d1dfdf724c554d96d4080ac745f00d089f9d",
+          "size": 109221867
         }
       }
     },
@@ -961,31 +1010,45 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.9",
+    "version": "2.0.10",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_x64-setup.exe",
-        "sha256": "8b6f508fccd9cc3cfe8a141e096341eb09cdd97785b7a668b81a0bdc83b8034f",
-        "size": 2594378
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_x64-setup.exe",
+        "sha256": "a3030abe74c94772fa7ef9f248a3f58e06f48034c8767104b3dd332596ce5162",
+        "size": 2595976
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_amd64.deb",
-        "sha256": "e471d81ba63671dfb9ac77d7537433c00dfeae01089752764e29e43f4924b000",
-        "size": 3873412
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.deb",
+        "sha256": "e97ca15dded79150e4db47780d9c09b718c0d9bec34efa82e8af66e82671bcbd",
+        "size": 3875130
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.9/Kitora_2.0.9_amd64.AppImage",
-        "sha256": "a8ce5b5e072ca5d534e4ff6707516a9d432cd97eb3843f9b50f5cebb33d9a931",
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.AppImage",
+        "sha256": "196a8eb43123390fa2fac6708b19247ae76bda66e1e06ee452bf4e98d11a6177",
         "size": 82184696
       }
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitvid",
+      "date": "2026-12-05",
+      "kind": "new",
+      "product": "kitvid",
+      "title": {
+        "es": "Nuevo: KitVid, vídeos cortos en automático",
+        "en": "New: KitVid, short videos on autopilot"
+      },
+      "body": {
+        "es": "Escribe una idea, pega un texto o un enlace y KitVid prepara el guion, la voz, los subtítulos, las imágenes y la música. Todo en tu ordenador y con pago único: las webs de vídeos automáticos cobran cada mes.",
+        "en": "Type an idea, paste a text or a link and KitVid prepares the script, voice, captions, images and music. All on your computer, one-time payment: automatic video websites charge every month."
+      }
+    },
     {
       "id": "2026-12-kitthumb-gratis",
       "date": "2026-12-04",
