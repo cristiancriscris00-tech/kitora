@@ -4,8 +4,8 @@
   var lang = document.documentElement.lang === "en" ? "en" : "es";
   var root = document.body.getAttribute("data-root") || "";
   var T = {
-    es: { pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento" },
-    en: { pay: "One-time payment · yours forever", launch: "Launch offer" }
+    es: { pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-dic", gift_plus: "🎁 + {x} gratis de regalo" },
+    en: { pay: "One-time payment · yours forever", launch: "Launch offer", gift_free: "🎁 Free with any other purchase until 31 Dec", gift_plus: "🎁 + {x} free as a gift" }
   }[lang];
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -37,10 +37,23 @@
 
   var byId = {}, cat = null;
 
+  /* Oferta del catálogo (la misma regla que la portada): solo mientras está puesta en Polar (on) y no ha pasado su fecha. */
+  function offer() {
+    var o = cat && cat.offer;
+    if (!o || !o.on || !o.free || !(Date.now() < Date.parse(o.until)) || !byId[o.free]) return null;
+    return { o: o, free: byId[o.free] };
+  }
+  function giftHtml(p) {
+    var of = offer();
+    if (!of || !safeUrl(p.buy)) return "";
+    var txt = p.id === of.free.id ? T.gift_free : T.gift_plus.replace("{x}", of.free.name);
+    return '<div class="gift-k" style="margin:6px 0;font-weight:600;color:#ffd23f">' + esc(txt) + "</div>";
+  }
+
   function fill() {
     document.querySelectorAll("[data-price-of]").forEach(function (el) {
       var p = byId[el.getAttribute("data-price-of")];
-      if (p && p.status === "available" && p.price) el.innerHTML = priceHtml(p, el.hasAttribute("data-plain"));
+      if (p && p.status === "available" && p.price) el.innerHTML = priceHtml(p, el.hasAttribute("data-plain")) + (el.hasAttribute("data-plain") ? "" : giftHtml(p));
     });
     document.querySelectorAll("[data-buy-of]").forEach(function (a) {
       var p = byId[a.getAttribute("data-buy-of")];

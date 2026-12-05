@@ -1,11 +1,11 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 19,
+  "seq": 20,
   "issued": "2026-12-05",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
-  "web": "https://cristiancriscris00-tech.github.io/kitora/",
+  "web": "https://kitora.website/",
   "portal": "https://polar.sh/kitora/portal",
   "support_email": "soporte@kitora.email",
   "sections": [
@@ -56,11 +56,15 @@
         "es": "Clips verticales con IA desde vídeos largos",
         "en": "AI vertical clips from long videos"
       },
-      "replaces": "OpusClip, Vizard, Klap",
+      "replaces": "las suscripciones de clips con IA",
+      "replaces_txt": {
+        "es": "las suscripciones de clips con IA",
+        "en": "AI clip subscriptions"
+      },
       "price": 79,
       "launch_price": 69,
       "buy": "https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitclips.html#descargar",
+      "download": "https://kitora.website/kitclips.html#descargar",
       "benefits": [
         "bcb22009-7805-4b38-9001-3e320e63ad68"
       ],
@@ -75,15 +79,15 @@
           "Kitclips.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitclips.html",
+      "page": "https://kitora.website/kitclips.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64-setup.exe",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.deb",
         "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.AppImage"
       },
       "guide": {
-        "es": "https://cristiancriscris00-tech.github.io/kitora/guia.html",
-        "en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+        "es": "https://kitora.website/guia.html",
+        "en": "https://kitora.website/en/guide.html"
       },
       "module": {
         "version": "1.0.1",
@@ -111,11 +115,15 @@
         "es": "Voz de estudio, edición por texto, voz IA, transcripción y doblaje",
         "en": "Studio voice, edit by text, AI voice, transcription and dubbing"
       },
-      "replaces": "Adobe Podcast, Auphonic, Descript, ElevenLabs",
+      "replaces": "las suscripciones de audio y voz con IA",
+      "replaces_txt": {
+        "es": "las suscripciones de audio y voz con IA",
+        "en": "AI audio and voice subscriptions"
+      },
       "price": 49,
       "launch_price": 39,
       "buy": "https://buy.polar.sh/polar_cl_RTCV105758j7g3wJSgKgB26xCyvIDwRncjmaD2DXRMr",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#descargar",
+      "download": "https://kitora.website/kitaudio.html#descargar",
       "benefits": [
         "190729a6-66ee-4b2d-add1-756176bef010"
       ],
@@ -130,15 +138,15 @@
           "KitAudio.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html",
+      "page": "https://kitora.website/kitaudio.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_x64-setup.exe",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.deb",
         "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.AppImage"
       },
       "guide": {
-        "es": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#funciones",
-        "en": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html?lang=en#funciones"
+        "es": "https://kitora.website/kitaudio.html#funciones",
+        "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
       },
       "module": {
         "version": "1.0.1",
@@ -166,11 +174,15 @@
         "es": "Miniaturas y portadas para YouTube, TikTok e Instagram: quita el fondo, mejores fotogramas, pruebas A/B",
         "en": "Thumbnails and covers for YouTube, TikTok and Instagram: background removal, best frames, A/B tests"
       },
-      "replaces": "Canva, Pikzels, Thumbnail.ai, vidIQ",
+      "replaces": "las suscripciones de diseño de miniaturas",
+      "replaces_txt": {
+        "es": "las suscripciones de diseño de miniaturas",
+        "en": "thumbnail design subscriptions"
+      },
       "price": 35,
       "launch_price": 25,
       "buy": "https://buy.polar.sh/polar_cl_qtk9TqhzhqyZzbMWCV3CosE3dhpJM6Hxphcec2cwxnW",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html#descargar",
+      "download": "https://kitora.website/kitthumb.html#descargar",
       "benefits": [
         "1c02c204-eed6-4a29-9d1b-05ebdf3eb151"
       ],
@@ -185,7 +197,7 @@
           "KitThumb.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html",
+      "page": "https://kitora.website/kitthumb.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_x64-setup.exe",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_amd64.deb",
@@ -217,11 +229,15 @@
         "es": "Graba pantalla y cámara con zoom automático, edítalo por texto y expórtalo en vertical",
         "en": "Record screen and camera with auto zoom, edit by text and export vertical"
       },
-      "replaces": "Screen Studio, Loom, Camtasia",
+      "replaces": "las suscripciones de grabación de pantalla",
+      "replaces_txt": {
+        "es": "las suscripciones de grabación de pantalla",
+        "en": "screen recording subscriptions"
+      },
       "price": 59,
       "launch_price": 49,
       "buy": "https://buy.polar.sh/polar_cl_CDdX96Xne9Q7GwvrF8wqO07CIgfsTPZOQ1cvQ07LcJN",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitrec.html#descargar",
+      "download": "https://kitora.website/kitrec.html#descargar",
       "benefits": [
         "a163646b-9c45-44f6-a1af-420202076da5"
       ],
@@ -236,7 +252,7 @@
           "KitRec.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitrec.html",
+      "page": "https://kitora.website/kitrec.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_x64-setup.exe",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_amd64.deb",
@@ -282,11 +298,15 @@
         "es": "Amplía, enfoca y restaura fotos con IA: hasta ×8, caras borrosas, fotos antiguas, ruido y arañazos",
         "en": "Upscale, sharpen and restore photos with AI: up to ×8, blurry faces, old photos, noise and scratches"
       },
-      "replaces": "Topaz Photo AI, Gigapixel, Remini, Let's Enhance",
+      "replaces": "las suscripciones de mejora de fotos con IA",
+      "replaces_txt": {
+        "es": "las suscripciones de mejora de fotos con IA",
+        "en": "AI photo enhancement subscriptions"
+      },
       "price": 59,
       "launch_price": 49,
       "buy": "https://buy.polar.sh/polar_cl_tbR9BzdFtRhSLK6qyWPW2LvoH8EDXlM7mBniZ3H2372",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html#descargar",
+      "download": "https://kitora.website/kitrestore.html#descargar",
       "benefits": [
         "976c367a-fa07-40e4-849f-099a278017c1"
       ],
@@ -301,7 +321,7 @@
           "KitRestore.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitrestore.html",
+      "page": "https://kitora.website/kitrestore.html",
       "downloads": {
         "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_x64-setup.exe",
         "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.deb",
@@ -326,18 +346,22 @@
       "name": "KitVid",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "🎞️",
       "color": "#2ee6a6",
       "tagline": {
         "es": "Vídeos cortos automáticos para TikTok, Reels y Shorts: de una idea, un texto o un enlace a vídeo con voz, subtítulos y música",
         "en": "Automatic short videos for TikTok, Reels and Shorts: from an idea, a text or a link to a video with voice, captions and music"
       },
-      "replaces": "QuickTok, Revid, AutoShorts, Pictory, InVideo",
+      "replaces": "las suscripciones de vídeos automáticos",
+      "replaces_txt": {
+        "es": "las suscripciones de vídeos automáticos",
+        "en": "automatic video subscriptions"
+      },
       "price": 59,
       "launch_price": 49,
       "buy": "",
-      "download": "https://cristiancriscris00-tech.github.io/kitora/kitvid.html#descargar",
+      "download": "https://kitora.website/kitvid.html#descargar",
       "benefits": [],
       "launch": {
         "linux": [
@@ -350,23 +374,71 @@
           "KitVid.app"
         ]
       },
-      "page": "https://cristiancriscris00-tech.github.io/kitora/kitvid.html",
+      "page": "https://kitora.website/kitvid.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.0/KitVid_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_amd64.AppImage"
+      },
+      "module": {
+        "version": "1.0.1",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.1-linux.zip",
+          "sha256": "ea183b8fcf1ff24d16861be85eca08ddf747466f8677229f7579202841141d61",
+          "size": 120109273
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.1-windows.zip",
+          "sha256": "22a0bfc6b310e980f36dc27406907ebe23342bd6ef923620b1454540ab1d249d",
+          "size": 109226009
+        }
+      }
+    },
+    {
+      "id": "kitwrite",
+      "name": "KitWrite",
+      "section": "creadores",
+      "status": "available",
+      "version": "1.0.0",
+      "icon": "✍️",
+      "color": "#f0a93b",
+      "tagline": {
+        "es": "Artículos para Google escritos con tu propia IA y enviados a tu WordPress: estudia a los primeros resultados, escribe, puntúa y publica",
+        "en": "Articles for Google written with your own AI and sent to your WordPress: studies the top results, writes, scores and publishes"
+      },
+      "price": 59,
+      "launch_price": 49,
+      "buy": "",
+      "download": "https://kitora.website/kitwrite.html#descargar",
+      "benefits": [],
+      "launch": {
+        "linux": [
+          "kitwrite"
+        ],
+        "windows": [
+          "KitWrite\\KitWrite.exe"
+        ],
+        "macos": [
+          "KitWrite.app"
+        ]
+      },
+      "page": "https://kitora.website/kitwrite.html",
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_amd64.AppImage"
       },
       "module": {
         "version": "1.0.0",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.0-linux.zip",
-          "sha256": "b42950435e006668dc323889a74f6f06b9aeadaa62a67ba712cc9cd9d4724f4d",
-          "size": 120066057
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.0-linux.zip",
+          "sha256": "7c3406d4d2c8108e482a31e31d1a447c265a1a6ba5b9bd4d6b217eec51162997",
+          "size": 11543040
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.0-windows.zip",
-          "sha256": "0f31c3bd4e715490a2547a132131d1dfdf724c554d96d4080ac745f00d089f9d",
-          "size": 109221867
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.0-windows.zip",
+          "sha256": "6996b22450ba07b086dd30a8b4a1882e55c06a3b4c8d0b4e8458a2c91ce83471",
+          "size": 20426059
         }
       }
     },
@@ -1010,31 +1082,45 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.10",
+    "version": "2.0.11",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_x64-setup.exe",
-        "sha256": "a3030abe74c94772fa7ef9f248a3f58e06f48034c8767104b3dd332596ce5162",
-        "size": 2595976
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_x64-setup.exe",
+        "sha256": "f1ee5dc109eabf64b3959da683f8a1ac53af3d639b27514661c041a6ffb2ccbb",
+        "size": 2648723
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.deb",
-        "sha256": "e97ca15dded79150e4db47780d9c09b718c0d9bec34efa82e8af66e82671bcbd",
-        "size": 3875130
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.deb",
+        "sha256": "6d237c906adc616e18b28e744e3c68c2d45f3131b0e8ea6920823439f6a48d5b",
+        "size": 3949710
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.10/Kitora_2.0.10_amd64.AppImage",
-        "sha256": "196a8eb43123390fa2fac6708b19247ae76bda66e1e06ee452bf4e98d11a6177",
-        "size": 82184696
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.AppImage",
+        "sha256": "f341eed44b4ebacdff1a48ea3d6da584fab4b06c345d1aeaffec9447d47d7e59",
+        "size": 82262520
       }
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitwrite",
+      "date": "2026-12-05",
+      "kind": "new",
+      "product": "kitwrite",
+      "title": {
+        "es": "Nuevo: KitWrite, artículos para Google con tu propia IA",
+        "en": "New: KitWrite, articles for Google with your own AI"
+      },
+      "body": {
+        "es": "Dile una palabra clave: KitWrite estudia los primeros resultados, escribe el artículo por partes con tu IA, le pone nota SEO y lo envía a tu WordPress. Todo en tu ordenador y con pago único, sin cuotas ni pago por palabra.",
+        "en": "Give it a keyword: KitWrite studies the top results, writes the article section by section with your AI, scores its SEO and sends it to your WordPress. All on your computer, one-time payment, no monthly fees or per-word pricing."
+      }
+    },
     {
       "id": "2026-12-kitvid",
       "date": "2026-12-05",
@@ -1073,8 +1159,8 @@
         "en": "New: KitRestore, your photos like new"
       },
       "body": {
-        "es": "Amplía fotos hasta ×8, devuelve el detalle a caras borrosas, quita ruido y arañazos y recupera el color de fotos antiguas. Todo en tu ordenador y con pago único: Topaz Photo cuesta 199 $ al año.",
-        "en": "Upscale photos up to ×8, bring back detail to blurry faces, remove noise and scratches and recover the colour of old photos. All on your computer, one-time payment: Topaz Photo costs $199 a year."
+        "es": "Amplía fotos hasta ×8, devuelve el detalle a caras borrosas, quita ruido y arañazos y recupera el color de fotos antiguas. Todo en tu ordenador y con pago único: sin suscripciones ni créditos.",
+        "en": "Upscale photos up to ×8, bring back detail to blurry faces, remove noise and scratches and recover the colour of old photos. All on your computer, one-time payment: no subscriptions or credits."
       }
     },
     {
@@ -1139,10 +1225,10 @@
         "es": "Tu primer clip en 5 minutos",
         "en": "Your first clip in 5 minutes"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#primer-clip",
+      "url": "https://kitora.website/guia.html#primer-clip",
       "minutes": 5,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      "url_en": "https://kitora.website/en/guide.html"
     },
     {
       "product": "kitclips",
@@ -1150,10 +1236,10 @@
         "es": "El editor: subtítulos, cortes y encuadre",
         "en": "The editor: subtitles, cuts and framing"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#editor",
+      "url": "https://kitora.website/guia.html#editor",
       "minutes": 6,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      "url_en": "https://kitora.website/en/guide.html"
     },
     {
       "product": "kitclips",
@@ -1161,10 +1247,10 @@
         "es": "Tu marca: logo, colores y estilos",
         "en": "Your brand: logo, colours and styles"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#marca",
+      "url": "https://kitora.website/guia.html#marca",
       "minutes": 3,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      "url_en": "https://kitora.website/en/guide.html"
     },
     {
       "product": "kitclips",
@@ -1172,10 +1258,10 @@
         "es": "Carpeta vigilada: clips automáticos",
         "en": "Watched folder: automatic clips"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#carpeta",
+      "url": "https://kitora.website/guia.html#carpeta",
       "minutes": 3,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      "url_en": "https://kitora.website/en/guide.html"
     },
     {
       "product": "kitclips",
@@ -1183,10 +1269,10 @@
         "es": "Problemas frecuentes",
         "en": "Troubleshooting"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/guia.html#problemas",
+      "url": "https://kitora.website/guia.html#problemas",
       "minutes": 4,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/en/guide.html"
+      "url_en": "https://kitora.website/en/guide.html"
     },
     {
       "product": "kitaudio",
@@ -1194,10 +1280,10 @@
         "es": "Todas las funciones de KitAudio",
         "en": "Every KitAudio feature"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html#funciones",
+      "url": "https://kitora.website/kitaudio.html#funciones",
       "minutes": 4,
       "kind": "guide",
-      "url_en": "https://cristiancriscris00-tech.github.io/kitora/kitaudio.html?lang=en#funciones"
+      "url_en": "https://kitora.website/kitaudio.html?lang=en#funciones"
     },
     {
       "product": "kitthumb",
@@ -1205,13 +1291,13 @@
         "es": "Tu primera miniatura en 3 minutos",
         "en": "Your first thumbnail in 3 minutes"
       },
-      "url": "https://cristiancriscris00-tech.github.io/kitora/kitthumb.html#descargar",
+      "url": "https://kitora.website/kitthumb.html#descargar",
       "minutes": 3,
       "kind": "guide"
     }
   ],
   "bundle": {
-    "page": "https://cristiancriscris00-tech.github.io/kitora/crea-tu-pack.html",
+    "page": "https://kitora.website/crea-tu-pack.html",
     "discount": {
       "2": 20,
       "3": 30,

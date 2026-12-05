@@ -18,6 +18,12 @@
       if (!a.hasAttribute("data-href-es")) a.setAttribute("data-href-es", a.getAttribute("href"));
       a.setAttribute("href", a.getAttribute(lang === "en" ? "data-href-en" : "data-href-es"));
     });
+    /* título de la pestaña en el idioma elegido (<meta name="title-en">) */
+    var te = document.querySelector('meta[name="title-en"]');
+    if (te) {
+      if (!document.documentElement.hasAttribute("data-title-es")) document.documentElement.setAttribute("data-title-es", document.title);
+      document.title = lang === "en" ? te.getAttribute("content") : document.documentElement.getAttribute("data-title-es");
+    }
     var sel = document.getElementById("lang");
     if (sel) sel.value = lang;
   }
@@ -37,7 +43,7 @@
       b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
       b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
       b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-dic", gift_plus: "🎁 + {x} gratis de regalo",
-      gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-dic: no hace falta marcarlo." },
+      gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-dic: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
     en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
       b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
@@ -47,7 +53,7 @@
       b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
       b_approx: "approx.", b_key: "One single key for all your programs", b_rule_n: "{n} programs: −{d}%", b_rule_more: "{n} or more: −{d}%",
       b_off: "−{d}%", gift_free: "🎁 Free with any other purchase until 31 Dec", gift_plus: "🎁 + {x} free as a gift",
-      gift_pack: "🎁 {x} comes free with any purchase until 31 Dec: no need to tick it." }
+      gift_pack: "🎁 {x} comes free with any purchase until 31 Dec: no need to tick it.", gift_word: "Free", soon_line: "Coming soon: {x}.", b_calc: "Separately {a} = {s} · with the pack's −{d}%: {p}" }
   };
   var cat = null;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -69,7 +75,7 @@
   }
   function giftNote(p) {
     var of = offer(), t = T[lang];
-    if (!of || p.status !== "available" || !p.price) return "";
+    if (!of || p.status !== "available" || !p.price || !safeUrl(p.buy)) return "";   // sin enlace de compra aún no hay regalo que prometer
     var txt = p.id === of.free.id ? t.gift_free : fmt(t.gift_plus, { x: of.free.name });
     return '<div class="gift-k" style="margin:6px 0;font-weight:600;color:#ffd23f">' + esc(txt) + "</div>";
   }
@@ -86,6 +92,7 @@
     else bar.href = "crea-tu-pack.html" + (lang === "en" ? "?lang=en" : "");
     bar.textContent = (of.o.short || {})[lang] || (of.o.short || {}).es || "";
   }
+  function rep(p) { var r = p.replaces_txt || {}; return r[lang] || r.es || p.replaces || ""; }
   function card(p) {
     var t = T[lang];
     var acts = "";
@@ -97,7 +104,7 @@
     return '<div class="pcard ' + esc(p.status) + '" style="--c:' + esc(p.color || "#333") + '">' +
       '<div class="ico">' + esc(p.icon) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
       "<p>" + esc((p.tagline || {})[lang] || (p.tagline || {}).es) + "</p>" +
-      (p.replaces ? '<div class="alt">' + t.alt + esc(p.replaces) + "</div>" : "") +
+      (rep(p) ? '<div class="alt">' + t.alt + esc(rep(p)) + "</div>" : "") +
       (p.status === "available" ? price(p) + giftNote(p) : "") + '<div class="acts">' + acts + "</div></div>";
   }
 
@@ -108,7 +115,8 @@
   /* Todos los programas de Kitora entran en el pack, de cualquier sección (también los que salgan). */
   function sellable() {
     var of = offer();   // con la oferta, el programa regalado no se marca: va gratis con cualquier compra
-    return cat.products.filter(function (p) { return p.status === "available" && p.price && !(of && p.id === of.free.id); });
+    // solo lo que ya se puede comprar: un programa sin enlace de compra (aún en pruebas) no entra en ningún pack
+    return cat.products.filter(function (p) { return p.status === "available" && p.price && safeUrl(p.buy) && !(of && p.id === of.free.id); });
   }
   /* Descuento de un pack de n programas: el de su tramo o, por encima del último, el último («5 o más»). */
   function discTiers() {
@@ -196,7 +204,8 @@
       var pr = pk ? packPrice(pk) : sep;
       var off = sep ? Math.round(100 * (sep - pr) / sep) : 0;
       if (pk && pk.discount_pct) off = pk.discount_pct;
-      sum = '<div class="b-names">' + esc(names(want)) + '</div><div class="b-price">' + eur(pr) + (pr < sep ? "<s>" + eur(sep) + "</s>" : "") +
+      var calc = pr < sep ? '<div class="muted small" style="margin:4px 0">' + esc(fmt(t.b_calc, { a: want.map(function (p) { return eur(nowPrice(p)); }).join(" + "), s: eur(sep), d: off, p: eur(pr) })) + "</div>" : "";
+      sum = '<div class="b-names">' + esc(names(want)) + "</div>" + calc + '<div class="b-price">' + eur(pr) + (pr < sep ? "<s>" + eur(sep) + "</s>" : "") +
         (off ? ' <span class="b-off">' + fmt(t.b_off, { d: off }) + "</span>" : "") + "</div>" +
         (pr < sep ? '<div class="save">' + t.b_save + eur(sep - pr) + "</div>" : "") +
         '<div class="muted small"><span class="offer-k">' + t.launch + "</span> · " + t.pay + "</div>";
@@ -223,7 +232,11 @@
     }).join("");
     var of = offer();
     if (of && want.length) sum += '<div class="gift-k" style="margin:6px 0;font-weight:600;color:#ffd23f">' + esc(fmt(t.gift_plus, { x: of.free.name })) + "</div>";
-    if (of) rows += '<p class="muted small" style="margin:8px 4px">' + esc(fmt(t.gift_pack, { x: of.free.name })) + "</p>";
+    /* el programa regalado sale en la lista ya marcado y sin poder quitarlo: se ve que va incluido gratis */
+    if (of) rows += '<label class="b-item on own" style="--c:' + esc(of.free.color || "#ffd23f") + ';opacity:1">' +
+      '<input type="checkbox" checked disabled><span class="b-ico">' + esc(of.free.icon) + '</span><span class="b-txt"><b>' + esc(of.free.name) +
+      ' 🎁</b><span>' + esc(fmt(t.gift_pack, { x: of.free.name })) + '</span></span><span class="b-pr" style="color:#ffd23f">' + t.gift_word +
+      (nowPrice(of.free) ? "<s>" + eur(nowPrice(of.free)) + "</s>" : "") + "</span></label>";
     box.innerHTML = '<div class="b-grid"><div class="b-list">' + rows + "</div>" +
       '<aside class="b-sum"><div class="b-head">' + t.b_your + '</div><div class="b-rule muted small">' + esc(ruleText()) + "</div>" + sum +
       (hint ? '<div class="b-hint">' + hint + "</div>" : "") + '<div class="b-acts">' + cta + "</div>" +
@@ -250,13 +263,22 @@
     var box = document.getElementById("sections");
     if (box) {
       box.innerHTML = cat.sections.map(function (s) {
-        var items = cat.products.filter(function (p) { return p.section === s.id; });
+        var items = cat.products.filter(function (p) { return p.section === s.id && p.status !== "soon"; });
         if (!items.length) return "";
         return '<section id="' + esc(s.id) + '"><div class="wrap"><div class="sec-head"><h2>' + esc(s.name[lang] || s.name.es) + '</h2><span class="muted">' +
           esc(s.desc[lang] || s.desc.es) + '</span></div><div class="cards">' + items.map(card).join("") + "</div></div></section>";
       }).join("");
       /* «Próximamente» enseña solo algunas categorías: que nadie piense que Kitora se queda ahí */
-      box.innerHTML += '<section class="more-coming" style="padding-top:0;padding-bottom:0"><div class="wrap"><p class="muted" style="margin:0">✨ ' + T[lang].more_coming + "</p></div></section>";
+      /* lo que está por llegar va en una sola línea discreta (solo categorías, nunca nombres de programas) */
+      var soonSecs = cat.sections.filter(function (s) { return cat.products.some(function (p) { return p.section === s.id && p.status === "soon"; }); })
+        .map(function (s) { return s.name[lang] || s.name.es; });
+      box.innerHTML += '<section class="more-coming" style="padding-top:0;padding-bottom:0"><div class="wrap"><p class="muted" style="margin:0">✨ ' +
+        (soonSecs.length ? esc(fmt(T[lang].soon_line, { x: soonSecs.join(" · ") })) + " " : "") + T[lang].more_coming + "</p></div></section>";
+      /* el menú no enlaza a secciones que aún no tienen programas */
+      document.querySelectorAll('nav a[href^="#"]').forEach(function (l) {
+        var id = l.getAttribute("href").slice(1);
+        if (cat.sections.some(function (s) { return s.id === id; })) l.hidden = !document.getElementById(id);
+      });
     }
     var pk = document.getElementById("packs-cards");
     if (pk) {
@@ -272,6 +294,9 @@
           '<div class="acts">' + (safeUrl(k.buy) ? '<a class="btn" href="' + esc(k.buy) + '">' + t.buy + "</a>" : '<span class="badge-k">' + t.buysoon + "</span>") + "</div></div>";
       }).join("");
     }
+    /* Textos fijos de la oferta (p. ej. en la ficha del programa regalado): data-offer="on" solo mientras dura, "off" el resto del tiempo */
+    var ofOn = !!offer();
+    document.querySelectorAll("[data-offer]").forEach(function (el) { el.hidden = (el.getAttribute("data-offer") === "on") !== ofOn; });
     var on = bundleReady();
     document.querySelectorAll("[data-bundle]").forEach(function (el) { el.hidden = (el.getAttribute("data-bundle") === "on") !== on; });
     if (!on && document.body.hasAttribute("data-bundle-page")) { location.replace("index.html" + (lang === "en" ? "?lang=en" : "") + "#packs"); return; }
@@ -294,6 +319,29 @@
     document.querySelectorAll("[data-buy-of]").forEach(function (a) {
       var p = byId[a.getAttribute("data-buy-of")];
       if (p && safeUrl(p.buy)) { a.href = p.buy; a.style.display = ""; } else a.style.display = "none";
+    });
+    /* Ficha de cada programa: el recuadro de precio dice lo mismo que la portada (regalo de la oferta, o «compra muy pronto»
+       si aún no tiene enlace de compra; entonces tampoco se ofrece meterlo en un pack). */
+    var ofp = offer();
+    document.querySelectorAll(".plan.main").forEach(function (box) {
+      var a = box.querySelector("[data-buy-of]"), p = a && byId[a.getAttribute("data-buy-of")];
+      if (!p) return;
+      var amount = box.querySelector(".amount"), extra = box.querySelector(".plan-extra-k");
+      // el precio sale siempre del catálogo firmado: así coincide con la portada, el pack y Polar
+      if (amount && p.price) amount.innerHTML = p.launch_price && p.launch_price < p.price ? eur(p.launch_price) + " <s>" + eur(p.price) + "</s>" : eur(p.price);
+      if (extra) extra.remove();
+      var packLine = box.querySelector('a[href*="crea-tu-pack.html"]');
+      packLine = packLine && packLine.closest("p");
+      var html = "";
+      if (!safeUrl(p.buy)) html = '<span class="badge-k">' + T[lang].buysoon + "</span>";
+      else if (ofp && p.id !== ofp.free.id) html = giftNote(p);
+      if (packLine && !packLine.hasAttribute("data-offer")) packLine.hidden = !safeUrl(p.buy);
+      if (html && amount) {
+        var d = document.createElement("div");
+        d.className = "plan-extra-k";
+        d.innerHTML = html;
+        amount.insertAdjacentElement("afterend", d);
+      }
     });
   }
   applyLang();
