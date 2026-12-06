@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 20,
-  "issued": "2026-12-05",
+  "seq": 21,
+  "issued": "2026-12-06",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -90,16 +90,16 @@
         "en": "https://kitora.website/en/guide.html"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-linux.zip",
-          "sha256": "f705dd80afcd66caa90e7cefd1714f81796c7a62a7601ffefec5e2699ac5f676",
-          "size": 379033532
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.2-linux.zip",
+          "sha256": "8fcb3bdb1fe32497cc4a4f8716259e6f6a417e5df2773c4a38bbe223879f41c8",
+          "size": 379035342
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.1-windows.zip",
-          "sha256": "56fdf7e2e800f07ec423848663418915056a3df4a9415756f8ff94c9afb4ebd7",
-          "size": 230422914
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.2-windows.zip",
+          "sha256": "8c3dd8293bf92874d3efc0102a52cae80cf932f3e9761933c1cd9144935bbe93",
+          "size": 230424724
         }
       }
     },
@@ -108,7 +108,7 @@
       "name": "KitAudio",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
@@ -140,25 +140,25 @@
       },
       "page": "https://kitora.website/kitaudio.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.1/KitAudio_1.0.1_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_amd64.AppImage"
       },
       "guide": {
         "es": "https://kitora.website/kitaudio.html#funciones",
         "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.1-linux.zip",
-          "sha256": "a55b7037e2e5147a970bbe8e2f5b7c2b6f2b1cb5028fdf515c8513e74888b35b",
-          "size": 258392943
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.2-linux.zip",
+          "sha256": "158bafd184b530c44c671c48e9901ca65b5daa0bf80c4443e95f1ed630785ddf",
+          "size": 258400102
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.1-windows.zip",
-          "sha256": "096438a41482e69fdeeccba2c2d6c5a1b913a557a5f86a81d5c0d90de62c04e9",
-          "size": 176501064
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.2-windows.zip",
+          "sha256": "7dfcb95db598536b1754ac18cb6868fd890c5407cb7cf594ed0bb747ef8fa172",
+          "size": 176518685
         }
       }
     },
@@ -167,7 +167,7 @@
       "name": "KitThumb",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "🖼️",
       "color": "#ff4f6d",
       "tagline": {
@@ -199,21 +199,21 @@
       },
       "page": "https://kitora.website/kitthumb.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.1/KitThumb_1.0.1_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.1-linux.zip",
-          "sha256": "09b9aa69d17b8f32403ef5a464088417ca19815c2f70cb99351dae4d55ce25b0",
-          "size": 227544072
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.2-linux.zip",
+          "sha256": "25851f5668ba6a9f21ef0a6b6c1fada3a58ce87a16efb9bfd928d78594a5432e",
+          "size": 227598616
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.1-windows.zip",
-          "sha256": "a3768558e435c269e4be87b8460774f64eb2dab0fef22dd42acd11b39a40f87c",
-          "size": 164399581
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.2-windows.zip",
+          "sha256": "a216a84610dec7d3a55130f387fc4d29df676b7b5b2af0c462967e68538d4eaa",
+          "size": 164414551
         }
       }
     },
@@ -222,7 +222,7 @@
       "name": "KitRec",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "🎥",
       "color": "#ff4d5e",
       "tagline": {
@@ -254,21 +254,21 @@
       },
       "page": "https://kitora.website/kitrec.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.1/KitRec_1.0.1_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.1-linux.zip",
-          "sha256": "3858fcf175bfcd0cd24d9d2842f82feb453f0c53a6d5bd0969177bafad9c1017",
-          "size": 345207330
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.2-linux.zip",
+          "sha256": "394e05461a8dc09b6d80e3a95abb2134259af7fb02ab57c9278d9cb389b812d0",
+          "size": 345251295
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.1-windows.zip",
-          "sha256": "8ee067f2b5935abe16c375d8b7c935ac9f82039c0dcd3a77899750e40c6331a3",
-          "size": 221407186
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.2-windows.zip",
+          "sha256": "151eadde7fe0bb90f3985fa607cb67fd6802f5f090a24a6b25db0f622713da9b",
+          "size": 221427378
         }
       }
     },
@@ -291,7 +291,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -323,21 +323,21 @@
       },
       "page": "https://kitora.website/kitrestore.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.2/KitRestore_1.0.2_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-linux.zip",
-          "sha256": "d8ca07632a8835ee6299117424383494bf1ab7d7fef00dcd8f6691138e5fc5a2",
-          "size": 187501349
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.3-linux.zip",
+          "sha256": "c93c7b518a3703ab329079d4ea65e7ae0fd01b732f524c84ae320c3ac88e2ec4",
+          "size": 187552272
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.2-windows.zip",
-          "sha256": "8500acd25b6aeaba765a8af9629185e4dfe72b3f4b3ecec3f54be544f1583b61",
-          "size": 119102258
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.3-windows.zip",
+          "sha256": "7b654597633005a40e76ec14473dc6c71cdfd92a364fdaad596196a198e06ce5",
+          "size": 119115530
         }
       }
     },
@@ -346,7 +346,7 @@
       "name": "KitVid",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "icon": "🎞️",
       "color": "#2ee6a6",
       "tagline": {
@@ -360,9 +360,11 @@
       },
       "price": 59,
       "launch_price": 49,
-      "buy": "",
+      "buy": "https://buy.polar.sh/polar_cl_T2AVrtxOJzzk6gTuj2QxwCyzGYEJ6DmmS74PD4ALpYE",
       "download": "https://kitora.website/kitvid.html#descargar",
-      "benefits": [],
+      "benefits": [
+        "5f136dbc-5cb5-4098-9a69-c36dda43aa8f"
+      ],
       "launch": {
         "linux": [
           "kitvid"
@@ -376,21 +378,21 @@
       },
       "page": "https://kitora.website/kitvid.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.1/KitVid_1.0.1_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.2/KitVid_1.0.2_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.2/KitVid_1.0.2_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.2/KitVid_1.0.2_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.1",
+        "version": "1.0.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.1-linux.zip",
-          "sha256": "ea183b8fcf1ff24d16861be85eca08ddf747466f8677229f7579202841141d61",
-          "size": 120109273
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.2-linux.zip",
+          "sha256": "aceaac8694494859a70816f528997f4f1b1b4d727edc8273bce628d7872363e4",
+          "size": 111216854
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.1-windows.zip",
-          "sha256": "22a0bfc6b310e980f36dc27406907ebe23342bd6ef923620b1454540ab1d249d",
-          "size": 109226009
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.2-windows.zip",
+          "sha256": "4c8027878ca7ca7d5188f64ca43716d2bf821b4324b1be343290905feac33ae6",
+          "size": 109233130
         }
       }
     },
@@ -399,7 +401,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -408,9 +410,11 @@
       },
       "price": 59,
       "launch_price": 49,
-      "buy": "",
+      "buy": "https://buy.polar.sh/polar_cl_x0UKZMsrPUp84varNnzOfxdA8aTTJ3wH6dpdC49Tonf",
       "download": "https://kitora.website/kitwrite.html#descargar",
-      "benefits": [],
+      "benefits": [
+        "e11d2b44-7d4a-4744-8ebf-c028dfd298b2"
+      ],
       "launch": {
         "linux": [
           "kitwrite"
@@ -424,21 +428,21 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.0/KitWrite_1.0.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.1/KitWrite_1.0.1_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.1/KitWrite_1.0.1_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.1/KitWrite_1.0.1_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.0-linux.zip",
-          "sha256": "7c3406d4d2c8108e482a31e31d1a447c265a1a6ba5b9bd4d6b217eec51162997",
-          "size": 11543040
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.1-linux.zip",
+          "sha256": "c767b657b1952e60de51aa4fa926c71a61f6c4a191ce9ead987ec8322df289c2",
+          "size": 17772742
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.0-windows.zip",
-          "sha256": "6996b22450ba07b086dd30a8b4a1882e55c06a3b4c8d0b4e8458a2c91ce83471",
-          "size": 20426059
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.1-windows.zip",
+          "sha256": "bbb784e3cd51fb687eba0673a70a781a7af9a75d94f926cfdba9cd308c4eb7b2",
+          "size": 20429740
         }
       }
     },
@@ -459,11 +463,228 @@
   ],
   "packs": [
     {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Todo Kitora: los 7 programas",
+        "en": "All of Kitora: the 7 programs"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Todos los programas de Kitora con un 40 % de descuento. Una sola clave.",
+        "en": "Every Kitora program with 40% off. One single key."
+      },
+      "price": 329,
+      "launch_price": 197,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_B0wIWLFu6cjdvf9zWTTddN72K5omP2Mp1yvad0dGu5r",
+      "benefits": [
+        "54a25646-b687-4094-8bf4-5267ccac0a3e"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitVid",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 280,
+      "launch_price": 168,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_iogHuboqpIjUymb3gjb8h036FoG1jN0iwWlT43YadJ1",
+      "benefits": [
+        "154e73ab-0b17-4192-ae20-76e4426d9155"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 280,
+      "launch_price": 168,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_rFeRShPV1HkeAmDlaOuM8HR2cOcQMK3XMeqjr4KGghr",
+      "benefits": [
+        "dd937afb-6345-4b08-b6d7-52b416a799b4"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 280,
+      "launch_price": 168,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_3rpmsg8U6FqreOqafNq4VULiJm6zSEn7BTTlh2IdFOc",
+      "benefits": [
+        "be075fa6-4b4a-4ade-99cf-938bd65ebe38"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 280,
+      "launch_price": 168,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_ZqtyKpDuWdwGaTXOkUJmSMXm1b4jtmjzG9Fep2dvdLZ",
+      "benefits": [
+        "ac4889b9-0b9e-48e1-a867-fdae14d394fc"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 304,
+      "launch_price": 182,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_8Y7m6oQ0F4T48BNYis4UoyKf2ZXcti0oUKmtQ0IJAYM",
+      "benefits": [
+        "9126106e-27cf-423f-b3b5-284e3f986ecc"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 290,
+      "launch_price": 174,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_u542W42AhIQAQKRh7eN1WDuWMu8e2TOuRN9Tz2VhEOo",
+      "benefits": [
+        "0207bb33-74a0-4176-a4e3-1d53afc742ba"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitAudio + KitThumb + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
+        "en": "6-program bundle: 40% off. One single key."
+      },
+      "price": 260,
+      "launch_price": 156,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_gsBdhwmV6zKvlEyGWh7TPZNQhw6sVTa4xvDC40sT9BZ",
+      "benefits": [
+        "441577d7-b2d6-4b68-8957-10fba7d64957"
+      ]
+    },
+    {
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb",
       "combo": true,
       "name": {
-        "es": "Todo Kitora: los 5 programas",
-        "en": "All of Kitora: the 5 programs"
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore"
       },
       "products": [
         "kitclips",
@@ -473,8 +694,8 @@
         "kitrestore"
       ],
       "tagline": {
-        "es": "Todos los programas de Kitora con un 40 % de descuento. Una sola clave.",
-        "en": "Every Kitora program with 40% off. One single key."
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
       },
       "price": 231,
       "launch_price": 139,
@@ -482,6 +703,526 @@
       "buy": "https://buy.polar.sh/polar_cl_bnPMQc9z6g9AOJWKGceqi6hogr68GN9N6oq7t09cYPW",
       "benefits": [
         "06d22cf2-98d3-4296-a6b0-f7d4d06b716f"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitVid",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 231,
+      "launch_price": 139,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_uTW6a3FiXb0G4GhGMRRQ87Lkf7RqaCv1gEbJf2sLPgX",
+      "benefits": [
+        "0e5f37c8-cac9-45bd-b6e5-c57ffc333b94"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 231,
+      "launch_price": 139,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_3yeWcACrAbrSmFnbftAjDuBzTZnq6MR39S2L100Rv0N",
+      "benefits": [
+        "403895b4-75e0-43a7-ac22-12262f536235"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid",
+        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 231,
+      "launch_price": 139,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_GfwcrGVAWURvyffHiX8uZMoIkH7HIW9bZ1mS33wHa5N",
+      "benefits": [
+        "cb825f3c-0e5e-42f4-a33a-f48faea40add"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 231,
+      "launch_price": 139,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_DdYiabzgza2XDPX4GLnf4oKO6odQBryKlO4lm2BIKnq",
+      "benefits": [
+        "c666e89d-9163-44dc-899a-a42ca9cbb7be"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 231,
+      "launch_price": 139,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_330Ps2twEeP1bGsICGYQNxE5ttOMLeTFatFBN0hcluE",
+      "benefits": [
+        "f4500ec9-315c-4bf8-b5fe-e0cb3c54e7ca"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitVid",
+        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 255,
+      "launch_price": 153,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_FwPcT0G0WhUL1Pn5ixm9dV5UZ3cIZRGVhLCYZ312djO",
+      "benefits": [
+        "c76fb713-7e2d-46ff-8ce7-386170da3e33"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitWrite",
+        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 255,
+      "launch_price": 153,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_Mhi46vMqycVZewlQaFAf29RG3MYl7LwdBqdEH4QfQ0z",
+      "benefits": [
+        "de2b14e6-c619-460b-9fba-2401ab9228e2"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 255,
+      "launch_price": 153,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_4Rf0YKVaVZMbPoWrHLU2rf05mqYbMN2Pv2kBb1SSMnE",
+      "benefits": [
+        "287035ce-1e48-465b-ab86-f29f521ce384"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 255,
+      "launch_price": 153,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_qqVZvBB0G9Xk3qC3opRfdYUqaADNq3v1fdOmL0mfoIM",
+      "benefits": [
+        "90185130-b328-49b9-af61-531d0f82d36b"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitVid",
+        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 241,
+      "launch_price": 145,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_VgxySdZd6bNKti8QhbMcz7F4K14QYDcnRYRSA36U0a1",
+      "benefits": [
+        "01b6d08b-13c4-4c09-8257-db6ed997eee1"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 241,
+      "launch_price": 145,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_BCbR5RmSbqUusxPqjIwy5HEcxtjPNSeFMR9Pw0oBfYl",
+      "benefits": [
+        "d38d7b08-465e-4c35-b36b-9af9dc8c121b"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitVid + KitWrite",
+        "en": "Kitclips + KitThumb + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 241,
+      "launch_price": 145,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_N6fDFq8cfmW5XZ5JUt3TDrPNZ49fSElvtaFPg3n0lmZ",
+      "benefits": [
+        "a218b0e5-4ac2-4180-bfbe-2117b3a7741e"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitThumb + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 241,
+      "launch_price": 145,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_pBOgqf7UpqWI8rLq1UbvGZqDungeY2gekfXxs0E9vir",
+      "benefits": [
+        "cab36bd0-9e8a-4778-8001-ff01763994d0"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 265,
+      "launch_price": 159,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_vYfhMcsk2rXX67eW7oL5jXuZi60bBPjiyPvA82EtzEv",
+      "benefits": [
+        "f8258910-2905-4cf7-8602-0a0397193eb3"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitRestore + KitVid",
+        "en": "KitAudio + KitThumb + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 211,
+      "launch_price": 127,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_9t3YUHgP9wd2XArPQWNFddvrxsRWBeYr1hSNG0v7Olh",
+      "benefits": [
+        "23b8f799-ccf7-479d-8ef0-f3946587278b"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "KitAudio + KitThumb + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 211,
+      "launch_price": 127,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_op6Mm5mjgjBhfoDB6zvLnJGCm5h3KH4KnnW2A43RdCd",
+      "benefits": [
+        "ee12ab49-b47c-4b76-b55b-2f8296ef8f89"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitVid + KitWrite",
+        "en": "KitAudio + KitThumb + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 211,
+      "launch_price": 127,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_OFcTcUHfq4FV5MZtv7gpg3Xh3IX7DsuNiL2Au4C5Uq7",
+      "benefits": [
+        "418553e4-e756-47bf-8e96-6fdc9831c994"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "KitAudio + KitThumb + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 211,
+      "launch_price": 127,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_GP4VykXlSsnaf2xwjnLXloZSVHQ3TL4T3bnk71jXZ07",
+      "benefits": [
+        "d58b5812-a395-435f-b48b-a31f4978abe7"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitAudio + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 235,
+      "launch_price": 141,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_4ZXgy6OJj3puckCEbNp03HJ5w0Y1AT0YEyIKB0YxpsO",
+      "benefits": [
+        "fb2049cd-de14-40a8-b361-0a1f5bba3abd"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitThumb + KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
+        "en": "5-program bundle: 40% off. One single key."
+      },
+      "price": 221,
+      "launch_price": 133,
+      "discount_pct": 40,
+      "buy": "https://buy.polar.sh/polar_cl_vDVNW5XfT0p5Fd88x2MkuKqmhUIxrEeKr6BRB0Sqar4",
+      "benefits": [
+        "2b2fcbc7-7c44-4fcf-ad77-df64c0afb935"
       ]
     },
     {
@@ -535,6 +1276,56 @@
       ]
     },
     {
+      "id": "combo-kitaudio-kitclips-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitVid",
+        "en": "Kitclips + KitAudio + KitThumb + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 182,
+      "launch_price": 118,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_fn87Wyws36zyJwolJQUsQSFPfobJwlbcd1c1O43kyk5",
+      "benefits": [
+        "be1820d1-6612-4c60-8365-573078d4d4c0"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitThumb + KitWrite",
+        "en": "Kitclips + KitAudio + KitThumb + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitthumb",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 182,
+      "launch_price": 118,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_GixezE6Q3S3qaF3bjyBObORCOBF4aL7rmrlzQ0vJXR2",
+      "benefits": [
+        "2a894924-b24e-4aa2-9f15-349b401d85c7"
+      ]
+    },
+    {
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore",
       "combo": true,
       "name": {
@@ -557,6 +1348,131 @@
       "buy": "https://buy.polar.sh/polar_cl_28Jeb13XALLBQ2ZPHsV3ozv1ouXSqou8ES63D2CL6on",
       "benefits": [
         "33749469-24c8-4c28-bc4e-ba637c587a6a"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitVid",
+        "en": "Kitclips + KitAudio + KitRec + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 206,
+      "launch_price": 134,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_OQI5bEqqLLRgWC7VBHV0bDjzwqgiTxQfDuZYI1x06lP",
+      "benefits": [
+        "12d02584-b88b-4e20-a429-b9d15c7b5895"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrec-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRec + KitWrite",
+        "en": "Kitclips + KitAudio + KitRec + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 206,
+      "launch_price": 134,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_IA9R15Vu6PdA8mnRbjYvCVmXlnEpaVlgWdtRn0hOjsV",
+      "benefits": [
+        "b3474f2f-3e58-4215-a02f-6e3789d88494"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRestore + KitVid",
+        "en": "Kitclips + KitAudio + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 206,
+      "launch_price": 134,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_1YfKMZWPJY0n6N0ssquOACri9QqUFn41HdbKz1k1Nfl",
+      "benefits": [
+        "23f82a83-ef5e-49be-ad74-422a98c3d042"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitRestore + KitWrite",
+        "en": "Kitclips + KitAudio + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 206,
+      "launch_price": 134,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_XWC6DHtq0Jx8DyFfL0mIsaEruw6jHbF7Pqckd4BmFrM",
+      "benefits": [
+        "e526e8cb-6564-4b10-91d4-533df6dae9ee"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitVid + KitWrite",
+        "en": "Kitclips + KitAudio + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 206,
+      "launch_price": 134,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_1rzC98qw5dYRm7SKraP0xklq2kzBc3o7JDeSg4AX6Qv",
+      "benefits": [
+        "1b0219bb-41a4-4b14-993b-dcb31e91dc56"
       ]
     },
     {
@@ -585,6 +1501,231 @@
       ]
     },
     {
+      "id": "combo-kitclips-kitrec-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitVid",
+        "en": "Kitclips + KitThumb + KitRec + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 192,
+      "launch_price": 125,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_PrX0nSCfwsSB1veg9f4WosqiXRXg4ja7y2CpC3JZ0yB",
+      "benefits": [
+        "8b19781c-49b7-4e0b-9995-ed88a57b8988"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRec + KitWrite",
+        "en": "Kitclips + KitThumb + KitRec + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 192,
+      "launch_price": 125,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_PJKzGkUVx8aGSSEWQW0hUeN4pebrfgjTeopvu4dILZW",
+      "benefits": [
+        "ed48ba14-62bc-4a1b-8d5d-472ecaa6aa14"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRestore + KitVid",
+        "en": "Kitclips + KitThumb + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 192,
+      "launch_price": 125,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_WYVN73hogAro6XeOkmaKaYidbBqjkV0XSYNwT0YA5Cd",
+      "benefits": [
+        "db8136cc-97b1-4af7-b519-553af140c0a7"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitRestore + KitWrite",
+        "en": "Kitclips + KitThumb + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 192,
+      "launch_price": 125,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_Uz3rd7hr7xj8JzkzfAshvz3VkWwbQvKr697Qo1FEI9U",
+      "benefits": [
+        "ff932195-40c0-47d9-8fad-f15ee3d91f44"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitVid + KitWrite",
+        "en": "Kitclips + KitThumb + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 192,
+      "launch_price": 125,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_nEPj8AzHjPvs68lNkK3jchA8woIupbrAoUb7Q4R6Wip",
+      "benefits": [
+        "47cde758-64e7-456f-8051-72aab3ad1151"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitRestore + KitVid",
+        "en": "Kitclips + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 216,
+      "launch_price": 140,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_5qTOrgPBVqizc6xQnVtt7X3uImIdb8wbdD3yP1yQOGB",
+      "benefits": [
+        "5ffb8019-5c9f-449e-aa12-34b4189410e8"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitRestore + KitWrite",
+        "en": "Kitclips + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 216,
+      "launch_price": 140,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_36uLfCIyde7WZAUZePaAtoHJ1Yj6A7r4yevJk06EIXg",
+      "benefits": [
+        "db927b8c-1850-4646-b89b-476241e6ee19"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitVid + KitWrite",
+        "en": "Kitclips + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 216,
+      "launch_price": 140,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_5oM7qlT95BmSfVQy3fWyDlwbknP3zs3uLJrlQ2iK9Zq",
+      "benefits": [
+        "8a868371-95f4-4e26-963d-446d52614d7a"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRestore + KitVid + KitWrite",
+        "en": "Kitclips + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 216,
+      "launch_price": 140,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_NPTcjWgqxu6xDoxvbHavnp15JavSKYirFjHp116WXEn",
+      "benefits": [
+        "ef6d8cfb-0264-42a5-b70d-d30f7a63e30a"
+      ]
+    },
+    {
       "id": "combo-kitaudio-kitrec-kitrestore-kitthumb",
       "combo": true,
       "name": {
@@ -607,6 +1748,356 @@
       "buy": "https://buy.polar.sh/polar_cl_1ajjjBRPdtWuinYM7UxXaclrg5k1RPezcEyMn2VQeC1",
       "benefits": [
         "75c6ee83-a8a8-4d3e-a946-95c7d8917528"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitVid",
+        "en": "KitAudio + KitThumb + KitRec + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 162,
+      "launch_price": 105,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_fmUJOtVIpkCbVJhop6SRKUKfZ1Gfw2oi3JEPa2O0oE1",
+      "benefits": [
+        "8065ad85-1c7b-4b64-8e77-9218bd346079"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRec + KitWrite",
+        "en": "KitAudio + KitThumb + KitRec + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 162,
+      "launch_price": 105,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_B3B9xsywnoKRymmnt3jtpK2QS42S46lVNFxnz1DJmCK",
+      "benefits": [
+        "2c9cc671-d30f-4705-9b29-a04b8553f573"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRestore + KitVid",
+        "en": "KitAudio + KitThumb + KitRestore + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 162,
+      "launch_price": 105,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_8NUsV797fJ9CAJS47tSvWF6npVatBhG4budNa3oDJu2",
+      "benefits": [
+        "5ab9939c-82ea-4c2f-b650-c2ee41635e13"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitRestore + KitWrite",
+        "en": "KitAudio + KitThumb + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 162,
+      "launch_price": 105,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_8eZEC5m7i34nCMrKSYHly8OgM8aBlWKZZyJsI0OFFPm",
+      "benefits": [
+        "320a91da-91b0-4c0d-805c-eb7e3c1329f6"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitVid + KitWrite",
+        "en": "KitAudio + KitThumb + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 162,
+      "launch_price": 105,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_f7rfMOQ1x7VtnULzVgYJQ6xavkbEBjxwQtKVk3V3tl3",
+      "benefits": [
+        "1640090c-fba9-4470-a8d2-b14be0117570"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitRestore + KitVid",
+        "en": "KitAudio + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 186,
+      "launch_price": 121,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_ko1anWv8ItCcLDJCaHwYJ7FpaPM8s9GRHiXI63FRDvc",
+      "benefits": [
+        "0e3fdba0-65f0-4881-84dc-d02c080c4b71"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitRestore + KitWrite",
+        "en": "KitAudio + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 186,
+      "launch_price": 121,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_xFRmcB0vaRzeOlORRv466pBUwBI2bDJvvIA294b1i1e",
+      "benefits": [
+        "87c38985-9eef-404a-bd98-bac8692fac2a"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitVid + KitWrite",
+        "en": "KitAudio + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 186,
+      "launch_price": 121,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_FBNhM5mGObqFT2eykDxnFgPnMwahsA2rfZXRQ12uxxO",
+      "benefits": [
+        "b5c790c0-c53c-480b-8e25-a2dd1d625b15"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRestore + KitVid + KitWrite",
+        "en": "KitAudio + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 186,
+      "launch_price": 121,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_GamofomxOfDLsy5vKYAbPoHCZffzfOk8bjIs10W0ZVO",
+      "benefits": [
+        "ebd42637-95ff-4b68-9309-8ee66fe1de9d"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitRestore + KitVid",
+        "en": "KitThumb + KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 172,
+      "launch_price": 112,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_xndNGkBHXbwyuwUIgko33TM9bV5FAzmvyRVt03OkfDc",
+      "benefits": [
+        "f1471171-2c26-41e5-91f0-d105d2a39b91"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "KitThumb + KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 172,
+      "launch_price": 112,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_jaRNUTDWtBTNjWO4UVYp94uMKgzNz8FGsEjvL4DeISa",
+      "benefits": [
+        "ad5241bf-f4f8-4c7b-9ff1-57b6dbe90f22"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitVid + KitWrite",
+        "en": "KitThumb + KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 172,
+      "launch_price": 112,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_CNIRiRh6OejVGj2PTHWBYZzcQr29l7dj83ZEE3n9mMz",
+      "benefits": [
+        "06df0be2-f9dc-43e6-8511-3e243d2158b3"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "KitThumb + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 172,
+      "launch_price": 112,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_blkS8iIAtitQzE6N9qvR7VbZa7o0dsvGgMuIg0WvDFW",
+      "benefits": [
+        "099321f6-f657-40d1-8f0e-42da352d9085"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitRec + KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitrec",
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
+        "en": "4-program bundle: 35% off. One single key."
+      },
+      "price": 196,
+      "launch_price": 127,
+      "discount_pct": 35,
+      "buy": "https://buy.polar.sh/polar_cl_oBr0oOuJ8K7etOGsh7zRbbdWtgwkcHE2qBJWm2sbboi",
+      "benefits": [
+        "0af8763e-e69c-4394-854c-fca95c02f6ec"
       ]
     },
     {
@@ -682,6 +2173,54 @@
       ]
     },
     {
+      "id": "combo-kitaudio-kitclips-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitVid",
+        "en": "Kitclips + KitAudio + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 157,
+      "launch_price": 110,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_nd9UI6UENmd03QsaQ1B1kDfHDQXoAKKAGsTiF2KktDs",
+      "benefits": [
+        "5bbfbf89-9cd8-4d97-a553-d8f0c7a550a2"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitclips-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitAudio + KitWrite",
+        "en": "Kitclips + KitAudio + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitaudio",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 157,
+      "launch_price": 110,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_YvL3WIBvjAYM5Sq0CKs5SSOEoFOjham58rgXQ2iSfZV",
+      "benefits": [
+        "fc38f12c-edd4-4751-bf57-6721ffcbeaa2"
+      ]
+    },
+    {
       "id": "combo-kitclips-kitrec-kitthumb",
       "combo": true,
       "name": {
@@ -730,6 +2269,54 @@
       ]
     },
     {
+      "id": "combo-kitclips-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitVid",
+        "en": "Kitclips + KitThumb + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 143,
+      "launch_price": 100,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_LEAjfuuqmbuk8llhnWivy07Bqi2OuqwNcnHIq3OvQWB",
+      "benefits": [
+        "58f38b17-2f66-43ca-8aae-1bccc86bba50"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitThumb + KitWrite",
+        "en": "Kitclips + KitThumb + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitthumb",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 143,
+      "launch_price": 100,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_8PLMCYfgJUuR1hNl2rxKDvSfS9SXCX0J0qysv4SK2PZ",
+      "benefits": [
+        "c1f3e3fc-e177-497f-bad8-f8149c1a8904"
+      ]
+    },
+    {
       "id": "combo-kitclips-kitrec-kitrestore",
       "combo": true,
       "name": {
@@ -751,6 +2338,126 @@
       "buy": "https://buy.polar.sh/polar_cl_6eju2rzlQBw4imfYOxAtxmaZvVLZeSoxMNsPg0cZyfd",
       "benefits": [
         "ad380e19-69e2-4342-be43-596ffa426ae3"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitVid",
+        "en": "Kitclips + KitRec + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 167,
+      "launch_price": 117,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_zcZAz8p6sShXLYcYpUYNyUD6yFFIljgF9Af1G4PkoLd",
+      "benefits": [
+        "67a9577c-5d03-4344-8051-f59335f85026"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrec-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRec + KitWrite",
+        "en": "Kitclips + KitRec + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 167,
+      "launch_price": 117,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_zGHwOxg5yxmyDtiNZI5uOdoQuDVenMuEzcbKN3RfAcO",
+      "benefits": [
+        "8db78261-352a-448e-870c-4d22804cecf9"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRestore + KitVid",
+        "en": "Kitclips + KitRestore + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 167,
+      "launch_price": 117,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_WVUwHuy4YLxjl9VTKcLZ4X8WAACPIwMeUAUJN1PN2Gf",
+      "benefits": [
+        "40af3e2e-aaaf-4510-a0ae-31dc4774a164"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitRestore + KitWrite",
+        "en": "Kitclips + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 167,
+      "launch_price": 117,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_qC9QlplQ2Mowb8c2rceGhh4dr6MDX6S9W3TUI4Ljyan",
+      "benefits": [
+        "92de0346-058a-48b5-bddd-80b41c270485"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitVid + KitWrite",
+        "en": "Kitclips + KitVid + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 167,
+      "launch_price": 117,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_zgmLdIUcDrSxqzI33A65MLloRSErk6YTZkgk04MOsfM",
+      "benefits": [
+        "ab39a473-d2ff-4467-b5bf-2e5dbc0722f0"
       ]
     },
     {
@@ -802,6 +2509,54 @@
       ]
     },
     {
+      "id": "combo-kitaudio-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitVid",
+        "en": "KitAudio + KitThumb + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 113,
+      "launch_price": 79,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_Dp3LYKbpuj8BcoiQu8VpHsGVBmVUfjD9LdEkT1kD7sv",
+      "benefits": [
+        "5cf8a7cc-07a2-424d-a3c8-1db6c8e7c4a8"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitThumb + KitWrite",
+        "en": "KitAudio + KitThumb + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitthumb",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 113,
+      "launch_price": 79,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_AEIKDV5uYiOAeQF8bG4r6sn6v1lwQYNxcWQBI3YFp0v",
+      "benefits": [
+        "295b98c4-4843-45be-937b-b17303a573cd"
+      ]
+    },
+    {
       "id": "combo-kitaudio-kitrec-kitrestore",
       "combo": true,
       "name": {
@@ -826,6 +2581,126 @@
       ]
     },
     {
+      "id": "combo-kitaudio-kitrec-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitVid",
+        "en": "KitAudio + KitRec + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 137,
+      "launch_price": 96,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_U9FQWdOuFO1e9iFn3aU2S6SPRgUjGpD9f3IOe3UzkbB",
+      "benefits": [
+        "225e7c1b-52f7-4612-90e4-8b815683ce7c"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrec-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRec + KitWrite",
+        "en": "KitAudio + KitRec + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 137,
+      "launch_price": 96,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_gMdm3bDwowL2GAPZpjgOfKaijVa8XBgsaQ8sE4EmZch",
+      "benefits": [
+        "c417bf5b-25e6-43e8-99c5-c935cfc4a56b"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRestore + KitVid",
+        "en": "KitAudio + KitRestore + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 137,
+      "launch_price": 96,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_Pi18VxR1gzu4KBbYJANtDBB2ynQANprnrS01D4Skwlk",
+      "benefits": [
+        "b95949de-1b84-4e5a-8369-4a208de8a764"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitRestore + KitWrite",
+        "en": "KitAudio + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 137,
+      "launch_price": 96,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_VVTZB6rGadGivu4kk2h1uKELi80wXQxRvLjwr1wGF1Q",
+      "benefits": [
+        "363deb84-72ed-445a-ba1b-017668cb586c"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitVid + KitWrite",
+        "en": "KitAudio + KitVid + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 137,
+      "launch_price": 96,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_n4wCVgC6zUXkmg43rJwdwj7uhCPsHmky89oGc4UsE0D",
+      "benefits": [
+        "5bc80917-2991-43f4-b877-1ac2d5208f9b"
+      ]
+    },
+    {
       "id": "combo-kitrec-kitrestore-kitthumb",
       "combo": true,
       "name": {
@@ -847,6 +2722,222 @@
       "buy": "https://buy.polar.sh/polar_cl_5yeGSIV15eEe6SgYriCaAq4xck32Zk40B9Olm2SbTrM",
       "benefits": [
         "0b286a9a-7f26-4570-ac44-57ece489e5e3"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitVid",
+        "en": "KitThumb + KitRec + KitVid"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 123,
+      "launch_price": 86,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_Kx2xNc7fnA47VVypXWIyQv4sx4Fa8rGUtvz5z3PRxvp",
+      "benefits": [
+        "e1aa983d-2c75-4d0c-ad6e-fb4b8422561f"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRec + KitWrite",
+        "en": "KitThumb + KitRec + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 123,
+      "launch_price": 86,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_jnx34dGg5YeqTqlDJFNF2zie0S6CuOLqPjEGZ2dTysS",
+      "benefits": [
+        "5aedee93-4965-488c-8152-d468c7d90707"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRestore + KitVid",
+        "en": "KitThumb + KitRestore + KitVid"
+      },
+      "products": [
+        "kitthumb",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 123,
+      "launch_price": 86,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_5QDhSsXsZNoec9BEb3vyxxQRUZirIu2mAoYOo0PNpvB",
+      "benefits": [
+        "16bd77e2-c4ca-45e6-9846-0a0f5e0fc5c6"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitRestore + KitWrite",
+        "en": "KitThumb + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 123,
+      "launch_price": 86,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_4f74u44zU6mfjbQk7SyjT9Jx2FAQZezMhi3Oj3sUhih",
+      "benefits": [
+        "8c4d35c9-4954-43b2-a3d4-ff33d81acb95"
+      ]
+    },
+    {
+      "id": "combo-kitthumb-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitVid + KitWrite",
+        "en": "KitThumb + KitVid + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 123,
+      "launch_price": 86,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_PBsxOB7kxPJEiwpWlR5s1gRXpA94fkxZ9PGyM13jFN7",
+      "benefits": [
+        "1665851d-c52f-456c-9730-e951ec520df5"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitRestore + KitVid",
+        "en": "KitRec + KitRestore + KitVid"
+      },
+      "products": [
+        "kitrec",
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 147,
+      "launch_price": 103,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_S0xuNlJ2sO3kasLB5hJnq1xFJtYZLDqU0GuUv1WxInW",
+      "benefits": [
+        "9a91d7e2-e13e-40c3-8748-da53edf840a2"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitRestore + KitWrite",
+        "en": "KitRec + KitRestore + KitWrite"
+      },
+      "products": [
+        "kitrec",
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 147,
+      "launch_price": 103,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_txbDHC0GslDfXqUhMSWy68XVriaxTT5TwBADO49lFMA",
+      "benefits": [
+        "5b2a088c-23dd-4c1f-a896-9f60c814635a"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitVid + KitWrite",
+        "en": "KitRec + KitVid + KitWrite"
+      },
+      "products": [
+        "kitrec",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 147,
+      "launch_price": 103,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_FGbShklScBziPQTuzm9N4uwWIAFBKeTPZL8eN4C1MsC",
+      "benefits": [
+        "a6bc00a4-7b22-4fc9-9c5d-156a2f5a9131"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRestore + KitVid + KitWrite",
+        "en": "KitRestore + KitVid + KitWrite"
+      },
+      "products": [
+        "kitrestore",
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
+        "en": "3-program bundle: 30% off. One single key."
+      },
+      "price": 147,
+      "launch_price": 103,
+      "discount_pct": 30,
+      "buy": "https://buy.polar.sh/polar_cl_GLlFrs8Fx2qEXJST4LuaLjVmaiu7Pn1uuFuQ93DJh75",
+      "benefits": [
+        "eda8fd0a-ce33-4f3c-8954-22674a61d5b5"
       ]
     },
     {
@@ -942,6 +3033,52 @@
       ]
     },
     {
+      "id": "combo-kitclips-kitvid",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitVid",
+        "en": "Kitclips + KitVid"
+      },
+      "products": [
+        "kitclips",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 118,
+      "launch_price": 94,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_sbAgb6x0xhSFs3ZBNOZDh4RzABheSFdyp2cQI3QFbt8",
+      "benefits": [
+        "e938998d-5686-4e97-a678-6ab17a8d767a"
+      ]
+    },
+    {
+      "id": "combo-kitclips-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "Kitclips + KitWrite",
+        "en": "Kitclips + KitWrite"
+      },
+      "products": [
+        "kitclips",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 118,
+      "launch_price": 94,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_pTiNTmhBnHvPCO62DoWCkpZfP1WdIFOIx7nOL1E9iDM",
+      "benefits": [
+        "eb3cdc41-0e47-4aa4-ad94-2a8a3c27332c"
+      ]
+    },
+    {
       "id": "combo-kitaudio-kitthumb",
       "combo": true,
       "name": {
@@ -1011,6 +3148,52 @@
       ]
     },
     {
+      "id": "combo-kitaudio-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitVid",
+        "en": "KitAudio + KitVid"
+      },
+      "products": [
+        "kitaudio",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 88,
+      "launch_price": 70,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_Zcdb6upRPiOLgCv835mPpsqRvjvzRnqypjRKq0EB0Dr",
+      "benefits": [
+        "9a90bcbb-ed65-4a5b-a2e5-b831f20e620b"
+      ]
+    },
+    {
+      "id": "combo-kitaudio-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitAudio + KitWrite",
+        "en": "KitAudio + KitWrite"
+      },
+      "products": [
+        "kitaudio",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 88,
+      "launch_price": 70,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_DUJoev9fGYkT1PHbn1QMuZ0ZeesjL0kulEtW30jcfHe",
+      "benefits": [
+        "3136ef14-e270-4e9a-afa5-bc1112554d37"
+      ]
+    },
+    {
       "id": "combo-kitrec-kitthumb",
       "combo": true,
       "name": {
@@ -1057,6 +3240,52 @@
       ]
     },
     {
+      "id": "combo-kitthumb-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitVid",
+        "en": "KitThumb + KitVid"
+      },
+      "products": [
+        "kitthumb",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 74,
+      "launch_price": 59,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_KG7i7MBJgtL5NRrvKB7ZVlFBSMqrrhCHwa0gu12ZZCv",
+      "benefits": [
+        "476ae214-51a1-4749-871c-d00e8a99890d"
+      ]
+    },
+    {
+      "id": "combo-kitthumb-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitThumb + KitWrite",
+        "en": "KitThumb + KitWrite"
+      },
+      "products": [
+        "kitthumb",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 74,
+      "launch_price": 59,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_efdiURvVX3kMkTRheqY6pxjJujTYWPaMID3m20aOauI",
+      "benefits": [
+        "0ae0932e-5883-414d-9363-8422322f4601"
+      ]
+    },
+    {
       "id": "combo-kitrec-kitrestore",
       "combo": true,
       "name": {
@@ -1078,35 +3307,164 @@
       "benefits": [
         "286c2431-8e1a-4c6d-ad31-e0330db7fd60"
       ]
+    },
+    {
+      "id": "combo-kitrec-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitVid",
+        "en": "KitRec + KitVid"
+      },
+      "products": [
+        "kitrec",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 98,
+      "launch_price": 78,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_6AL4EJZT7P9B9N9FyzM3s6eYlP2n1WpkI3ftF1Tr9ai",
+      "benefits": [
+        "0f8d80c5-5204-4089-8666-0ec23fd1be40"
+      ]
+    },
+    {
+      "id": "combo-kitrec-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRec + KitWrite",
+        "en": "KitRec + KitWrite"
+      },
+      "products": [
+        "kitrec",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 98,
+      "launch_price": 78,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_zXlc3VDWJzwQPrwXQ7pdgjZMiqSZCu6Vo6Tua0lyvhM",
+      "benefits": [
+        "83762392-c2f4-4d03-8b58-ae6e58262752"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitvid",
+      "combo": true,
+      "name": {
+        "es": "KitRestore + KitVid",
+        "en": "KitRestore + KitVid"
+      },
+      "products": [
+        "kitrestore",
+        "kitvid"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 98,
+      "launch_price": 78,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_cLNRSx4zecbecZToGiUborJ4KyjCDZDijFASL13cQRy",
+      "benefits": [
+        "ce6f7486-c89d-4b04-b9b8-ef06204b506b"
+      ]
+    },
+    {
+      "id": "combo-kitrestore-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitRestore + KitWrite",
+        "en": "KitRestore + KitWrite"
+      },
+      "products": [
+        "kitrestore",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 98,
+      "launch_price": 78,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_Y9pQyRzCtAHPi4SFuuOQHDkJB9VoMmyZG34I12XyJEc",
+      "benefits": [
+        "c5315c1a-68aa-489f-b70e-4a5af3cb6d56"
+      ]
+    },
+    {
+      "id": "combo-kitvid-kitwrite",
+      "combo": true,
+      "name": {
+        "es": "KitVid + KitWrite",
+        "en": "KitVid + KitWrite"
+      },
+      "products": [
+        "kitvid",
+        "kitwrite"
+      ],
+      "tagline": {
+        "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
+        "en": "2-program bundle: 20% off. One single key."
+      },
+      "price": 98,
+      "launch_price": 78,
+      "discount_pct": 20,
+      "buy": "https://buy.polar.sh/polar_cl_mRFtknw6GtA0U1aYJpnEIP6Nz5fTijwIYBF1x0EobCC",
+      "benefits": [
+        "f20853a9-9315-46c5-9038-22129a90e9b0"
+      ]
     }
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.11",
+    "version": "2.0.12",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_x64-setup.exe",
-        "sha256": "f1ee5dc109eabf64b3959da683f8a1ac53af3d639b27514661c041a6ffb2ccbb",
-        "size": 2648723
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_x64-setup.exe",
+        "sha256": "a5b74ad11b8d6863ae96d372d142f7a68a8aa1a291e49f03450716c7cf0bcc4e",
+        "size": 2652415
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.deb",
-        "sha256": "6d237c906adc616e18b28e744e3c68c2d45f3131b0e8ea6920823439f6a48d5b",
-        "size": 3949710
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_amd64.deb",
+        "sha256": "1e3915bca01827ef0b0002f4d46de8bba52602b66a408d045bc1418658800e0b",
+        "size": 3957940
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.11/Kitora_2.0.11_amd64.AppImage",
-        "sha256": "f341eed44b4ebacdff1a48ea3d6da584fab4b06c345d1aeaffec9447d47d7e59",
-        "size": 82262520
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.12/Kitora_2.0.12_amd64.AppImage",
+        "sha256": "f6f42c406d188b8047a9c2b6fe2c33ae689f7c427cf0874c1ae8f0f9ca5aebbf",
+        "size": 82266616
       }
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitthumb-gratis",
+      "date": "2026-12-04",
+      "kind": "offer",
+      "product": "kitthumb",
+      "title": {
+        "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
+        "en": "Launch gift: KitThumb free with any purchase"
+      },
+      "body": {
+        "es": "Hasta el 31 de diciembre, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 €), para siempre. Te llega su clave en el mismo correo de la compra.",
+        "en": "Until 31 December, buy any Kitora program or bundle and you also get KitThumb (€25), yours forever. Its key arrives in the same purchase email."
+      }
+    },
     {
       "id": "2026-12-kitwrite",
       "date": "2026-12-05",
@@ -1133,20 +3491,6 @@
       "body": {
         "es": "Escribe una idea, pega un texto o un enlace y KitVid prepara el guion, la voz, los subtítulos, las imágenes y la música. Todo en tu ordenador y con pago único: las webs de vídeos automáticos cobran cada mes.",
         "en": "Type an idea, paste a text or a link and KitVid prepares the script, voice, captions, images and music. All on your computer, one-time payment: automatic video websites charge every month."
-      }
-    },
-    {
-      "id": "2026-12-kitthumb-gratis",
-      "date": "2026-12-04",
-      "kind": "offer",
-      "product": "kitthumb",
-      "title": {
-        "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
-        "en": "Launch gift: KitThumb free with any purchase"
-      },
-      "body": {
-        "es": "Hasta el 31 de diciembre, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 €), para siempre. Te llega su clave en el mismo correo de la compra.",
-        "en": "Until 31 December, buy any Kitora program or bundle and you also get KitThumb (€25), yours forever. Its key arrives in the same purchase email."
       }
     },
     {
