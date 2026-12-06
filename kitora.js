@@ -32,6 +32,7 @@
     try { localStorage.setItem(KEY, l); } catch (e) {}
     applyLang();
     render();
+    if (cat) reviews();
   };
   var T = {
     es: { buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
@@ -344,6 +345,63 @@
       }
     });
   }
+
+  /* Opiniones: solo las aprobadas de compradores reales, que llegan dentro del catálogo FIRMADO (catalog.json → reviews).
+     Sin opiniones se enseña un aviso, nunca nada inventado. <section data-reviews="programa"> (vacío = todas). */
+  var RV = {
+    es: { title: "Lo que opinan quienes usan Kitora", rated: "Valorado {a}/5 por {n} usuarios", rated1: "Valorado {a}/5 por 1 usuario",
+      empty_t: "Aún no hay opiniones", empty: "Kitora acaba de estrenarse. Aquí verás lo que opinan quienes ya lo usan: siempre opiniones reales de compradores, revisadas antes de publicarse. Nunca inventadas.",
+      how: "¿Ya lo usas? Escribe tu opinión desde la app Kitora, en «Comunidad».", verified: "Compra verificada", reply: "Respuesta de Kitora", prev: "Anterior", next: "Siguiente", more: "Leer entera", less: "Ver menos" },
+    en: { title: "What people who use Kitora say", rated: "Rated {a}/5 by {n} users", rated1: "Rated {a}/5 by 1 user",
+      empty_t: "No reviews yet", empty: "Kitora has just launched. Here you will see what people who use it think: always real reviews from buyers, checked before they are published. Never made up.",
+      how: "Already using it? Write your review from the Kitora app, in “Community”.", verified: "Verified purchase", reply: "Reply from Kitora", prev: "Previous", next: "Next", more: "Read all", less: "Show less" }
+  };
+  function stars(n) {
+    var r = Math.round(n * 2) / 2, h = "";
+    for (var i = 1; i <= 5; i++) h += '<span class="' + (i <= r ? "on" : i - 0.5 === r ? "half" : "") + '">★</span>';
+    return '<span class="rv-stars" aria-label="' + n + '/5">' + h + "</span>";
+  }
+  function n1(v) { return v.toLocaleString(lang === "es" ? "es-ES" : "en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
+  function reviews() {
+    var byId = {};
+    (cat.products || []).forEach(function (p) { byId[p.id] = p; });
+    var all = (cat.reviews || []).filter(function (r) { return r && typeof r.text === "string" && r.stars >= 1 && r.stars <= 5; })
+      .sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    var t = RV[lang];
+    document.querySelectorAll("[data-reviews]").forEach(function (sec) {
+      var only = sec.getAttribute("data-reviews");
+      var list = only ? all.filter(function (r) { return r.product === only; }) : all;
+      var box = sec.querySelector(".rv-box");
+      if (!box) return;
+      if (!list.length) {
+        box.innerHTML = '<div class="rv-empty"><div class="rv-empty-ic">💬</div><div><h3>' + t.empty_t + "</h3><p>" + t.empty + '</p><p class="rv-how">' + t.how + "</p></div></div>";
+        return;
+      }
+      var avg = list.reduce(function (s, r) { return s + r.stars; }, 0) / list.length;
+      var head = '<div class="rv-score"><span class="rv-avg">' + n1(avg) + "</span><div>" + stars(avg) + "<div>" +
+        (list.length === 1 ? t.rated1.replace("{a}", n1(avg)) : t.rated.replace("{a}", n1(avg)).replace("{n}", list.length)) + "</div></div></div>";
+      var cards = list.map(function (r) {
+        var p = byId[r.product];
+        var d = new Date(r.date + "T12:00:00");
+        var date = isNaN(d) ? esc(r.date) : d.toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+        var long = r.text.length > 180;
+        return '<article class="rv-card"' + (p ? ' style="--c:' + esc(p.color) + '"' : "") + '><div class="rv-top"><span class="rv-av">' + esc((r.name || "?").trim().charAt(0).toUpperCase()) +
+          '</span><div><b>' + esc(r.name) + "</b><div>" + stars(r.stars) + "</div></div>" + (p && !only ? '<span class="rv-prod">' + esc(p.icon) + " " + esc(p.name) + "</span>" : "") +
+          '</div><p class="rv-text' + (long ? " cut" : "") + '">' + esc(r.text) + "</p>" + (long ? '<button class="link-k rv-more" type="button">' + t.more + "</button>" : "") +
+          (r.reply ? '<div class="rv-reply"><b>K · ' + t.reply + "</b><p>" + esc(r.reply) + "</p></div>" : "") +
+          '<div class="rv-meta">✓ ' + t.verified + " · " + date + "</div></article>";
+      }).join("");
+      var nav = list.length > 2 ? '<button class="rv-nav prev" type="button" aria-label="' + t.prev + '">‹</button><button class="rv-nav next" type="button" aria-label="' + t.next + '">›</button>' : "";
+      box.innerHTML = head + '<div class="rv-wrap">' + nav + '<div class="rv-track">' + cards + "</div></div>";
+      var track = box.querySelector(".rv-track");
+      box.querySelectorAll(".rv-nav").forEach(function (b) {
+        b.onclick = function () { track.scrollBy({ left: (b.classList.contains("next") ? 1 : -1) * track.clientWidth * 0.9, behavior: "smooth" }); };
+      });
+      box.querySelectorAll(".rv-more").forEach(function (b) {
+        b.onclick = function () { var p = b.previousElementSibling; p.classList.toggle("cut"); b.textContent = p.classList.contains("cut") ? t.more : t.less; };
+      });
+    });
+  }
   applyLang();
-  fetch("catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { cat = c; render(); }).catch(function () {});
+  fetch("catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { cat = c; reviews(); render(); }).catch(function () {});
 })();
