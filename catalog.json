@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 23,
+  "seq": 24,
   "issued": "2026-12-06",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -378,21 +378,21 @@
       },
       "page": "https://kitora.website/kitvid.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.3/KitVid_1.0.3_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.3/KitVid_1.0.3_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.3/KitVid_1.0.3_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.3-linux.zip",
-          "sha256": "fddf00808bb3b882defcc86d94444f4a2610518ead35247dcced68a8a14ada42",
-          "size": 111237489
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.4-linux.zip",
+          "sha256": "a0639e4c8b7c28cc69db1c364b231577f0d6e0790794cbcfed29c018513642a6",
+          "size": 111242074
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.3-windows.zip",
-          "sha256": "423e8807e71d3185700e25908c1d232b2933a576be07f72c53afc9acd1f7e379",
-          "size": 109248108
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.4-windows.zip",
+          "sha256": "b66a635f61d064f13f93a4c62c3e2e869b48aee121fac3cb92042b3ea1316801",
+          "size": 109251572
         }
       }
     },
@@ -401,7 +401,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -428,21 +428,21 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.2/KitWrite_1.0.2_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.2/KitWrite_1.0.2_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.2/KitWrite_1.0.2_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.2-linux.zip",
-          "sha256": "8c0c6add68a06c8c911f8664d44487a0789c61ecb4e00d475ccbc6fe94ef3400",
-          "size": 17800818
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.3-linux.zip",
+          "sha256": "61ac8bbcec7b6683313c9c58456695d5de25a114a74e6af74c6a24321c8b256c",
+          "size": 17803863
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.2-windows.zip",
-          "sha256": "22816dcd5585fe354615da2908b33ca909a21a77d88cbe3e3ff6379c4acc679c",
-          "size": 20448234
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.3-windows.zip",
+          "sha256": "c5b97d1dd99c9e58dcff246f3c64c797e3bece224280899cb58f25aa70db0b90",
+          "size": 20449457
         }
       }
     },
