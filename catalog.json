@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 24,
+  "seq": 25,
   "issued": "2026-12-06",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -108,7 +108,7 @@
       "name": "KitAudio",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
@@ -140,25 +140,25 @@
       },
       "page": "https://kitora.website/kitaudio.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.2/KitAudio_1.0.2_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.3/KitAudio_1.0.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.3/KitAudio_1.0.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.3/KitAudio_1.0.3_amd64.AppImage"
       },
       "guide": {
         "es": "https://kitora.website/kitaudio.html#funciones",
         "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
       },
       "module": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.2-linux.zip",
-          "sha256": "158bafd184b530c44c671c48e9901ca65b5daa0bf80c4443e95f1ed630785ddf",
-          "size": 258400102
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.3-linux.zip",
+          "sha256": "3e24124014c81fa210456bda184a467c57c4f0397c07b10c8c665afe47c931a6",
+          "size": 258409452
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.2-windows.zip",
-          "sha256": "7dfcb95db598536b1754ac18cb6868fd890c5407cb7cf594ed0bb747ef8fa172",
-          "size": 176518685
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.3-windows.zip",
+          "sha256": "c30535ab2cd2b809e06a5df1832cd0734f390b40d40ce888a809b7bf4215059c",
+          "size": 176527533
         }
       }
     },
@@ -167,7 +167,7 @@
       "name": "KitThumb",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "icon": "🖼️",
       "color": "#ff4f6d",
       "tagline": {
@@ -199,21 +199,21 @@
       },
       "page": "https://kitora.website/kitthumb.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.2/KitThumb_1.0.2_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.3/KitThumb_1.0.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.3/KitThumb_1.0.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.3/KitThumb_1.0.3_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.2-linux.zip",
-          "sha256": "25851f5668ba6a9f21ef0a6b6c1fada3a58ce87a16efb9bfd928d78594a5432e",
-          "size": 227598616
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.3-linux.zip",
+          "sha256": "339f1bc07cb0bf58b594e54c07f0be93cac21d7816e2f173c5b57e143837ddcc",
+          "size": 227607878
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.2-windows.zip",
-          "sha256": "a216a84610dec7d3a55130f387fc4d29df676b7b5b2af0c462967e68538d4eaa",
-          "size": 164414551
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.3-windows.zip",
+          "sha256": "62748fcda23731c4dd0cbad59c2a9561427fb9b49eaf9b9bde70a8dfa7e83f80",
+          "size": 164423388
         }
       }
     },
@@ -222,7 +222,7 @@
       "name": "KitRec",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "icon": "🎥",
       "color": "#ff4d5e",
       "tagline": {
@@ -254,21 +254,21 @@
       },
       "page": "https://kitora.website/kitrec.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.2/KitRec_1.0.2_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.3/KitRec_1.0.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.3/KitRec_1.0.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.3/KitRec_1.0.3_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.2-linux.zip",
-          "sha256": "394e05461a8dc09b6d80e3a95abb2134259af7fb02ab57c9278d9cb389b812d0",
-          "size": 345251295
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.3-linux.zip",
+          "sha256": "e1cd2a94078fcfb8fee6fdbb133fdbccc2321ddeb068ab6aa0829ce8ace703bd",
+          "size": 345260724
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.2-windows.zip",
-          "sha256": "151eadde7fe0bb90f3985fa607cb67fd6802f5f090a24a6b25db0f622713da9b",
-          "size": 221427378
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.3-windows.zip",
+          "sha256": "dc37d410ac313c2d2585979edc98e31f499038cf2147f6072616d74ee6634239",
+          "size": 221436360
         }
       }
     },
@@ -291,7 +291,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -323,21 +323,21 @@
       },
       "page": "https://kitora.website/kitrestore.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.3/KitRestore_1.0.3_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.4/KitRestore_1.0.4_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.4/KitRestore_1.0.4_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.4/KitRestore_1.0.4_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.3-linux.zip",
-          "sha256": "c93c7b518a3703ab329079d4ea65e7ae0fd01b732f524c84ae320c3ac88e2ec4",
-          "size": 187552272
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.4-linux.zip",
+          "sha256": "455c8c7a7b54de9dbc478eeef30520ee647e39b94dfbf3f4f52d05fd1c782a3c",
+          "size": 187558464
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.3-windows.zip",
-          "sha256": "7b654597633005a40e76ec14473dc6c71cdfd92a364fdaad596196a198e06ce5",
-          "size": 119115530
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.4-windows.zip",
+          "sha256": "b6cc89298bc8af0c5644847ca467e6a921136e680cbba8147d34344c63a92677",
+          "size": 119124359
         }
       }
     },
@@ -346,7 +346,7 @@
       "name": "KitVid",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "icon": "🎞️",
       "color": "#2ee6a6",
       "tagline": {
@@ -378,21 +378,21 @@
       },
       "page": "https://kitora.website/kitvid.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.4/KitVid_1.0.4_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.5/KitVid_1.0.5_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.5/KitVid_1.0.5_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.5/KitVid_1.0.5_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.4",
+        "version": "1.0.5",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.4-linux.zip",
-          "sha256": "a0639e4c8b7c28cc69db1c364b231577f0d6e0790794cbcfed29c018513642a6",
-          "size": 111242074
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.5-linux.zip",
+          "sha256": "a80ad96972802b7b6935cee9cf5cbe328589e93fcfd92964e2da62356b363de0",
+          "size": 111246151
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.4-windows.zip",
-          "sha256": "b66a635f61d064f13f93a4c62c3e2e869b48aee121fac3cb92042b3ea1316801",
-          "size": 109251572
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.5-windows.zip",
+          "sha256": "5bc2febf6b26098638e5924357c0ac81cae1166e7818bf4f54e02bf691990ba5",
+          "size": 109252507
         }
       }
     },
@@ -401,7 +401,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -428,21 +428,21 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.3/KitWrite_1.0.3_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.4/KitWrite_1.0.4_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.4/KitWrite_1.0.4_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.4/KitWrite_1.0.4_amd64.AppImage"
       },
       "module": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.3-linux.zip",
-          "sha256": "61ac8bbcec7b6683313c9c58456695d5de25a114a74e6af74c6a24321c8b256c",
-          "size": 17803863
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.4-linux.zip",
+          "sha256": "5219857090614ab1b8c808b442dfdedfd5418fcd6007a62107ea6ad04759cad7",
+          "size": 17805891
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.3-windows.zip",
-          "sha256": "c5b97d1dd99c9e58dcff246f3c64c797e3bece224280899cb58f25aa70db0b90",
-          "size": 20449457
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.4-windows.zip",
+          "sha256": "f705e45665c077b6545a583a4458d4d7964267e4b12b6754ec77aa122a52073d",
+          "size": 20450059
         }
       }
     },
@@ -3426,26 +3426,26 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.13",
+    "version": "2.0.14",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_x64-setup.exe",
-        "sha256": "21305b2a58c350fa2d1ad93be893ce9ca26f2c6b8a40750d35578671e763895e",
-        "size": 2665831
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_x64-setup.exe",
+        "sha256": "b294c1091a363ef778acfcbff374c7f36e2a5aea7e4ee137cba5d8d4d9757ec1",
+        "size": 2665544
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_amd64.deb",
-        "sha256": "59e3babd8251054d9539a6a4297cfb36d12911b5c5c1af8a4c7342640e592be5",
-        "size": 3971518
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_amd64.deb",
+        "sha256": "88edfde1b2a9d2d61d6b1688c7f81fe6900a90b8057fd59b666e513ed800146d",
+        "size": 3971980
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.13/Kitora_2.0.13_amd64.AppImage",
-        "sha256": "69ddba3e60f8e9ce4105bf1c5d902706fb21ff799e2c5cb75961906d51d30082",
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.14/Kitora_2.0.14_amd64.AppImage",
+        "sha256": "9f45eaa9c44b14f85c163021c94fb0d389581dd3488b87c751e19a719d13fb56",
         "size": 82278904
       }
     }
