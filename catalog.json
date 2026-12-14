@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 28,
+  "seq": 29,
   "issued": "2026-12-14",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -468,7 +468,9 @@
       "activations": 1,
       "standalone": true,
       "page": "https://kitora.website/kitdocs.html",
-      "benefits": [],
+      "benefits": [
+        "6c8f0ac4-7271-4707-9def-3251c165e0a8"
+      ],
       "module": {
         "version": "0.2.0",
         "linux": {
@@ -476,7 +478,8 @@
           "sha256": "3f6d5b4c447e1522d23dedc757e325c22a29b59a56e7bb9dd424b77cfe267984",
           "size": 351384401
         }
-      }
+      },
+      "buy": "https://buy.polar.sh/polar_cl_NxmYbeftxkWuUNp3cVlUWAavqvDrC6foZ6rqh4XMRDt"
     },
     {
       "id": "kitcourse",
@@ -500,7 +503,9 @@
       "activations": 1,
       "standalone": true,
       "page": "https://kitora.website/kitcourse.html",
-      "benefits": [],
+      "benefits": [
+        "d4962b35-3a04-4e51-8e67-614862dd6644"
+      ],
       "module": {
         "version": "0.1.0",
         "linux": {
@@ -513,7 +518,8 @@
           "sha256": "180eade82470aed5d23792ea1b37af2b39eeffb289f8cd5b48a2e5e2496c1ab3",
           "size": 31983227
         }
-      }
+      },
+      "buy": "https://buy.polar.sh/polar_cl_nlyVmyJy5zBqzTPpwiw1zlp266VG7PXqb5g9O1V0Ogk"
     }
   ],
   "packs": [
