@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 27,
+  "seq": 28,
   "issued": "2026-12-14",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -447,18 +447,73 @@
       }
     },
     {
-      "id": "pronto-oficina",
-      "name": "Oficina",
+      "id": "kitdocs",
+      "name": "KitDocs",
       "section": "oficina",
-      "status": "soon",
-      "icon": "📄",
-      "color": "#ff8a5c",
+      "status": "available",
+      "version": "0.2.0",
+      "icon": "🗂️",
+      "color": "#ffd23f",
       "tagline": {
-        "es": "Nuevos programas de oficina. Muy pronto.",
-        "en": "New office programs. Very soon."
+        "es": "Tu mesa de trabajo para documentos: edita, convierte, busca, traduce y firma PDF en tu ordenador.",
+        "en": "Your document workbench: edit, convert, search, translate and sign PDFs on your own computer."
       },
-      "replaces": "",
-      "benefits": []
+      "replaces": "los programas de PDF, OCR y traducción por suscripción",
+      "replaces_txt": {
+        "es": "los programas de PDF, OCR y traducción por suscripción",
+        "en": "PDF, OCR and translation subscription tools"
+      },
+      "price": 99,
+      "launch_price": 79,
+      "activations": 1,
+      "standalone": true,
+      "page": "https://kitora.website/kitdocs.html",
+      "benefits": [],
+      "module": {
+        "version": "0.2.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.0-linux.zip",
+          "sha256": "3f6d5b4c447e1522d23dedc757e325c22a29b59a56e7bb9dd424b77cfe267984",
+          "size": 351384401
+        }
+      }
+    },
+    {
+      "id": "kitcourse",
+      "name": "KitCourse",
+      "section": "creadores",
+      "status": "available",
+      "version": "0.1.0",
+      "icon": "🎓",
+      "color": "#D95338",
+      "tagline": {
+        "es": "Crea cursos interactivos con IA y entrégalos en HTML o SCORM, sin servidor.",
+        "en": "Build interactive courses with AI and deliver them as HTML or SCORM, no server needed."
+      },
+      "replaces": "las plataformas de cursos por suscripción",
+      "replaces_txt": {
+        "es": "las plataformas de cursos por suscripción",
+        "en": "subscription course-builder platforms"
+      },
+      "price": 59,
+      "launch_price": 49,
+      "activations": 1,
+      "standalone": true,
+      "page": "https://kitora.website/kitcourse.html",
+      "benefits": [],
+      "module": {
+        "version": "0.1.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.1.0-linux.zip",
+          "sha256": "4f395092a3a00038ecc5cbd513aef086d2c5ac6e7146f8639ca6b76ef923c44c",
+          "size": 42155481
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.1.0-windows.zip",
+          "sha256": "180eade82470aed5d23792ea1b37af2b39eeffb289f8cd5b48a2e5e2496c1ab3",
+          "size": 31983227
+        }
+      }
     }
   ],
   "packs": [
@@ -3559,6 +3614,60 @@
       "body": {
         "es": "En Conectores IA, pulsa Conectar junto a Claude y podrás pedirle «sácame 5 clips del último vídeo de Descargas».",
         "en": "In AI connectors, press Connect next to Claude and you can ask it to “make 5 clips from the latest video in Downloads”."
+      }
+    },
+    {
+      "id": "2026-12-kitdocs",
+      "date": "2026-12-13",
+      "kind": "new",
+      "product": "kitdocs",
+      "title": {
+        "es": "Nuevo: KitDocs (Beta), tu mesa de trabajo para documentos",
+        "en": "New: KitDocs (Beta), your document workbench"
+      },
+      "body": {
+        "es": "Edita, convierte, busca, traduce y firma PDF, haz OCR y automatiza tareas con recetas, todo en tu ordenador. Beta: lo básico está probado y lo avanzado se marca como Beta mientras se termina. 79 € de lanzamiento (99 € después), pago único.",
+        "en": "Edit, convert, search, translate and sign PDFs, run OCR and automate tasks with recipes, all on your computer. Beta: the basics are tested and advanced tools are marked Beta until finished. €79 at launch (€99 later), one-time payment."
+      }
+    },
+    {
+      "id": "2026-12-kitcourse",
+      "date": "2026-12-13",
+      "kind": "new",
+      "product": "kitcourse",
+      "title": {
+        "es": "Nuevo: KitCourse (Beta), cursos interactivos con tu IA",
+        "en": "New: KitCourse (Beta), interactive courses with your AI"
+      },
+      "body": {
+        "es": "Importa Word, PDF o PowerPoint o deja que tu IA escriba el curso, y entrégalo en HTML o SCORM sin servidor. Beta: el SCORM solo está probado en un simulador. Gratis: 3 cursos de 10 pantallas. 49 € de lanzamiento (59 € después).",
+        "en": "Import Word, PDF or PowerPoint or let your AI write the course, and deliver it as HTML or SCORM with no server. Beta: SCORM has only been tested in a simulator. Free: 3 courses of 10 screens. €49 at launch (€59 later)."
+      }
+    },
+    {
+      "id": "2026-12-enviar-a",
+      "date": "2026-12-12",
+      "kind": "new",
+      "title": {
+        "es": "«Enviar a…»: pasa un resultado a otro programa",
+        "en": "“Send to…”: pass a result to another program"
+      },
+      "body": {
+        "es": "Ya está en los resultados de KitAudio: un botón lista los programas instalados que aceptan ese archivo y lo abre allí. En el resto de programas se irá añadiendo.",
+        "en": "Now in KitAudio results: a button lists the installed programs that accept that file and opens it there. It will be added to the other programs step by step."
+      }
+    },
+    {
+      "id": "2026-12-ia-una-vez",
+      "date": "2026-12-13",
+      "kind": "tip",
+      "title": {
+        "es": "Conecta tu IA una vez a Kitora",
+        "en": "Connect your AI to Kitora once"
+      },
+      "body": {
+        "es": "En Conectores IA conectas Claude o ChatGPT una sola vez y puede usar todos tus programas instalados (cada uno respeta su licencia). Los programas sueltos, sin Kitora, siguen teniendo su propio botón «Conectar con IA».",
+        "en": "In AI connectors you connect Claude or ChatGPT once and it can use all your installed programs (each respects its own license). Standalone programs, without Kitora, still have their own “Connect to AI” button."
       }
     }
   ],

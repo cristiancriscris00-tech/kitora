@@ -275,6 +275,18 @@
         .map(function (s) { return s.name[lang] || s.name.es; });
       box.innerHTML += '<section class="more-coming" style="padding-top:0;padding-bottom:0"><div class="wrap"><p class="muted" style="margin:0">✨ ' +
         (soonSecs.length ? esc(fmt(T[lang].soon_line, { x: soonSecs.join(" · ") })) + " " : "") + T[lang].more_coming + "</p></div></section>";
+      /* Novedades: las 4 últimas del catálogo firmado (las mismas que ve el cliente en el panel) */
+      var nb = document.getElementById("news-cards"), ns = document.getElementById("novedades");
+      if (nb && ns) {
+        var items = (cat.news || []).slice().sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); }).slice(0, 4);
+        ns.hidden = !items.length;
+        nb.innerHTML = items.map(function (n) {
+          var p = n.product && byId[n.product];
+          var link = p && safeUrl(p.page) ? '<div class="acts"><a class="btn ghost" href="' + esc(p.page) + '">' + T[lang].more + "</a></div>" : "";
+          return '<div class="pcard"><div class="muted small">' + esc(n.date) + (p ? " · " + esc(p.icon) + " " + esc(p.name) : "") + "</div><h3>" +
+            esc((n.title || {})[lang] || (n.title || {}).es) + "</h3><p>" + esc(((n.body || {})[lang]) || (n.body || {}).es || "") + "</p>" + link + "</div>";
+        }).join("");
+      }
       /* el menú no enlaza a secciones que aún no tienen programas */
       document.querySelectorAll('nav a[href^="#"]').forEach(function (l) {
         var id = l.getAttribute("href").slice(1);
