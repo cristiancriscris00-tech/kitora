@@ -55,7 +55,7 @@
   <tr><td>Memoria RAM</td><td>8 GB</td><td>16 GB</td></tr>
   <tr><td>Tarjeta gráfica</td><td>No hace falta</td><td>NVIDIA con 4 GB o más (transcribe de 5 a 10 veces más rápido)</td></tr>
   <tr><td>Disco</td><td>3 GB libres, más unas 2 veces el tamaño del vídeo</td><td>SSD con 20 GB libres</td></tr>
-  <tr><td>Internet</td><td colspan="2">Para activar la licencia, pegar enlaces, y descargar voces, idiomas o B-roll la primera vez. Lo demás funciona sin conexión.</td></tr>
+  <tr><td>Internet</td><td colspan="2">Para activar la licencia, pegar enlaces, y descargar voces, idiomas o B-roll la primera vez. Lo demás funciona sin conexión. En el instalador independiente Kitclips 1.0.0 hay que conectarse al menos cada 14 días.</td></tr>
 </table>
 <p><b>Cuánto tarda</b> en un portátil normal de 4 núcleos sin tarjeta gráfica: un vídeo de 1 hora se analiza en unos 20 minutos, y cada clip tarda unos 30 segundos en crearse. Con una tarjeta NVIDIA el análisis baja a 2-4 minutos.</p>
 
@@ -89,7 +89,7 @@
   <dt>Me he cambiado de ordenador</dt>
   <dd>En el equipo antiguo, abre la licencia y pulsa <b>Desactivar en este equipo</b>. Si ya no tienes el equipo antiguo, entra en el portal de cliente de Polar (enlace en tu email de compra) y quita ese equipo de tu clave, o escribe a soporte y lo liberamos.</dd>
   <dt>¿Necesito internet siempre?</dt>
-  <dd>Casi nunca. La licencia es tuya para siempre. Kitclips 1.0.0 la comprueba cuando hay conexión y aguanta hasta 14 días seguidos sin internet; la próxima versión de Kitclips funcionará siempre sin internet, como el resto de programas de Kitora.</dd>
+  <dd>Dentro de Kitora, la licencia se activa una vez con internet y después funciona sin conexión. El instalador independiente Kitclips 1.0.0 necesita conectarse al menos cada 14 días; la próxima versión suelta funcionará siempre sin conexión (próximamente).</dd>
 </dl>
 <div class="warn"><b>Importante:</b> la clave es personal. Compartirla o revenderla va contra las condiciones de uso y puede hacer que se desactive.</div>
 
@@ -121,7 +121,7 @@
 <p>Se activan o desactivan en la pantalla de inicio, antes de crear los clips. Las puedes cambiar después clip a clip en el editor.</p>
 <table>
   <tr><th>Función</th><th>Qué hace</th></tr>
-  <tr><td>Picos de emoción (siempre activo)</td><td>Además de las frases con gancho, busca gritos, risas, jugadas o reacciones del público, con lo que pasa antes y la reacción después. Con vídeos sin voz (partidas sin comentar, deporte) también saca clips. Si escribes qué buscas, se centra solo en eso.</td></tr>
+  <tr><td>Picos de emoción (siempre activo)</td><td>Además de las frases con gancho, busca gritos, risas, jugadas o reacciones del público, con lo que pasa antes y la reacción después. Los vídeos casi sin voz (partidas sin comentar, deporte) dependen de los picos de sonido y funcionan peor: si no hay voz ni momentos de sonido claros, puede no encontrar clips. Si escribes qué buscas, se centra solo en eso.</td></tr>
   <tr><td>Título gancho al inicio</td><td>Pone un título llamativo en los primeros segundos.</td></tr>
   <tr><td>Gancho animado</td><td>Anima ese título al empezar para atrapar la atención.</td></tr>
     <tr><td>Quitar muletillas y pausas</td><td>Corta los «eh», «mmm» y los silencios largos. Puedes decidir cuánta pausa dejar.</td></tr>
@@ -204,7 +204,7 @@
 <p>Puedes pedirle a tu propia IA cosas como <i>«sácame 5 clips del último vídeo de Descargas»</i>. La IA la pagas tú con tu suscripción de Claude o ChatGPT; Kitclips hace el trabajo <b>en tu ordenador</b> y no sube nada. Incluido en Kitclips completo.</p>
 <ul>
   <li><b>Claude (app de escritorio)</b>: <b>⚙ Ajustes → Conectar con IA → Conectar con Claude</b>. Cierra Claude del todo y vuelve a abrirlo: verás Kitclips en sus herramientas. No hace falta tener Kitclips abierto.</li>
-  <li><b>ChatGPT</b> (web, plan Plus o superior) <b>y Claude web o móvil</b>: <b>Conectar con IA → Activar conexión para ChatGPT → Copiar dirección</b>. En ChatGPT: Ajustes → Aplicaciones → Configuración avanzada → activa «Modo desarrollador» → Crear, pega la dirección y elige «Sin autenticación». En Claude web: Ajustes → Conectores → Añadir conector personalizado. Kitclips tiene que estar abierto; la dirección cambia cada vez y se apaga sola tras 3 horas sin uso.</li>
+  <li><b>ChatGPT</b> (web, plan Plus o superior) <b>y Claude web o móvil</b>: <b>Conectar con IA → Activar conexión para ChatGPT → Copiar dirección</b>. La primera vez en ChatGPT: Ajustes → Aplicaciones → Configuración avanzada → activa «Modo desarrollador» → Crear, pega la dirección y elige «Sin autenticación». En Claude web: Ajustes → Conectores → Añadir conector personalizado. Mantén Kitclips abierto. La conexión se apaga tras 3 horas sin uso. La dirección cambia con cada activación. En ChatGPT o Claude, <b>edita el conector sin borrarlo</b> y pega la nueva dirección. Claude Desktop y LM Studio no necesitan este paso.</li>
 </ul>
 <p>La dirección es secreta como una contraseña: no la compartas y pulsa <b>Apagar</b> al terminar. La IA solo puede usar vídeos de tus carpetas Vídeos, Música, Descargas, Escritorio y Documentos, y las que añadas en <b>Carpetas que la IA puede usar</b>.</p>
 
@@ -236,6 +236,8 @@
   <dd>Transcribe más de 90 idiomas, incluidos español, inglés, portugués, francés, italiano y alemán. La interfaz está en español y en inglés (botón ES · EN, arriba).</dd>
   <dt>¿Cómo me entero de las actualizaciones?</dt>
   <dd>Kitclips te avisa al abrirlo cuando hay una versión nueva. También puedes descargarla en cualquier momento desde el portal de cliente de Polar, con el enlace de tu email de compra. Al instalar la nueva versión encima, se conservan tu licencia, tus ajustes y tus proyectos.</dd>
+  <dt>¿Qué hago si cambia la dirección de ChatGPT o Claude?</dt>
+  <dd>La dirección cambia cada vez que activas la conexión. Esta se apaga tras 3 horas sin uso. En ChatGPT o Claude, edita el conector sin borrarlo y pega la nueva dirección. Claude Desktop y LM Studio no necesitan este paso.</dd>
 </dl>
 
 <h2 id="problemas">17. Problemas comunes</h2>
@@ -251,9 +253,11 @@
   <dt>La licencia dice que ya está en 2 equipos</dt>
   <dd>Desactívala en uno de ellos (en la ventana de la licencia) o escribe a soporte.</dd>
   <dt>La licencia volvió al plan gratis</dt>
-  <dd>Pasa en Kitclips 1.0.0 si lleva más de 14 días sin conexión: conéctate a internet y abre la ventana de la licencia. Si el problema sigue, escribe a soporte.</dd>
+  <dd>Pasa en el instalador independiente Kitclips 1.0.0 si lleva más de 14 días sin conexión: conéctate a internet y abre la ventana de la licencia. Si el problema sigue, escribe a soporte.</dd>
   <dt>En Windows sale «Windows protegió su PC»</dt>
-  <dd>Pulsa «Más información» → «Ejecutar de todas formas».</dd>
+  <dd>Pulsa «Más información» → «Ejecutar de todas formas». Si no aparece el botón «Ejecutar de todas formas», mira la pregunta siguiente (Control inteligente de aplicaciones).</dd>
+  <dt>En Windows 11 se bloquea el instalador y no hay botón «Ejecutar de todas formas»</dt>
+  <dd>Tu Windows tiene activado el «Control inteligente de aplicaciones» (Smart App Control). Bloquea programas de editores nuevos y no deja ejecutarlos. Para instalar los programas de Kitora, abre Seguridad de Windows → Control de aplicaciones y navegador → Configuración del Control inteligente de aplicaciones y desactívalo. Ojo: en algunas versiones de Windows 11, una vez desactivado no se puede volver a activar sin reinstalar Windows. Si prefieres no hacerlo, déjalo activado y no instales el programa.</dd>
   <dt>Los subtítulos tienen errores</dt>
   <dd>Pon el idioma del vídeo en lugar de «Automático» y añade los nombres raros en «Vocabulario». Siempre puedes corregir palabras en el editor.</dd>
   <dt>El doblaje o el B-roll no aparecen</dt>
