@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 33,
+  "seq": 34,
   "issued": "2026-12-15",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -436,13 +436,13 @@
         "version": "1.0.6",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.6-linux.zip",
-          "sha256": "0da127a6118630a5a487b4d3b24cecbe09db036a2807ddb935015ff76b0ec617",
-          "size": 16925739
+          "sha256": "072f4e14858cd27ce3479295bd14f9ae14690a71f350bf7b32133860d1ee30c3",
+          "size": 16927195
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.6-windows.zip",
-          "sha256": "2cd3408fb602fb8c9e6d46a22cd72b4a3f981f3746c70903cfab1422a2af9c1a",
-          "size": 20464625
+          "sha256": "c5302f4a71dff72c35b91feded1c5b28361c1cc47e17cd19d85f9410a4d895cb",
+          "size": 20464879
         }
       }
     },
@@ -917,13 +917,13 @@
         "version": "0.2.1",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.1-linux.zip",
-          "sha256": "97879b916ceb0479f1b533b33767ad47c067e313abd368d5aed9e4b4117e711a",
-          "size": 42207003
+          "sha256": "8df2f0dc140df420ce970f16bcd11982efa04e56d4aa5174f6a8974a8677528b",
+          "size": 42207255
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.1-windows.zip",
-          "sha256": "c80f73ac17bedbc298c2fde71364b4923b2ad352e78e46116fc4885b0bd7ba00",
-          "size": 32034749
+          "sha256": "a05ccaffe71d7ee0fc55738af0b1bd652809720ab3f363026d1d91acf342759d",
+          "size": 32035001
         }
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
@@ -3909,17 +3909,17 @@
     "files": {
       "windows": {
         "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.17/Kitora_2.0.17_x64-setup.exe",
-        "sha256": "9841194673145c6fabbfcd4d8a5f97ac47ca8dd441fb9230b874e9d15c5e8e9b",
-        "size": 2712471
+        "sha256": "b249bf55039ea10e237fe38255f56e1ee6bcb9d505177588e49a3ba520700ea5",
+        "size": 2712337
       },
       "deb": {
         "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.17/Kitora_2.0.17_amd64.deb",
-        "sha256": "2423ffc39bb250680668cb41888fbd679bb4d71681d48e4c768a82643afcf1a4",
-        "size": 4013132
+        "sha256": "4c300d5f253ecadea1aff0bcaea5b64b2b41c83e757638464b08aa654d1b4ccf",
+        "size": 4013472
       },
       "appimage": {
         "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.17/Kitora_2.0.17_amd64.AppImage",
-        "sha256": "c169581d4511772bb79db115b561219ec910a22cd5ba4fb19bbf8c916043feee",
+        "sha256": "4ffe905c23719a3bddc471eec301752c49a2820d379a1b9bd84cf7aebe4974f0",
         "size": 82323960
       }
     }
