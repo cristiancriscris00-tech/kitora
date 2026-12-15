@@ -117,7 +117,10 @@
   function sellable() {
     var of = offer();   // con la oferta, el programa regalado no se marca: va gratis con cualquier compra
     // solo lo que ya se puede comprar: un programa sin enlace de compra (aún en pruebas) no entra en ningún pack
-    return cat.products.filter(function (p) { return p.status === "available" && p.price && safeUrl(p.buy) && !(of && p.id === of.free.id); });
+    // y solo los que aparecen en algún pack del catálogo: KitDocs y KitCourse se venden aparte y no entran en el configurador
+    var inPack = {};
+    (cat.packs || []).forEach(function (k) { k.products.forEach(function (id) { inPack[id] = true; }); });
+    return cat.products.filter(function (p) { return p.status === "available" && p.price && safeUrl(p.buy) && inPack[p.id] && !(of && p.id === of.free.id); });
   }
   /* Descuento de un pack de n programas: el de su tramo o, por encima del último, el último («5 o más»). */
   function discTiers() {
