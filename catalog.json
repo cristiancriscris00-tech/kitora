@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 36,
+  "seq": 37,
   "issued": "2026-12-17",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -893,7 +893,7 @@
       "name": "KitCourse",
       "section": "creadores",
       "status": "available",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "icon": "🎓",
       "color": "#D95338",
       "tagline": {
@@ -914,16 +914,16 @@
         "d4962b35-3a04-4e51-8e67-614862dd6644"
       ],
       "module": {
-        "version": "0.2.2",
+        "version": "0.2.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.2-linux.zip",
-          "sha256": "436b3a44ea2bf2885fd79c1ac8f6c7bc726b9237a7a50f2eb81c92d586419f36",
-          "size": 42261387
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.3-linux.zip",
+          "sha256": "d7c54c02fbf11578d96736eff2507a15dbd536b980666ff85ce5df8a6666e6b4",
+          "size": 42261837
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.2-windows.zip",
-          "sha256": "e52ef4940435406f172c3bad1a14a524f0d59ad2c7af9f466d3d18374f6ae67d",
-          "size": 32089133
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.3-windows.zip",
+          "sha256": "51e9bf6fd50fa7345a8a1e6a06bfb40a86ca45ea17a6013df99bc36ede74f69b",
+          "size": 32089583
         }
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
