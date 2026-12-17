@@ -101,3 +101,25 @@
 .kd-web .kd-tut span { padding: 6px 12px; border-radius: 999px; background: rgba(90, 209, 255, 0.12); border: 1px solid rgba(90, 209, 255, 0.45); font-size: 13px; font-weight: 600; }
 .kd-web .kd-btn.off { opacity: 0.4; text-decoration: line-through; }
 .kd-web .banner { display: flex; gap: 12px; align-items: center; background: rgba(255, 210, 63, 0.08); border: 1px solid rgba(255, 210, 63, 0.35); border-radius: 10px; padding: 10px 14px; }
+.modal.kd,.kd-web .kd {
+  --accent:#21edff;--muted:#bbcff3;--text:#f4f8ff;--line:#224681;
+  color:var(--text);background:radial-gradient(ellipse at 85% 0,#12194c,transparent 52%),#040c25;
+  border:1px solid #2966b0;box-shadow:0 12px 54px #000a,inset 0 0 24px #205eff17;
+}
+.kd .kd-stage{background:#050d26;border:1px solid #2369ab;border-radius:16px}
+.kd .kd-over{background:#02091cef}
+.kd .kd-menu{
+  background:radial-gradient(ellipse at 32% 18%,#0644a972,transparent 42%),
+    radial-gradient(ellipse at 88% 100%,#7d126237,transparent 45%),#01081bf5;
+}
+.kd .kd-logo h2{color:#f6fbff;text-shadow:0 0 19px #248dff66}
+.kd .kd-goal{color:#a7faff;background:linear-gradient(112deg,#092455,#16153e);border-color:#216baf}
+.kd .kd-rank-bar i{background:linear-gradient(90deg,#00cdff,#9955ff,#ff30cf)}
+.kd .kd-top .kd-btn,.kd .kd-bar .kd-card{background:linear-gradient(155deg,#102457,#060e27);border:1px solid #29518b;color:#eff8ff}
+.kd .kd-bar .kd-card{border-radius:14px}
+.kd .kd-bar .kd-card.on,.kd .kd-btn:hover:not(:disabled),.kd .kd-card:hover:not(:disabled){
+  background:linear-gradient(145deg,#054c86,#0b1944);border-color:#36e9ff;box-shadow:0 0 11px #009aff55
+}
+.kd .kd-row button.primary,.kd .kd-row .kd-go{background:linear-gradient(110deg,#26fff8,#05bcff);color:#00142d;box-shadow:0 0 14px #00d9ff44;border-color:#27f6ff}
+.kd button:focus-visible{outline:2px solid #67faff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.kd .kd-hero-big{animation:none}}

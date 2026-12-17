@@ -24,3 +24,10 @@ footer .wrap>p{margin:0 0 14px}footer .wrap>p a{margin-right:14px}
 .calc-out .btn{margin-top:14px;width:100%;text-align:center}
 .alt-list{padding-left:20px}.alt-list li{margin:8px 0}
 @media (max-width:860px){.calc{grid-template-columns:1fr}.alt-hero{padding:40px 0 16px}.sub{grid-template-columns:auto 1fr}.sub .amt{grid-column:2}}
+
+/* Colores y controles de las páginas de ayuda/alternativas con el sistema neon. */
+.kicker,.alt-price .offer,table.cmp th:nth-child(2){color:var(--kt-cyan)}
+.alt-price .offer{border-color:var(--kt-cyan)}
+.save-sec{background:linear-gradient(180deg,var(--kt-surface),var(--kt-bg))}
+.calc-in,.calc-out{background:var(--kt-grad-card);border-color:var(--kt-edge);border-radius:var(--kt-r-lg)}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--kt-focus);outline-offset:3px}

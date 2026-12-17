@@ -37,6 +37,7 @@
   var T = {
     es: { buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
       b_pick: "Marca los programas que quieres", b_your: "Tu pack", b_sep: "Por separado", b_save: "Ahorras ", b_buy_pack: "Comprar mi pack", b_buy_one: "Comprar ",
+      b_standalone: "Se vende aparte · no incluido en el pack", b_unavailable: "Próximamente",
       b_one: "Añade otro programa y ahorras un {d} %", b_add_all: "Por {d} más añade {x}: todos por {p}",
       b_add_next: "Añade otro y el descuento sube al {d} %", b_have: "¿Ya tienes alguno de estos programas?", b_have_sub: "Márcalo y te descontamos lo que pagaste.",
       b_own: "Ya lo tengo", b_owned_all: "Ya tienes todo lo que has marcado.", b_up_title: "Tu precio con lo que ya pagaste",
@@ -47,6 +48,7 @@
       gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-dic: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
     en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
+      b_standalone: "Sold separately · not included in the bundle", b_unavailable: "Coming soon",
       b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
       b_add_next: "Add another one and the discount goes up to {d}%", b_have: "Already own one of these programs?", b_have_sub: "Tick it and we take off what you paid.",
       b_own: "I own it", b_owned_all: "You already own everything you ticked.", b_up_title: "Your price after what you already paid",
@@ -94,6 +96,10 @@
     bar.textContent = (of.o.short || {})[lang] || (of.o.short || {}).es || "";
   }
   function rep(p) { var r = p.replaces_txt || {}; return r[lang] || r.es || p.replaces || ""; }
+  function symbol(p) {
+    if (!/^kit[a-z]+$/.test(p.id)) return esc(p.icon);
+    return '<span class="kt-symbol" aria-hidden="true" data-symbol="' + esc(p.id) + '"></span>';
+  }
   function card(p) {
     var t = T[lang];
     var acts = "";
@@ -103,7 +109,7 @@
       else if (p.price) acts += '<span class="badge-k">' + t.buysoon + "</span>";
     }
     return '<div class="pcard ' + esc(p.status) + '" style="--c:' + esc(p.color || "#333") + '">' +
-      '<div class="ico">' + esc(p.icon) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
+      '<div class="ico">' + symbol(p) + "</div><h3>" + esc(p.name) + (p.status === "soon" ? ' <span class="badge-k">' + t.soon + "</span>" : "") + "</h3>" +
       "<p>" + esc((p.tagline || {})[lang] || (p.tagline || {}).es) + "</p>" +
       (rep(p) ? '<div class="alt">' + t.alt + esc(rep(p)) + "</div>" : "") +
       (p.status === "available" ? price(p) + giftNote(p) : "") + '<div class="acts">' + acts + "</div></div>";
@@ -179,6 +185,21 @@
         esc((p.tagline || {})[lang] || (p.tagline || {}).es) + '</span></span><span class="b-pr">' +
         (own ? '<span class="badge-k">✓ ' + t.b_own + "</span>" : eur(np) + (np < p.price ? "<s>" + eur(p.price) + "</s>" : "")) + "</span></label>";
     }).join("");
+    /* Mostrar el catálogo completo sin alterar elegibilidad, cálculo ni selección de packs. */
+    var listed = {};
+    prods.forEach(function (p) { listed[p.id] = true; });
+    var activeOffer = offer();
+    if (activeOffer) listed[activeOffer.free.id] = true;
+    (cat.products || []).forEach(function (p) {
+      if (p.status !== "available") return; // omite marcadores de catálogo que aún no son programas
+      if (listed[p.id]) return;
+
+      var label = t.b_standalone;
+      rows += '<div class="b-item b-item--info" aria-disabled="true" style="--c:' + esc(p.color || "#333") + '">' +
+        '<span class="b-ico" aria-hidden="true">' + esc(p.icon) + '</span><span class="b-txt"><b>' + esc(p.name) + "</b><span>" +
+        esc((p.tagline || {})[lang] || (p.tagline || {}).es) + '</span><span class="b-note">' + esc(label) + '</span></span><span class="b-pr">' +
+        (p.price ? eur(nowPrice(p)) : "") + '</span></div>';
+    });
     var have = prods.filter(function (p) { return owned[p.id]; });
     var want = prods.filter(function (p) { return picked[p.id] && !owned[p.id]; });
     var sep = want.reduce(function (a, p) { return a + nowPrice(p); }, 0);
@@ -264,6 +285,16 @@
     offerBar();
     var byId = {};
     cat.products.forEach(function (p) { byId[p.id] = p; });
+    var links = document.getElementById("program-links");
+    if (links) {
+      links.innerHTML = cat.products.filter(function (p) {
+        return p.status === "available" && safeUrl(p.page);
+      }).map(function (p) {
+        return '<a class="kt-tile" style="--c:var(--kt-p-' + esc(p.id) + ',var(--kt-cyan))" href="' +
+          esc(p.page) + '">' + symbol(p) + esc(p.name) + '</a>';
+      }).join("");
+      links.parentElement.hidden = !links.children.length;
+    }
     var box = document.getElementById("sections");
     if (box) {
       box.innerHTML = cat.sections.map(function (s) {
