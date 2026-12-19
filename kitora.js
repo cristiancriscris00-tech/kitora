@@ -44,8 +44,8 @@
       b_up_note: "Te mandamos un enlace de pago con lo que ya pagaste descontado, y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
       b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
       b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
-      b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-dic", gift_plus: "🎁 + {x} gratis de regalo",
-      gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-dic: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
+      b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-ene", gift_plus: "🎁 + {x} gratis de regalo",
+      gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-ene: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
     en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
       b_standalone: "Sold separately · not included in the bundle", b_unavailable: "Coming soon",
@@ -55,8 +55,8 @@
       b_up_note: "We send you a payment link with what you paid already taken off, and one new key for all of them.", b_up_btn: "Get my discounted link",
       b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
       b_approx: "approx.", b_key: "One single key for all your programs", b_rule_n: "{n} programs: −{d}%", b_rule_more: "{n} or more: −{d}%",
-      b_off: "−{d}%", gift_free: "🎁 Free with any other purchase until 31 Dec", gift_plus: "🎁 + {x} free as a gift",
-      gift_pack: "🎁 {x} comes free with any purchase until 31 Dec: no need to tick it.", gift_word: "Free", soon_line: "Coming soon: {x}.", b_calc: "Separately {a} = {s} · with the pack's −{d}%: {p}" }
+      b_off: "−{d}%", gift_free: "🎁 Free with any other purchase until 31 Jan", gift_plus: "🎁 + {x} free as a gift",
+      gift_pack: "🎁 {x} comes free with any purchase until 31 Jan: no need to tick it.", gift_word: "Free", soon_line: "Coming soon: {x}.", b_calc: "Separately {a} = {s} · with the pack's −{d}%: {p}" }
   };
   var cat = null;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }

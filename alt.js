@@ -4,8 +4,8 @@
   var lang = document.documentElement.lang === "en" ? "en" : "es";
   var root = document.body.getAttribute("data-root") || "";
   var T = {
-    es: { pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-dic", gift_plus: "🎁 + {x} gratis de regalo" },
-    en: { pay: "One-time payment · yours forever", launch: "Launch offer", gift_free: "🎁 Free with any other purchase until 31 Dec", gift_plus: "🎁 + {x} free as a gift" }
+    es: { pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-ene", gift_plus: "🎁 + {x} gratis de regalo" },
+    en: { pay: "One-time payment · yours forever", launch: "Launch offer", gift_free: "🎁 Free with any other purchase until 31 Jan", gift_plus: "🎁 + {x} free as a gift" }
   }[lang];
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }

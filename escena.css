@@ -55,3 +55,21 @@
 .kt-strip .kt-tile:focus-visible{outline:2px solid var(--kt-focus);outline-offset:2px}
 @media(max-width:600px){.kt-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.kt-strip .kt-tile{font-size:13px;padding:10px 4px;align-items:center}}
 @media(prefers-reduced-motion:reduce){.kt-strip .kt-tile:hover{transform:none}}
+
+/* Portada: la mascota flota suave, brilla y el bocadillo la acompaña. Todo se apaga con prefers-reduced-motion. */
+.kt-hero-art{position:relative;justify-self:center;width:100%;max-width:720px}
+.kt-hero-art .kt-stage{max-width:none}
+.kt-hero-art::before{content:"";position:absolute;left:50%;top:46%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle,#3ddc8466,#2fb7ff22 55%,transparent 72%);filter:blur(10px);animation:kt-glow 4.5s ease-in-out infinite;pointer-events:none}
+.kt-float{animation:kt-float 6s ease-in-out infinite}
+.kt-bubble{position:absolute;z-index:2;left:0;top:2%;max-width:min(46%,260px);padding:12px 15px;border-radius:16px 16px 16px 4px;
+  font:700 clamp(13px,1.1vw,16px)/1.3 var(--kt-font,inherit);color:#e9f4ff;
+  background:linear-gradient(145deg,#0a2a63e6,#050d2fe6);border:1px solid #2bd8ff;box-shadow:0 0 18px #00c8ff40;
+  animation:kt-bubble-in .8s .5s ease-out both}
+.kt-voice{position:absolute;z-index:2;right:2%;bottom:6%;width:42px;height:42px;border-radius:50%;border:1px solid #2bd8ff;background:#071d48;color:#fff;font-size:18px;cursor:pointer}
+.kt-voice[hidden]{display:none}
+@keyframes kt-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes kt-glow{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.94)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+@keyframes kt-bubble-in{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:860px){.kt-bubble{position:static;max-width:none;margin:0 0 8px;border-radius:16px}}
+@media(prefers-reduced-motion:reduce){.kt-float,.kt-hero-art::before,.kt-bubble{animation:none}}
