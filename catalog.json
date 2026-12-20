@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 38,
+  "seq": 39,
   "issued": "2026-12-20",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -455,8 +455,8 @@
       "icon": "🗂️",
       "color": "#ffd23f",
       "tagline": {
-        "es": "Tu estación de trabajo para documentos (Beta): edita, convierte, busca con cita y página, traduce, anonimiza, compara y automatiza, todo en tu ordenador.",
-        "en": "Your document workstation (Beta): edit, convert, search with citation and page, translate, redact, compare and automate, all on your computer."
+        "es": "Tu estación de trabajo para documentos: edita, convierte, busca con cita y página, traduce, anonimiza, compara y automatiza, todo en tu ordenador.",
+        "en": "Your document workstation: edit, convert, search with citation and page, translate, redact, compare and automate, all on your computer."
       },
       "replaces": "los programas de PDF, OCR y traducción por suscripción",
       "replaces_txt": {
@@ -482,8 +482,8 @@
       "buy": "https://buy.polar.sh/polar_cl_NxmYbeftxkWuUNp3cVlUWAavqvDrC6foZ6rqh4XMRDt",
       "featured": true,
       "long": {
-        "es": "KitDocs es una estación de trabajo documental: reúne en un solo programa, en tu ordenador y con pago único, lo que normalmente se reparte entre editor de PDF, OCR, conversor de Office, buscador, traductor, herramientas de privacidad y automatización. Cada función indica si está Listo o en Beta.",
-        "en": "KitDocs is a document workstation: in one program, on your computer and with a one-time payment, it brings together what is usually split across a PDF editor, OCR, an Office converter, search, translation, privacy tools and automation. Every feature says whether it is Ready or Beta."
+        "es": "KitDocs es una estación de trabajo documental: reúne en un solo programa, en tu ordenador y con pago único, lo que normalmente se reparte entre editor de PDF, OCR, conversor de Office, buscador, traductor, herramientas de privacidad y automatización. Cada función indica si está Lista o todavía en pruebas (Beta).",
+        "en": "KitDocs is a document workstation: in one program, on your computer and with a one-time payment, it brings together what is usually split across a PDF editor, OCR, an Office converter, search, translation, privacy tools and automation. Every feature says whether it is Ready or still in testing (Beta)."
       },
       "highlights": [
         {
@@ -865,7 +865,7 @@
       ],
       "limits": {
         "es": [
-          "Beta: el motor pasa su suite automática completa (27 de 27 pruebas funcionales y 307 pruebas por función) en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
+          "El motor pasa su suite automática completa (27 de 27 pruebas funcionales y 307 pruebas por función) en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
           "Linux de entrada: Ubuntu 22.04 y 24.04, Debian 13 y Zorin 18. Windows: próximamente, no lo vendemos hasta que esté probado. Sin Mac por ahora.",
           "Editar texto funciona mejor en casos sencillos; con fuentes mezcladas, texto bidireccional o reflujo de varios párrafos puede no quedar perfecto.",
           "OCR: el texto impreso y los escaneos planos son lo sólido. Manuscrito, fotos curvadas y tablas anidadas pueden fallar y piden revisión humana.",
@@ -876,7 +876,7 @@
           "Pendiente de validar: uso completo con teclado y lector de pantalla, instalación en más distribuciones Linux y conversión PDF/A frente a un validador oficial."
         ],
         "en": [
-          "Beta: the engine passes its full automatic suite (27 of 27 functional tests and 307 per-feature tests) on a clean install, but it still needs thorough testing with real people and documents on many computers.",
+          "The engine passes its full automatic suite (27 of 27 functional tests and 307 per-feature tests) on a clean install, but it still needs thorough testing with real people and documents on many computers.",
           "Linux first: Ubuntu 22.04 and 24.04, Debian 13 and Zorin 18. Windows: coming soon, we will not sell it until tested. No Mac for now.",
           "Text editing works best on simple cases; with mixed fonts, bidirectional text or multi-paragraph reflow the result may not be perfect.",
           "OCR: printed text and flat scans are the solid part. Handwriting, curved photos and nested tables may fail and need human review.",
@@ -928,9 +928,9 @@
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
       "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.0/KitCourse_0.2.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.0/KitCourse_0.2.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.0/KitCourse_0.2.0_amd64.AppImage"
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_amd64.AppImage"
       },
       "buy": "https://buy.polar.sh/polar_cl_nlyVmyJy5zBqzTPpwiw1zlp266VG7PXqb5g9O1V0Ogk"
     },
@@ -943,8 +943,8 @@
       "icon": "📐",
       "color": "#2fd4e6",
       "tagline": {
-        "es": "Planifica tus proyectos (Beta): Gantt, ruta crítica, costes en euros y 25 plantillas en español, todo en tu ordenador.",
-        "en": "Plan your projects (Beta): Gantt, critical path, costs in euros and 25 templates in Spanish, all on your computer."
+        "es": "Planifica tus proyectos: Gantt, ruta crítica, costes en euros y 25 plantillas en español, todo en tu ordenador.",
+        "en": "Plan your projects: Gantt, critical path, costs in euros and 25 templates in Spanish, all on your computer."
       },
       "replaces": "los programas de gestión de proyectos por suscripción",
       "replaces_txt": {
@@ -972,7 +972,13 @@
           "sha256": "6146512cd0e9f1a685e970fa72a826aba9c4bd51fc6c0cf5d8170d075a17280a",
           "size": 33638340
         }
-      }
+      },
+      "downloads": {
+        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_x64-setup.exe",
+        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_amd64.deb",
+        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_amd64.AppImage"
+      },
+      "download": "https://kitora.website/kitproject.html#descargar"
     },
     {
       "id": "kitmomentos",
@@ -3999,6 +4005,34 @@
   },
   "news": [
     {
+      "id": "2026-12-kitmomentos",
+      "date": "2026-12-20",
+      "kind": "new",
+      "product": "kitmomentos",
+      "title": {
+        "es": "Nuevo: KitMomentos, busca dentro de tus vídeos (gratis)",
+        "en": "New: KitMomentos, search inside your videos (free)"
+      },
+      "body": {
+        "es": "Escribe una frase y KitMomentos te lleva al vídeo y al minuto exactos donde se dijo. Transcribe en tu ordenador, sin subir nada. Es gratis.",
+        "en": "Type a phrase and KitMomentos takes you to the exact video and minute where it was said. It transcribes on your computer, nothing is uploaded. It is free."
+      }
+    },
+    {
+      "id": "2026-12-kitproject",
+      "date": "2026-12-20",
+      "kind": "new",
+      "product": "kitproject",
+      "title": {
+        "es": "Nuevo: KitProject, planifica tus proyectos",
+        "en": "New: KitProject, plan your projects"
+      },
+      "body": {
+        "es": "Gantt, ruta crítica, costes en euros y 25 plantillas en español, todo en tu ordenador. 39 € de lanzamiento (49 € después), pago único, sin cuotas.",
+        "en": "Gantt, critical path, costs in euros and 25 templates in Spanish, all on your computer. €39 at launch (€49 later), one-time payment, no subscription."
+      }
+    },
+    {
       "id": "2026-12-kitthumb-gratis",
       "date": "2026-12-04",
       "kind": "offer",
@@ -4114,12 +4148,12 @@
       "kind": "new",
       "product": "kitdocs",
       "title": {
-        "es": "Nuevo: KitDocs (Beta), tu mesa de trabajo para documentos",
-        "en": "New: KitDocs (Beta), your document workbench"
+        "es": "Nuevo: KitDocs, tu mesa de trabajo para documentos",
+        "en": "New: KitDocs, your document workbench"
       },
       "body": {
-        "es": "Edita, convierte, busca, traduce y firma PDF, haz OCR y automatiza tareas con recetas, todo en tu ordenador. Beta: lo básico está probado y lo avanzado se marca como Beta mientras se termina. 79 € de lanzamiento (99 € después), pago único.",
-        "en": "Edit, convert, search, translate and sign PDFs, run OCR and automate tasks with recipes, all on your computer. Beta: the basics are tested and advanced tools are marked Beta until finished. €79 at launch (€99 later), one-time payment."
+        "es": "Edita, convierte, busca, traduce y firma PDF, haz OCR y automatiza tareas con recetas, todo en tu ordenador. Cada función indica si está lista o todavía en pruebas. 79 € de lanzamiento (99 € después), pago único.",
+        "en": "Edit, convert, search, translate and sign PDFs, run OCR and automate tasks with recipes, all on your computer. Every feature says whether it is ready or still in testing. €79 at launch (€99 later), one-time payment."
       }
     },
     {
@@ -4128,12 +4162,12 @@
       "kind": "new",
       "product": "kitcourse",
       "title": {
-        "es": "Nuevo: KitCourse (Beta), cursos interactivos con tu IA",
-        "en": "New: KitCourse (Beta), interactive courses with your AI"
+        "es": "Nuevo: KitCourse, cursos interactivos con tu IA",
+        "en": "New: KitCourse, interactive courses with your AI"
       },
       "body": {
-        "es": "Importa Word, PDF o PowerPoint o deja que tu IA escriba el curso, y entrégalo en HTML o SCORM sin servidor. Beta: el SCORM solo está probado en un simulador. Gratis: 3 cursos de 10 pantallas. 49 € de lanzamiento (59 € después).",
-        "en": "Import Word, PDF or PowerPoint or let your AI write the course, and deliver it as HTML or SCORM with no server. Beta: SCORM has only been tested in a simulator. Free: 3 courses of 10 screens. €49 at launch (€59 later)."
+        "es": "Importa Word, PDF o PowerPoint o deja que tu IA escriba el curso, y entrégalo en HTML o SCORM sin servidor. El SCORM está probado en un simulador. Gratis: 3 cursos de 10 pantallas. 49 € de lanzamiento (59 € después).",
+        "en": "Import Word, PDF or PowerPoint or let your AI write the course, and deliver it as HTML or SCORM with no server. SCORM has been tested in a simulator. Free: 3 courses of 10 screens. €49 at launch (€59 later)."
       }
     },
     {
@@ -4271,5 +4305,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800321943
+  "expires": 1800387034
 }

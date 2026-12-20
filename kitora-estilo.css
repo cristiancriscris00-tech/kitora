@@ -45,6 +45,8 @@
   --kt-p-kitvid: #ff8a3d;
   --kt-p-kitrestore: #5ad1ff;
   --kt-p-kitcourse: #ffd23f;
+  --kt-p-kitproject: #2fd4e6;
+  --kt-p-kitmomentos: #20f4ff;
 
   /* Degradados */
   --kt-grad-primary: linear-gradient(115deg, #02faff, #05c7ff);
