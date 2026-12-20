@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 37,
-  "issued": "2026-12-19",
+  "seq": 38,
+  "issued": "2026-12-20",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -933,6 +933,79 @@
         "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.0/KitCourse_0.2.0_amd64.AppImage"
       },
       "buy": "https://buy.polar.sh/polar_cl_nlyVmyJy5zBqzTPpwiw1zlp266VG7PXqb5g9O1V0Ogk"
+    },
+    {
+      "id": "kitproject",
+      "name": "KitProject",
+      "section": "oficina",
+      "status": "available",
+      "version": "0.1.0",
+      "icon": "📐",
+      "color": "#2fd4e6",
+      "tagline": {
+        "es": "Planifica tus proyectos (Beta): Gantt, ruta crítica, costes en euros y 25 plantillas en español, todo en tu ordenador.",
+        "en": "Plan your projects (Beta): Gantt, critical path, costs in euros and 25 templates in Spanish, all on your computer."
+      },
+      "replaces": "los programas de gestión de proyectos por suscripción",
+      "replaces_txt": {
+        "es": "los programas de gestión de proyectos por suscripción",
+        "en": "subscription project-management tools"
+      },
+      "price": 49,
+      "launch_price": 39,
+      "activations": 1,
+      "standalone": true,
+      "page": "https://kitora.website/kitproject.html",
+      "benefits": [
+        "0d4587a0-a142-4977-9543-7ffe274f1a0e"
+      ],
+      "buy": "https://buy.polar.sh/polar_cl_6ybk9D3nW2liKMsgMCk8tiZ2eNrXbRq38i96a2zDVVW",
+      "module": {
+        "version": "0.1.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitproject-module-0.1.0-linux.zip",
+          "sha256": "00bbbad9de32a694eb0a4a3700f148eca5712eaebd2710dd7a344d5544e6fc62",
+          "size": 61517999
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitproject-module-0.1.0-windows.zip",
+          "sha256": "6146512cd0e9f1a685e970fa72a826aba9c4bd51fc6c0cf5d8170d075a17280a",
+          "size": 33638340
+        }
+      }
+    },
+    {
+      "id": "kitmomentos",
+      "name": "KitMomentos",
+      "section": "creadores",
+      "status": "available",
+      "version": "0.1.0",
+      "icon": "🔎",
+      "color": "#20F4FF",
+      "tagline": {
+        "es": "Todos tus vídeos, buscables: escribe una frase y ve el vídeo y el minuto. Gratis, en tu ordenador.",
+        "en": "All your videos, searchable: type a phrase and get the video and minute. Free, on your computer."
+      },
+      "replaces": "buscar a mano en tus vídeos",
+      "replaces_txt": {
+        "es": "buscar a mano en tus vídeos",
+        "en": "hunting through your videos by hand"
+      },
+      "standalone": true,
+      "page": "https://kitora.website/kitmomentos.html",
+      "module": {
+        "version": "0.1.0",
+        "linux": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.0-linux.zip",
+          "sha256": "79fd59f19500dee5ab634325b9c5585e410f9a8b7a847e976493b1bbf74d58ed",
+          "size": 226869063
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.0-windows.zip",
+          "sha256": "485372825e4f987770388f86295be1aaa226a980284d74ee9cf904dd9affd61c",
+          "size": 161440122
+        }
+      }
     }
   ],
   "packs": [
@@ -4198,5 +4271,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800306180
+  "expires": 1800321943
 }
