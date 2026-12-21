@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 41,
+  "seq": 42,
   "issued": "2026-12-21",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -326,7 +326,7 @@
       "name": "KitVid",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "icon": "🎞️",
       "color": "#2ee6a6",
       "tagline": {
@@ -358,16 +358,16 @@
       },
       "page": "https://kitora.website/kitvid.html",
       "module": {
-        "version": "1.0.9",
+        "version": "1.0.10",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.9-linux.zip",
-          "sha256": "c281e33229ad46f6c9e82e0e8f32aa23286e45321d4ed10d0e8fbb85073181e7",
-          "size": 215699978
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.10-linux.zip",
+          "sha256": "6f8c58eb8d8b321e6c928cea1d94a1d89e7649d50e25fe2b9de467958f5f6ca4",
+          "size": 215708507
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.9-windows.zip",
-          "sha256": "4c011002984268239f23105643966bf4f8d07f1e61da5e3b70c6dc2cdbf4eacd",
-          "size": 150271407
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.10-windows.zip",
+          "sha256": "51e46462632ca013c4fb87640251438581046ef659c3becad8692fc0d802e53f",
+          "size": 150278303
         }
       },
       "portal_download": true
@@ -377,7 +377,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -404,16 +404,16 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "module": {
-        "version": "1.0.8",
+        "version": "1.0.9",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.8-linux.zip",
-          "sha256": "ad589853215c36a478f5887a2d9d82059bfeb3bb5162e2ac0f13e55ed72f2856",
-          "size": 16961843
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.9-linux.zip",
+          "sha256": "56cc1872d5aa6b1f56a054df6779aee81e15cc147a401603b0e21e966809412e",
+          "size": 16969065
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.8-windows.zip",
-          "sha256": "37104a7583e439d0878bd5bb0bb7bd1e71f6c968031b13dab08e91c8663377ac",
-          "size": 20495610
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.9-windows.zip",
+          "sha256": "f957c4ca840e8b86afc9307a3818f75012b94d66f033dc64485b299aa5d7e870",
+          "size": 20501986
         }
       },
       "portal_download": true
@@ -838,7 +838,7 @@
       "limits": {
         "es": [
           "El motor pasa su suite automática completa (27 de 27 pruebas funcionales y 307 pruebas por función) en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
-          "Linux de entrada: Ubuntu 22.04 y 24.04, Debian 13 y Zorin 18. Windows: próximamente, no lo vendemos hasta que esté probado. Sin Mac por ahora.",
+          "Linux de entrada: Ubuntu 24.04, Debian 13 y Zorin 18. Windows: próximamente, no lo vendemos hasta que esté probado. Sin Mac por ahora.",
           "Editar texto funciona mejor en casos sencillos; con fuentes mezcladas, texto bidireccional o reflujo de varios párrafos puede no quedar perfecto.",
           "OCR: el texto impreso y los escaneos planos son lo sólido. Manuscrito, fotos curvadas y tablas anidadas pueden fallar y piden revisión humana.",
           "Convertir desde Office usa el LibreOffice de tu sistema: hay que tenerlo instalado. Con documentos muy grandes puede quedarse sin memoria.",
@@ -849,7 +849,7 @@
         ],
         "en": [
           "The engine passes its full automatic suite (27 of 27 functional tests and 307 per-feature tests) on a clean install, but it still needs thorough testing with real people and documents on many computers.",
-          "Linux first: Ubuntu 22.04 and 24.04, Debian 13 and Zorin 18. Windows: coming soon, we will not sell it until tested. No Mac for now.",
+          "Linux first: Ubuntu 24.04, Debian 13 and Zorin 18. Windows: coming soon, we will not sell it until tested. No Mac for now.",
           "Text editing works best on simple cases; with mixed fonts, bidirectional text or multi-paragraph reflow the result may not be perfect.",
           "OCR: printed text and flat scans are the solid part. Handwriting, curved photos and nested tables may fail and need human review.",
           "Office conversion uses your system’s LibreOffice: it must be installed. Very large documents may run out of memory.",
@@ -4270,5 +4270,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800473661
+  "expires": 1800487095
 }
