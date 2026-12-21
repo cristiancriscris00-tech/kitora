@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 40,
+  "seq": 41,
   "issued": "2026-12-21",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -3944,27 +3944,27 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.21",
+    "version": "2.0.22",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_x64-setup.exe",
-        "sha256": "14a8444b1773289bd208019e73eed2ba857664781df19c0eb8166d8caac28d01",
-        "size": 3553982
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_x64-setup.exe",
+        "sha256": "f9b004a89afc54af979af9c260fecb10efa565183ac6071c94530da9a183be6e",
+        "size": 3553673
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.deb",
-        "sha256": "153e40275fa4a3c244592c7b1c7985c1d2aadedf916593abdd26ed17212cdfc2",
-        "size": 5000138
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.deb",
+        "sha256": "b312dc107a87863f7125b7f106c1ecd9774c4010cfbaa5d1e865559a9e165a98",
+        "size": 4999858
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.AppImage",
-        "sha256": "1fa40f3cc6bab9d4bb1531fd9b8c9adbb00f23be9267dd327082820cbfbb8aa8",
-        "size": 83245560
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.AppImage",
+        "sha256": "143319c0ad7a57ccc3680fd52e3d976ea8577ce454c7593acb95b9b0e6984533",
+        "size": 83241464
       }
     }
   },
@@ -4270,5 +4270,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800440063
+  "expires": 1800473661
 }
