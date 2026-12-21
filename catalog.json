@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 39,
-  "issued": "2026-12-20",
+  "seq": 40,
+  "issued": "2026-12-21",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -80,11 +80,6 @@
         ]
       },
       "page": "https://kitora.website/kitclips.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/v1.0.0/Kitclips_1.0.0_amd64.AppImage"
-      },
       "guide": {
         "es": "https://kitora.website/guia.html",
         "en": "https://kitora.website/en/guide.html"
@@ -93,15 +88,16 @@
         "version": "1.0.3",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.3-linux.zip",
-          "sha256": "39820ac7b91b8ac2ccf25a204645350076fa756c4f1611eb168c2c18bebaedff",
-          "size": 369674471
+          "sha256": "9c186ba240f4459d3aa6eb28c6d0f07ba0010b61102720a48e2c9e6cf5403c29",
+          "size": 372282447
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.3-windows.zip",
-          "sha256": "f82019ff6907f90203cde534bfe692f9eba0a8a0956ba688518195c00aa3ca79",
-          "size": 230905899
+          "sha256": "5a9bb9187dbf8c1a73590a9b1a2759be03a8c199eef288d4cc5ebf416c6598c9",
+          "size": 232236154
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitaudio",
@@ -139,11 +135,6 @@
         ]
       },
       "page": "https://kitora.website/kitaudio.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.7/KitAudio_1.0.7_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.7/KitAudio_1.0.7_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitaudio-v1.0.7/KitAudio_1.0.7_amd64.AppImage"
-      },
       "guide": {
         "es": "https://kitora.website/kitaudio.html#funciones",
         "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
@@ -152,15 +143,16 @@
         "version": "1.0.7",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.7-linux.zip",
-          "sha256": "d3dc9e41991405eaeec64ee43fb87290ba5fc3b3baf7641e15930e6dd9df9393",
-          "size": 259798195
+          "sha256": "dce00c6e360c818484aae052dc028a01b9f62cd3c9cf88966aedd8e746b4153f",
+          "size": 259796158
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.7-windows.zip",
-          "sha256": "3807fe3034736bf4d879b8ba8580f76b3a8082cba9bd3a3aa33a312d43fd2b06",
-          "size": 176830121
+          "sha256": "cfe4f19a3693f9a71a5a82f673da33ac2e5481ce2e692ef916317ce6e97c7cf4",
+          "size": 176831393
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitthumb",
@@ -198,24 +190,20 @@
         ]
       },
       "page": "https://kitora.website/kitthumb.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.7/KitThumb_1.0.7_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.7/KitThumb_1.0.7_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitthumb-v1.0.7/KitThumb_1.0.7_amd64.AppImage"
-      },
       "module": {
         "version": "1.0.7",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.7-linux.zip",
-          "sha256": "e02fa07358b1a7475b2d2460da6764510f3a641fdd1d016a65f6ee582caf95b8",
-          "size": 226820183
+          "sha256": "f412192d37bfc949b04b70975017f6990d6b98b3f22e34944a66e508eec5d78d",
+          "size": 226822890
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.7-windows.zip",
-          "sha256": "144802ab7ffbee2be909ef9d67f2df9fb4d55c6ffeeabe998c2053df8b29f3df",
-          "size": 164498005
+          "sha256": "89cfc36b55dd95c46bda0a38c2ab69dc98dc0a6a182b89a7989769831cc4b4bf",
+          "size": 164499389
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitrec",
@@ -253,24 +241,20 @@
         ]
       },
       "page": "https://kitora.website/kitrec.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.6/KitRec_1.0.6_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.6/KitRec_1.0.6_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrec-v1.0.6/KitRec_1.0.6_amd64.AppImage"
-      },
       "module": {
         "version": "1.0.6",
         "linux": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.6-linux.zip",
-          "sha256": "31e889853276e3ba8064dbeabc632b511d79fff04321aa3614c25d8d3a1a1872",
-          "size": 346668563
+          "sha256": "2c50f0f23e8a8d737cc1a7669eca6eee2d06ef9760176f4786383322d88756c1",
+          "size": 346669507
         },
         "windows": {
           "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.6-windows.zip",
-          "sha256": "34e291585384adea539ea16e1b6cc928f8025bfcf70cd4ef280b18103f559f69",
-          "size": 221748971
+          "sha256": "0771bb983c3057d3651f0816141322ae279d78a2657af79e902090eb92284c3e",
+          "size": 221750684
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "pronto-imagen",
@@ -322,11 +306,6 @@
         ]
       },
       "page": "https://kitora.website/kitrestore.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.8/KitRestore_1.0.8_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.8/KitRestore_1.0.8_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitrestore-v1.0.8/KitRestore_1.0.8_amd64.AppImage"
-      },
       "module": {
         "version": "1.0.8",
         "linux": {
@@ -339,7 +318,8 @@
           "sha256": "eb70759202b876ffcb220bced616eb01ab9aedd7ffdb2db3761db94098ff85cc",
           "size": 119196170
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitvid",
@@ -377,11 +357,6 @@
         ]
       },
       "page": "https://kitora.website/kitvid.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.9/KitVid_1.0.9_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.9/KitVid_1.0.9_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitvid-v1.0.9/KitVid_1.0.9_amd64.AppImage"
-      },
       "module": {
         "version": "1.0.9",
         "linux": {
@@ -394,7 +369,8 @@
           "sha256": "4c011002984268239f23105643966bf4f8d07f1e61da5e3b70c6dc2cdbf4eacd",
           "size": 150271407
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitwrite",
@@ -427,11 +403,6 @@
         ]
       },
       "page": "https://kitora.website/kitwrite.html",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.8/KitWrite_1.0.8_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.8/KitWrite_1.0.8_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitwrite-v1.0.8/KitWrite_1.0.8_amd64.AppImage"
-      },
       "module": {
         "version": "1.0.8",
         "linux": {
@@ -444,7 +415,8 @@
           "sha256": "37104a7583e439d0878bd5bb0bb7bd1e71f6c968031b13dab08e91c8663377ac",
           "size": 20495610
         }
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitdocs",
@@ -472,11 +444,11 @@
         "6c8f0ac4-7271-4707-9def-3251c165e0a8"
       ],
       "module": {
-        "version": "0.2.2",
+        "version": "0.2.3",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.2-linux.zip",
-          "sha256": "fece50edbfdc3551a068a4210886ac32d316d2c9412ba3ffc6e14016165d0d60",
-          "size": 354821902
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.3-linux.zip",
+          "sha256": "abe3a6f5ac5fdf0444e8170182d1902c66b1e2420f804d3dfdd47833d4377ffa",
+          "size": 354825022
         }
       },
       "buy": "https://buy.polar.sh/polar_cl_NxmYbeftxkWuUNp3cVlUWAavqvDrC6foZ6rqh4XMRDt",
@@ -886,7 +858,8 @@
           "Signatures and redaction are support tools, not a fully legally valid signature: for legally binding procedures, check the result with your adviser. Accessibility is not certified.",
           "Still to validate: full keyboard and screen-reader use, installation on more Linux distributions and PDF/A conversion against an official validator."
         ]
-      }
+      },
+      "portal_download": true
     },
     {
       "id": "kitcourse",
@@ -927,12 +900,8 @@
         }
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitcourse-v0.2.3/KitCourse_0.2.3_amd64.AppImage"
-      },
-      "buy": "https://buy.polar.sh/polar_cl_nlyVmyJy5zBqzTPpwiw1zlp266VG7PXqb5g9O1V0Ogk"
+      "buy": "https://buy.polar.sh/polar_cl_nlyVmyJy5zBqzTPpwiw1zlp266VG7PXqb5g9O1V0Ogk",
+      "portal_download": true
     },
     {
       "id": "kitproject",
@@ -973,12 +942,8 @@
           "size": 33638340
         }
       },
-      "downloads": {
-        "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_x64-setup.exe",
-        "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_amd64.deb",
-        "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitproject-v0.1.0/KitProject_0.1.0_amd64.AppImage"
-      },
-      "download": "https://kitora.website/kitproject.html#descargar"
+      "download": "https://kitora.website/kitproject.html#descargar",
+      "portal_download": true
     },
     {
       "id": "kitmomentos",
@@ -3979,27 +3944,27 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.20",
+    "version": "2.0.21",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_x64-setup.exe",
-        "sha256": "29bd971e5daa7b651ed17170da479b82b6098de06a44e3030332b3d0bedf93fd",
-        "size": 3551265
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_x64-setup.exe",
+        "sha256": "14a8444b1773289bd208019e73eed2ba857664781df19c0eb8166d8caac28d01",
+        "size": 3553982
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_amd64.deb",
-        "sha256": "c2e58f38ce3251470b3eb0929ef8c0c16acd984306f987ec60a3e1a7425b8ef1",
-        "size": 4995848
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.deb",
+        "sha256": "153e40275fa4a3c244592c7b1c7985c1d2aadedf916593abdd26ed17212cdfc2",
+        "size": 5000138
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.20/Kitora_2.0.20_amd64.AppImage",
-        "sha256": "58c9d966aed559173b7eb056828c6712d5a51e1adea25a139f2254786874aaf2",
-        "size": 83241464
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.21/Kitora_2.0.21_amd64.AppImage",
+        "sha256": "1fa40f3cc6bab9d4bb1531fd9b8c9adbb00f23be9267dd327082820cbfbb8aa8",
+        "size": 83245560
       }
     }
   },
@@ -4305,5 +4270,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800387034
+  "expires": 1800440063
 }

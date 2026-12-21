@@ -75,3 +75,27 @@
 @keyframes kt-bubble-in{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
 @media(max-width:860px){.kt-bubble{position:static;max-width:none;margin:0 0 8px;border-radius:16px}}
 @media(prefers-reduced-motion:reduce){.kt-float,.kt-hero-art::before,.kt-bubble{animation:none}}
+
+/* Iconos neón propios de cada programa (lámina aprobada 20-dic) */
+.kt-symbol[data-symbol="kitclips"]{background:url("iconos/kitclips.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitclips"]::before{display:none !important}
+.kt-symbol[data-symbol="kitaudio"]{background:url("iconos/kitaudio.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitaudio"]::before{display:none !important}
+.kt-symbol[data-symbol="kitthumb"]{background:url("iconos/kitthumb.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitthumb"]::before{display:none !important}
+.kt-symbol[data-symbol="kitrec"]{background:url("iconos/kitrec.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitrec"]::before{display:none !important}
+.kt-symbol[data-symbol="kitrestore"]{background:url("iconos/kitrestore.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitrestore"]::before{display:none !important}
+.kt-symbol[data-symbol="kitvid"]{background:url("iconos/kitvid.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitvid"]::before{display:none !important}
+.kt-symbol[data-symbol="kitwrite"]{background:url("iconos/kitwrite.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitwrite"]::before{display:none !important}
+.kt-symbol[data-symbol="kitdocs"]{background:url("iconos/kitdocs.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitdocs"]::before{display:none !important}
+.kt-symbol[data-symbol="kitcourse"]{background:url("iconos/kitcourse.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitcourse"]::before{display:none !important}
+.kt-symbol[data-symbol="kitproject"]{background:url("iconos/kitproject.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitproject"]::before{display:none !important}
+.kt-symbol[data-symbol="kitmomentos"]{background:url("iconos/kitmomentos.svg") center/contain no-repeat !important;border-radius:0;box-shadow:none}
+.kt-symbol[data-symbol="kitmomentos"]::before{display:none !important}
