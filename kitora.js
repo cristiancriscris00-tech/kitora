@@ -37,22 +37,22 @@
   var T = {
     es: { buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
       b_pick: "Marca los programas que quieres", b_your: "Tu pack", b_sep: "Por separado", b_save: "Ahorras ", b_buy_pack: "Comprar mi pack", b_buy_one: "Comprar ",
-      b_standalone: "Se vende aparte · no incluido en el pack", b_unavailable: "Próximamente",
+      b_standalone: "Se vende aparte · no incluido en el pack", b_free: "Gratis; no necesitas añadirlo al pack", b_unavailable: "Próximamente",
       b_one: "Añade otro programa y ahorras un {d} %", b_add_all: "Por {d} más añade {x}: todos por {p}",
-      b_add_next: "Añade otro y el descuento sube al {d} %", b_have: "¿Ya tienes alguno de estos programas?", b_have_sub: "Márcalo y te descontamos lo que pagaste.",
-      b_own: "Ya lo tengo", b_owned_all: "Ya tienes todo lo que has marcado.", b_up_title: "Tu precio con lo que ya pagaste",
-      b_up_note: "Te mandamos un enlace de pago con lo que ya pagaste descontado, y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
+      b_add_next: "Añade otro y el descuento sube al {d} %", b_have: "¿Ya tienes alguno de estos programas?", b_have_sub: "Márcalo: es una estimación; confirmaremos el descuento con tu compra anterior.",
+      b_own: "Ya lo tengo", b_owned_all: "Ya tienes todo lo que has marcado.", b_up_title: "Tu precio estimado con lo que ya pagaste (estimación con los precios de hoy)",
+      b_up_note: "Estimación; confirmaremos el descuento con tu compra anterior. Te mandamos un enlace de pago con ese descuento y una sola clave nueva para todos.", b_up_btn: "Pedir mi enlace con descuento",
       b_up_subject: "Crea tu pack: ya tengo {have}", b_up_body: "Hola:\n\nYa tengo {have} y quiero añadir {want}.\nCorreo con el que compré: \n\nGracias.",
       b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
       b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-ene", gift_plus: "🎁 + {x} gratis de regalo",
       gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-ene: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
     en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
-      b_standalone: "Sold separately · not included in the bundle", b_unavailable: "Coming soon",
+      b_standalone: "Sold separately · not included in the bundle", b_free: "Free; you do not need to add it to the bundle", b_unavailable: "Coming soon",
       b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
-      b_add_next: "Add another one and the discount goes up to {d}%", b_have: "Already own one of these programs?", b_have_sub: "Tick it and we take off what you paid.",
-      b_own: "I own it", b_owned_all: "You already own everything you ticked.", b_up_title: "Your price after what you already paid",
-      b_up_note: "We send you a payment link with what you paid already taken off, and one new key for all of them.", b_up_btn: "Get my discounted link",
+      b_add_next: "Add another one and the discount goes up to {d}%", b_have: "Already own one of these programs?", b_have_sub: "Tick it: this is an estimate; we will confirm the discount with your previous purchase.",
+      b_own: "I own it", b_owned_all: "You already own everything you ticked.", b_up_title: "Your estimated price after what you already paid (estimate at today's prices)",
+      b_up_note: "Estimate; we will confirm the discount with your previous purchase. We send you a payment link with that discount and one new key for all of them.", b_up_btn: "Get my discounted link",
       b_up_subject: "Build your bundle: I already own {have}", b_up_body: "Hi,\n\nI already own {have} and want to add {want}.\nEmail I bought with: \n\nThanks.",
       b_approx: "approx.", b_key: "One single key for all your programs", b_rule_n: "{n} programs: −{d}%", b_rule_more: "{n} or more: −{d}%",
       b_off: "−{d}%", gift_free: "🎁 Free with any other purchase until 31 Jan", gift_plus: "🎁 + {x} free as a gift",
@@ -194,7 +194,7 @@
       if (p.status !== "available") return; // omite marcadores de catálogo que aún no son programas
       if (listed[p.id]) return;
 
-      var label = t.b_standalone;
+      var label = p.price ? t.b_standalone : t.b_free;
       rows += '<div class="b-item b-item--info" aria-disabled="true" style="--c:' + esc(p.color || "#333") + '">' +
         '<span class="b-ico" aria-hidden="true">' + esc(p.icon) + '</span><span class="b-txt"><b>' + esc(p.name) + "</b><span>" +
         esc((p.tagline || {})[lang] || (p.tagline || {}).es) + '</span><span class="b-note">' + esc(label) + '</span></span><span class="b-pr">' +
