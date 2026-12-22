@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 42,
-  "issued": "2026-12-21",
+  "seq": 43,
+  "issued": "2026-12-22",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -423,7 +423,7 @@
       "name": "KitDocs",
       "section": "oficina",
       "status": "available",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "icon": "🗂️",
       "color": "#ffd23f",
       "tagline": {
@@ -4270,5 +4270,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800487095
+  "expires": 1800548424
 }
