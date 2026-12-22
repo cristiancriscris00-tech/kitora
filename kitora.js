@@ -212,7 +212,9 @@
       var all = have.concat(want), k = all.length > 1 ? packFor(all.map(function (p) { return p.id; })) : null;
       var full = k ? packPrice(k) : sep + have.reduce(function (a, p) { return a + nowPrice(p); }, 0);
       var paid = have.reduce(function (a, p) { return a + nowPrice(p); }, 0);
-      var est = Math.max(0, full - paid);
+      /* nunca por debajo de lo que costarían los que faltan con el descuento del pack: evita «0 € aprox.» */
+      var allSep = sep + paid, share = allSep ? Math.round(full * sep / allSep) : sep;
+      var est = Math.max(full - paid, share);
       sum = '<div class="b-names">' + esc(names(want)) + '</div><div class="b-price">' + eur(est) + (est < sep ? "<s>" + eur(sep) + "</s>" : "") +
         ' <span class="b-approx muted small">' + t.b_approx + "</span></div>" +
         (est < sep ? '<div class="save">' + t.b_save + eur(sep - est) + "</div>" : "") +

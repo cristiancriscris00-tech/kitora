@@ -106,6 +106,8 @@
         if (p && p.status === "available" && p.price) { if (ids.indexOf(pid) < 0) ids.push(pid); }
         else if (missing.indexOf(pid) < 0) missing.push(pid);
       });
+      var gift = null, of0 = cat && offer();   /* KitThumb va de regalo con cualquier otra compra: no se cobra */
+      if (of0 && ids.indexOf(of0.free.id) >= 0 && ids.length > 1) { gift = of0.free; ids = ids.filter(function (x) { return x !== gift.id; }); }
       if (!monthly || (cat && !ids.length)) {
         ["c-month", "c-kitora", "c-y1", "c-y3", "c-pay"].forEach(function (k) { $(k).textContent = "—"; });
         $("c-what").textContent = ""; $("c-buy").style.display = "none";
@@ -117,6 +119,7 @@
       $("c-month").textContent = money(monthly);
       $("c-kitora").textContent = cat ? money(b.cost) : "…";
       var names = b.packs.map(function (k) { return k.name[lang] || k.name.es; }).concat(b.singles.map(function (p) { return p.name; }));
+      if (gift) names.push(gift.name + " " + (lang === "en" ? "(free gift)" : "(regalo)"));
       $("c-what").textContent = names.length ? (L.includes || "") + ": " + names.join(" + ") : "";
       $("c-y1").textContent = money(Math.max(0, monthly * 12 - b.cost));
       $("c-y3").textContent = money(Math.max(0, monthly * 36 - b.cost));
