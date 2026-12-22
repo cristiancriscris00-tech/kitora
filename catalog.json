@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 45,
+  "seq": 46,
   "issued": "2026-12-22",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -427,8 +427,8 @@
       "icon": "🗂️",
       "color": "#ffd23f",
       "tagline": {
-        "es": "Tu estación de trabajo para documentos: edita, convierte, busca con cita y página, traduce, anonimiza, compara y automatiza, todo en tu ordenador.",
-        "en": "Your document workstation: edit, convert, search with citation and page, translate, redact, compare and automate, all on your computer."
+        "es": "Tu estación de trabajo para documentos: edita, convierte, busca con cita y página, traduce, compara y automatiza, todo en tu ordenador.",
+        "en": "Your document workstation: edit, convert, search with citation and page, translate, compare and automate, all on your computer."
       },
       "replaces": "los programas de PDF, OCR y traducción por suscripción",
       "replaces_txt": {
@@ -481,8 +481,15 @@
             {
               "s": "ok",
               "t": {
-                "es": "Comprimir PDF para que pesen menos y diagnosticar qué ocupa",
-                "en": "Compress PDFs to make them smaller and diagnose what takes space"
+                "es": "Comprimir PDF para que pesen menos",
+                "en": "Compress PDFs to make them smaller"
+              }
+            },
+            {
+              "s": "beta",
+              "t": {
+                "es": "Diagnosticar qué ocupa un PDF",
+                "en": "Diagnose what takes space in a PDF"
               }
             },
             {
@@ -604,8 +611,15 @@
             {
               "s": "beta",
               "t": {
-                "es": "Word, Excel y PowerPoint a PDF y de PDF a documentos editables",
-                "en": "Word, Excel and PowerPoint to PDF and from PDF to editable files"
+                "es": "De PDF a documentos editables de Word, Excel y PowerPoint",
+                "en": "From PDF to editable Word, Excel and PowerPoint files"
+              }
+            },
+            {
+              "s": "soon",
+              "t": {
+                "es": "De Word, Excel y PowerPoint a PDF",
+                "en": "Word, Excel and PowerPoint to PDF"
               }
             },
             {
@@ -674,7 +688,7 @@
               }
             },
             {
-              "s": "beta",
+              "s": "ok",
               "t": {
                 "es": "Documento bilingüe como anexo",
                 "en": "Bilingual annex document"
@@ -696,24 +710,24 @@
           },
           "items": [
             {
-              "s": "ok",
+              "s": "beta",
               "t": {
                 "es": "Cifrar con contraseña y permisos (AES-256)",
                 "en": "Password encryption and permissions (AES-256)"
               }
             },
             {
-              "s": "beta",
+              "s": "soon",
               "t": {
                 "es": "Anonimizar y tachar de verdad: datos, metadatos y enlaces",
                 "en": "Real redaction: data, metadata and links"
               }
             },
             {
-              "s": "beta",
+              "s": "soon",
               "t": {
-                "es": "Firma y comprobación de firmas (no es todavía una firma con validez legal completa)",
-                "en": "Signing and signature checks (not yet a fully legally valid signature)"
+                "es": "Firma y comprobación de firmas (no será una firma con validez legal completa)",
+                "en": "Signing and signature checks (it will not be a fully legally valid signature)"
               }
             },
             {
@@ -734,8 +748,15 @@
             {
               "s": "ok",
               "t": {
-                "es": "Diagnóstico del PDF y compresión",
-                "en": "PDF diagnosis and compression"
+                "es": "Compresión del PDF",
+                "en": "PDF compression"
+              }
+            },
+            {
+              "s": "beta",
+              "t": {
+                "es": "Diagnóstico del PDF",
+                "en": "PDF diagnosis"
               }
             },
             {
@@ -790,7 +811,7 @@
           },
           "items": [
             {
-              "s": "ok",
+              "s": "beta",
               "t": {
                 "es": "Comparar versiones y ver el historial de cambios",
                 "en": "Compare versions and see the change history"
@@ -819,7 +840,7 @@
           },
           "items": [
             {
-              "s": "ok",
+              "s": "beta",
               "t": {
                 "es": "La IA corre en tu ordenador: tus documentos no se suben a ningún sitio",
                 "en": "AI runs on your computer: your documents are never uploaded"
@@ -837,25 +858,25 @@
       ],
       "limits": {
         "es": [
-          "El motor pasa su suite automática completa (27 de 27 pruebas funcionales y 307 pruebas por función) en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
+          "El motor pasa sus pruebas automáticas en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
           "Linux de entrada: Ubuntu 24.04, Debian 13 y Zorin 18. Windows: próximamente, no lo vendemos hasta que esté probado. Sin Mac por ahora.",
           "Editar texto funciona mejor en casos sencillos; con fuentes mezcladas, texto bidireccional o reflujo de varios párrafos puede no quedar perfecto.",
           "OCR: el texto impreso y los escaneos planos son lo sólido. Manuscrito, fotos curvadas y tablas anidadas pueden fallar y piden revisión humana.",
-          "Convertir desde Office usa el LibreOffice de tu sistema: hay que tenerlo instalado. Con documentos muy grandes puede quedarse sin memoria.",
+          "De Word, Excel y PowerPoint a PDF todavía no está disponible (próximamente). Con documentos muy grandes puede quedarse sin memoria.",
           "La búsqueda por significado y las preguntas pueden no encontrar todo lo que hay; por eso siempre muestran cita y página, y descargan un modelo local la primera vez.",
           "La traducción deja un anexo bilingüe; sustituir el texto en el sitio con tablas o escrituras mezcladas todavía no está.",
-          "Las firmas y el tachado son herramientas de apoyo, no una firma con validez legal completa: para trámites con valor legal, comprueba el resultado con tu asesor. La accesibilidad no está certificada.",
+          "La firma, la comprobación de firmas y el tachado seguro aún no están disponibles (próximamente) y, cuando lleguen, serán herramientas de apoyo, no una firma con validez legal completa. La accesibilidad no está certificada.",
           "Pendiente de validar: uso completo con teclado y lector de pantalla, instalación en más distribuciones Linux y conversión PDF/A frente a un validador oficial."
         ],
         "en": [
-          "The engine passes its full automatic suite (27 of 27 functional tests and 307 per-feature tests) on a clean install, but it still needs thorough testing with real people and documents on many computers.",
+          "The engine passes its automatic tests on a clean install, but it still needs thorough testing with real people and documents on many computers.",
           "Linux first: Ubuntu 24.04, Debian 13 and Zorin 18. Windows: coming soon, we will not sell it until tested. No Mac for now.",
           "Text editing works best on simple cases; with mixed fonts, bidirectional text or multi-paragraph reflow the result may not be perfect.",
           "OCR: printed text and flat scans are the solid part. Handwriting, curved photos and nested tables may fail and need human review.",
-          "Office conversion uses your system’s LibreOffice: it must be installed. Very large documents may run out of memory.",
+          "Word, Excel and PowerPoint to PDF is not available yet (coming soon). Very large documents may run out of memory.",
           "Search by meaning and questions may not find everything; that is why they always show citation and page, and they download a local model the first time.",
           "Translation produces a bilingual annex; in-place replacement with tables or mixed scripts is not ready yet.",
-          "Signatures and redaction are support tools, not a fully legally valid signature: for legally binding procedures, check the result with your adviser. Accessibility is not certified.",
+          "Signing, signature checks and secure redaction are not available yet (coming soon) and, when they arrive, they will be support tools, not a fully legally valid signature. Accessibility is not certified.",
           "Still to validate: full keyboard and screen-reader use, installation on more Linux distributions and PDF/A conversion against an official validator."
         ]
       },
@@ -4270,5 +4291,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800549783
+  "expires": 1800552090
 }
