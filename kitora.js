@@ -3,7 +3,7 @@
   var KEY = "kitora.lang";
   function detect() {
     var q = new URLSearchParams(location.search).get("lang");
-    if (q === "es" || q === "en") return q;
+    if (q === "es" || q === "en") { try { localStorage.setItem(KEY, q); } catch (e) {} return q; }
     try { var s = localStorage.getItem(KEY); if (s === "es" || s === "en") return s; } catch (e) {}
     return (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
   }
@@ -35,7 +35,7 @@
     if (cat) reviews();
   };
   var T = {
-    es: { buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
+    es: { linux_only: "Solo Linux", buy: "Comprar", soon: "Próximamente", more_coming: "Y mucho más: Kitora no para de crecer con programas nuevos.", alt: "Alternativa a ", more: "Ver más", free: "Probar gratis", save: "Ahorras ", pay: "Pago único · tuyo para siempre", launch: "Oferta de lanzamiento", buysoon: "Compra disponible muy pronto",
       b_pick: "Marca los programas que quieres", b_your: "Tu pack", b_sep: "Por separado", b_save: "Ahorras ", b_buy_pack: "Comprar mi pack", b_buy_one: "Comprar ",
       b_standalone: "Se vende aparte · no incluido en el pack", b_free: "Gratis; no necesitas añadirlo al pack", b_unavailable: "Próximamente",
       b_one: "Añade otro programa y ahorras un {d} %", b_add_all: "Por {d} más añade {x}: todos por {p}",
@@ -46,7 +46,7 @@
       b_approx: "aprox.", b_key: "Una sola clave para todos tus programas", b_rule_n: "{n} programas: −{d} %", b_rule_more: "{n} o más: −{d} %",
       b_off: "−{d} %", gift_free: "🎁 Gratis con cualquier otra compra hasta el 31-ene", gift_plus: "🎁 + {x} gratis de regalo",
       gift_pack: "🎁 {x} va de regalo con cualquier compra hasta el 31-ene: no hace falta marcarlo.", gift_word: "Gratis", soon_line: "Próximamente: {x}.", b_calc: "Por separado {a} = {s} · con el −{d} % del pack: {p}" },
-    en: { buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
+    en: { linux_only: "Linux only", buy: "Buy", soon: "Coming soon", more_coming: "And much more: Kitora keeps growing with new programs.", alt: "Alternative to ", more: "Learn more", free: "Try free", save: "Save ", pay: "One-time payment · yours forever", launch: "Launch offer", buysoon: "Available to buy very soon",
       b_pick: "Tick the programs you want", b_your: "Your bundle", b_sep: "Separately", b_save: "You save ", b_buy_pack: "Buy my bundle", b_buy_one: "Buy ",
       b_standalone: "Sold separately · not included in the bundle", b_free: "Free; you do not need to add it to the bundle", b_unavailable: "Coming soon",
       b_one: "Add another program and save {d}%", b_add_all: "Add {x} for just {d} more: all of them for {p}",
@@ -105,7 +105,7 @@
     var acts = "";
     if (p.status === "available") {
       if (safeUrl(p.page)) acts += '<a class="btn ghost" href="' + esc(p.page) + '">' + t.more + "</a>";
-      if (safeUrl(p.buy)) acts += '<a class="btn" href="' + esc(p.buy) + '">' + t.buy + "</a>";
+      if (safeUrl(p.buy)) acts += '<a class="btn" href="' + esc(p.buy) + '">' + t.buy + "</a>" + (p.module && p.module.linux && !p.module.windows ? ' <span class="badge-k">' + t.linux_only + "</span>" : "");
       else if (p.price) acts += '<span class="badge-k">' + t.buysoon + "</span>";
     }
     return '<div class="pcard ' + esc(p.status) + '" style="--c:' + esc(p.color || "#333") + '">' +
