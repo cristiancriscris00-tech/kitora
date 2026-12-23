@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 46,
-  "issued": "2026-12-22",
+  "seq": 47,
+  "issued": "2026-12-23",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -444,11 +444,11 @@
         "6c8f0ac4-7271-4707-9def-3251c165e0a8"
       ],
       "module": {
-        "version": "0.2.3",
+        "version": "0.2.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.3-linux.zip",
-          "sha256": "abe3a6f5ac5fdf0444e8170182d1902c66b1e2420f804d3dfdd47833d4377ffa",
-          "size": 354825022
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.4-linux.zip",
+          "sha256": "69d05346c2cff1b929823a0edc65a4f62653bdd0a9dcb3a34c2388ff0ac6c62d",
+          "size": 354838846
         }
       },
       "buy": "https://buy.polar.sh/polar_cl_NxmYbeftxkWuUNp3cVlUWAavqvDrC6foZ6rqh4XMRDt",
@@ -717,10 +717,17 @@
               }
             },
             {
+              "s": "beta",
+              "t": {
+                "es": "Limpiar los metadatos de un PDF (autor, fechas, programa y etiquetas) y guardar una copia limpia",
+                "en": "Clean a PDF's metadata (author, dates, program and tags) and save a clean copy"
+              }
+            },
+            {
               "s": "soon",
               "t": {
-                "es": "Anonimizar y tachar de verdad: datos, metadatos y enlaces",
-                "en": "Real redaction: data, metadata and links"
+                "es": "Anonimizar y tachar de verdad: datos y enlaces",
+                "en": "Real redaction: data and links"
               }
             },
             {
@@ -4291,5 +4298,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800552090
+  "expires": 1800623252
 }
