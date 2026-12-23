@@ -85,3 +85,4 @@ body .btn.ghost{color:var(--kt-fg);background:linear-gradient(130deg,#081c40,#10
 }
 @media(forced-colors:active){h1 em{color:CanvasText}}
 
+.alt-row{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--kt-edge-soft,var(--line))}.alt-row p{margin:0 0 8px;font-size:13px}.alt-row nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;font-size:13px}

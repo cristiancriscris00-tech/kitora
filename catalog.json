@@ -1,7 +1,7 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 47,
+  "seq": 48,
   "issued": "2026-12-23",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
@@ -85,16 +85,16 @@
         "en": "https://kitora.website/en/guide.html"
       },
       "module": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.3-linux.zip",
-          "sha256": "9c186ba240f4459d3aa6eb28c6d0f07ba0010b61102720a48e2c9e6cf5403c29",
-          "size": 372282447
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.4-linux.zip",
+          "sha256": "9c20659c1fd06a4318963f0557f1f1eb22768199c78221e8006a453418d8813b",
+          "size": 374751956
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.3-windows.zip",
-          "sha256": "5a9bb9187dbf8c1a73590a9b1a2759be03a8c199eef288d4cc5ebf416c6598c9",
-          "size": 232236154
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.4-windows.zip",
+          "sha256": "26beadd8bc0de1cf174e355bf724c8513fe48b043f56610616098169b85ccbd4",
+          "size": 232713794
         }
       },
       "portal_download": true
@@ -104,7 +104,7 @@
       "name": "KitAudio",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
@@ -140,16 +140,16 @@
         "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
       },
       "module": {
-        "version": "1.0.7",
+        "version": "1.0.8",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.7-linux.zip",
-          "sha256": "dce00c6e360c818484aae052dc028a01b9f62cd3c9cf88966aedd8e746b4153f",
-          "size": 259796158
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.8-linux.zip",
+          "sha256": "aa2477afc1821840073958818d2610ca4a469cc15e3a55be3dfea381af827b8c",
+          "size": 259638303
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.7-windows.zip",
-          "sha256": "cfe4f19a3693f9a71a5a82f673da33ac2e5481ce2e692ef916317ce6e97c7cf4",
-          "size": 176831393
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.8-windows.zip",
+          "sha256": "b037d2ab6033bef5359093e4dd463850ad87eef21da6403d2d4c52c20070cc9e",
+          "size": 177306459
         }
       },
       "portal_download": true
@@ -275,7 +275,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -307,16 +307,16 @@
       },
       "page": "https://kitora.website/kitrestore.html",
       "module": {
-        "version": "1.0.8",
+        "version": "1.0.9",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.8-linux.zip",
-          "sha256": "b1a8fc76cea1f655f24bbcdd54543ff73a45c2a3aea8b43328ed59a110411f74",
-          "size": 186766123
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.9-linux.zip",
+          "sha256": "d448fac20b6bb4544d02afa5ea8b467f4c88e2d0ee8fb1eaa404bad84caa9022",
+          "size": 187634166
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.8-windows.zip",
-          "sha256": "eb70759202b876ffcb220bced616eb01ab9aedd7ffdb2db3761db94098ff85cc",
-          "size": 119196170
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.9-windows.zip",
+          "sha256": "adc919709171942dbd576e62c54876c13dd32d859a4adf96c49e0571222cdb52",
+          "size": 119202231
         }
       },
       "portal_download": true
@@ -377,7 +377,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -404,16 +404,16 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "module": {
-        "version": "1.0.9",
+        "version": "1.0.10",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.9-linux.zip",
-          "sha256": "56cc1872d5aa6b1f56a054df6779aee81e15cc147a401603b0e21e966809412e",
-          "size": 16969065
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.10-linux.zip",
+          "sha256": "b7d161936612282f526da058b6b353c0fcc92d3c7482db34f3ea8f02da10229b",
+          "size": 17969117
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.9-windows.zip",
-          "sha256": "f957c4ca840e8b86afc9307a3818f75012b94d66f033dc64485b299aa5d7e870",
-          "size": 20501986
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.10-windows.zip",
+          "sha256": "879bd6dad0963755aad1513c6acf85651f93d45571c518e6f3f4152d48d8fd33",
+          "size": 20548577
         }
       },
       "portal_download": true
@@ -915,16 +915,16 @@
         "d4962b35-3a04-4e51-8e67-614862dd6644"
       ],
       "module": {
-        "version": "0.2.3",
+        "version": "0.2.4",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.3-linux.zip",
-          "sha256": "7f2024f5053d985128d4d09133e311bb16aae9af38a5e5d38885b7db9d496217",
-          "size": 42261354
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.4-linux.zip",
+          "sha256": "f38562b32400a08fe907a1ed31c9ed9228371a53773357bad93e40927c98181e",
+          "size": 42263247
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.3-windows.zip",
-          "sha256": "6fd73615cb5931fbb4dcc856fdbe8d6981f4fa3b8f7f0257bcf2a6046a043bb3",
-          "size": 32089100
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.4-windows.zip",
+          "sha256": "5884c6c68febcc855138f1e95f3b777760b8eb0fbea810d38c906e5df805708f",
+          "size": 32090993
         }
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
@@ -993,16 +993,16 @@
       "standalone": true,
       "page": "https://kitora.website/kitmomentos.html",
       "module": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.0-linux.zip",
-          "sha256": "79fd59f19500dee5ab634325b9c5585e410f9a8b7a847e976493b1bbf74d58ed",
-          "size": 226869063
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.1-linux.zip",
+          "sha256": "83a3036229c2a04dfa14870e645d8e06923e344d9475a01a746f9f32fb3c2bbe",
+          "size": 239677410
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.0-windows.zip",
-          "sha256": "485372825e4f987770388f86295be1aaa226a980284d74ee9cf904dd9affd61c",
-          "size": 161440122
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.1-windows.zip",
+          "sha256": "d57727c6c5c7bc404e4755effb78ded6198e98a715cf4b613c9be1cc32d61e3c",
+          "size": 161439265
         }
       }
     }
@@ -3972,31 +3972,58 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.22",
+    "version": "2.0.23",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_x64-setup.exe",
-        "sha256": "f9b004a89afc54af979af9c260fecb10efa565183ac6071c94530da9a183be6e",
-        "size": 3553673
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_x64-setup.exe",
+        "sha256": "8c5fba0314d6900943b8581faa290e2174ad4f3042e5302cdb9c72850062a9f5",
+        "size": 3518536
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.deb",
-        "sha256": "b312dc107a87863f7125b7f106c1ecd9774c4010cfbaa5d1e865559a9e165a98",
-        "size": 4999858
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.deb",
+        "sha256": "7079309fd73e58d5c6cbeb3e0d6b04e5f04c6ab9c4c1a0264a4c4770df3b9ab4",
+        "size": 4975724
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.22/Kitora_2.0.22_amd64.AppImage",
-        "sha256": "143319c0ad7a57ccc3680fd52e3d976ea8577ce454c7593acb95b9b0e6984533",
-        "size": 83241464
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.AppImage",
+        "sha256": "16a2f5304742160250af36ac868002dee4b781cc4834173d111b8f15394081f3",
+        "size": 151190008
       }
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitclips-104",
+      "date": "2026-12-23",
+      "kind": "update",
+      "product": "kitclips",
+      "title": {
+        "es": "KitClips 1.0.4: clips más limpios",
+        "en": "KitClips 1.0.4: cleaner clips"
+      },
+      "body": {
+        "es": "Subtítulos más grandes y sin palabras sueltas, encuadre que sigue la acción sin cortar caras, titulares automáticos con sentido, emojis que no tapan caras, textos de publicación en el idioma de los subtítulos traducidos y campo de crédito del vídeo.",
+        "en": "Bigger subtitles with no stray words, framing that follows the action without cutting faces, automatic headlines that make sense, emojis that never cover faces, publishing texts in the language of translated subtitles, and a video credit field."
+      }
+    },
+    {
+      "id": "2026-12-ajustes-223",
+      "date": "2026-12-23",
+      "kind": "update",
+      "title": {
+        "es": "Kitora 2.0.23 y arreglos en tus programas",
+        "en": "Kitora 2.0.23 and fixes across your programs"
+      },
+      "body": {
+        "es": "Avisos claros cuando un programa descarga un modelo o falla algo, «Abrir carpeta» lleva a la carpeta real en KitRestore y KitAudio, KitMomentos avisa mientras se prepara, KitCourse deja claro al duplicar, y KitDocs se prepara la primera vez dentro de la ventana, diciendo qué instala y cuánto ocupa.",
+        "en": "Clear messages when a program downloads a model or something fails, “Open folder” goes to the real folder in KitRestore and KitAudio, KitMomentos tells you while it is getting ready, KitCourse makes duplicating clear, and KitDocs sets itself up the first time inside the window, telling you what it installs and how much space it takes."
+      }
+    },
     {
       "id": "2026-12-kitmomentos",
       "date": "2026-12-20",
@@ -4298,5 +4325,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800623252
+  "expires": 1800641877
 }
