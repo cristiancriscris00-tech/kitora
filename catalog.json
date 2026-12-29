@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 48,
-  "issued": "2026-12-23",
+  "seq": 49,
+  "issued": "2026-12-29",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -46,10 +46,10 @@
   "products": [
     {
       "id": "kitclips",
-      "name": "Kitclips",
+      "name": "KitClips",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "icon": "🎬",
       "color": "#ffd23f",
       "tagline": {
@@ -73,10 +73,10 @@
           "kitclips"
         ],
         "windows": [
-          "Kitclips\\Kitclips.exe"
+          "KitClips\\KitClips.exe"
         ],
         "macos": [
-          "Kitclips.app"
+          "KitClips.app"
         ]
       },
       "page": "https://kitora.website/kitclips.html",
@@ -85,16 +85,16 @@
         "en": "https://kitora.website/en/guide.html"
       },
       "module": {
-        "version": "1.0.4",
+        "version": "1.0.5",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.4-linux.zip",
-          "sha256": "9c20659c1fd06a4318963f0557f1f1eb22768199c78221e8006a453418d8813b",
-          "size": 374751956
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.5-linux.zip",
+          "sha256": "6bc656922dbe58b7ea0d93bf57a20d5010f4c7929c893bd774d82d721df6934f",
+          "size": 374752018
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.4-windows.zip",
-          "sha256": "26beadd8bc0de1cf174e355bf724c8513fe48b043f56610616098169b85ccbd4",
-          "size": 232713794
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitclips-module-1.0.5-windows.zip",
+          "sha256": "e0405e6eaedb92b1ba3b24cdc9d9602c02a3ff4ad02e0a30446b1e97a78fcd28",
+          "size": 232713856
         }
       },
       "portal_download": true
@@ -104,7 +104,7 @@
       "name": "KitAudio",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "icon": "🎙️",
       "color": "#5ad1ff",
       "tagline": {
@@ -140,16 +140,16 @@
         "en": "https://kitora.website/kitaudio.html?lang=en#funciones"
       },
       "module": {
-        "version": "1.0.8",
+        "version": "1.0.9",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.8-linux.zip",
-          "sha256": "aa2477afc1821840073958818d2610ca4a469cc15e3a55be3dfea381af827b8c",
-          "size": 259638303
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.9-linux.zip",
+          "sha256": "fe4b0c5cd0f4b2ecb891ebf8916facd96deffb1233b3dc3c3b5ff749f8f6470e",
+          "size": 259639312
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.8-windows.zip",
-          "sha256": "b037d2ab6033bef5359093e4dd463850ad87eef21da6403d2d4c52c20070cc9e",
-          "size": 177306459
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitaudio-module-1.0.9-windows.zip",
+          "sha256": "b136bbf49ff9c3f1184457e3934e117244abfaeb4c91b79dfad6ea8646f76d6b",
+          "size": 177307637
         }
       },
       "portal_download": true
@@ -159,7 +159,7 @@
       "name": "KitThumb",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "icon": "🖼️",
       "color": "#ff4f6d",
       "tagline": {
@@ -191,16 +191,16 @@
       },
       "page": "https://kitora.website/kitthumb.html",
       "module": {
-        "version": "1.0.7",
+        "version": "1.0.8",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.7-linux.zip",
-          "sha256": "f412192d37bfc949b04b70975017f6990d6b98b3f22e34944a66e508eec5d78d",
-          "size": 226822890
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.8-linux.zip",
+          "sha256": "ebb2eb1d45943d8e88bfdb1cad0ce182b30d6912ea0bbeee1207ae908dfddf26",
+          "size": 227689533
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.7-windows.zip",
-          "sha256": "89cfc36b55dd95c46bda0a38c2ab69dc98dc0a6a182b89a7989769831cc4b4bf",
-          "size": 164499389
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitthumb-module-1.0.8-windows.zip",
+          "sha256": "2ad2f2db5956bccdd81cf12901b8a2cfa4d01dacb415de17fa1d2e6fff9f950f",
+          "size": 164504886
         }
       },
       "portal_download": true
@@ -210,7 +210,7 @@
       "name": "KitRec",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "icon": "🎥",
       "color": "#ff4d5e",
       "tagline": {
@@ -242,16 +242,16 @@
       },
       "page": "https://kitora.website/kitrec.html",
       "module": {
-        "version": "1.0.6",
+        "version": "1.0.7",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.6-linux.zip",
-          "sha256": "2c50f0f23e8a8d737cc1a7669eca6eee2d06ef9760176f4786383322d88756c1",
-          "size": 346669507
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.7-linux.zip",
+          "sha256": "ba6ea863f1efe9ef6fdf580f635a8b126d1bc1812f2f8b50f864344bf6dabc02",
+          "size": 346479477
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.6-windows.zip",
-          "sha256": "0771bb983c3057d3651f0816141322ae279d78a2657af79e902090eb92284c3e",
-          "size": 221750684
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrec-module-1.0.7-windows.zip",
+          "sha256": "05239bcc6b45f6c2c28524c0b0ae0355e53a20b9d3fca0cf609821bd8153d743",
+          "size": 222236771
         }
       },
       "portal_download": true
@@ -275,7 +275,7 @@
       "name": "KitRestore",
       "section": "imagen",
       "status": "available",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "icon": "✨",
       "color": "#9b8cff",
       "tagline": {
@@ -307,16 +307,16 @@
       },
       "page": "https://kitora.website/kitrestore.html",
       "module": {
-        "version": "1.0.9",
+        "version": "1.0.10",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.9-linux.zip",
-          "sha256": "d448fac20b6bb4544d02afa5ea8b467f4c88e2d0ee8fb1eaa404bad84caa9022",
-          "size": 187634166
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.10-linux.zip",
+          "sha256": "14d60baaf42c6f456ba830e0279477e8ddb4d903ce4500a54198a9cb6d53d8f3",
+          "size": 187633782
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.9-windows.zip",
-          "sha256": "adc919709171942dbd576e62c54876c13dd32d859a4adf96c49e0571222cdb52",
-          "size": 119202231
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitrestore-module-1.0.10-windows.zip",
+          "sha256": "b72db6fc875cb33d86baa638a22172d47dd2aa4375c9825f42b1a3b14471898c",
+          "size": 119202368
         }
       },
       "portal_download": true
@@ -326,7 +326,7 @@
       "name": "KitVid",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "icon": "🎞️",
       "color": "#2ee6a6",
       "tagline": {
@@ -358,16 +358,16 @@
       },
       "page": "https://kitora.website/kitvid.html",
       "module": {
-        "version": "1.0.10",
+        "version": "1.0.11",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.10-linux.zip",
-          "sha256": "6f8c58eb8d8b321e6c928cea1d94a1d89e7649d50e25fe2b9de467958f5f6ca4",
-          "size": 215708507
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.11-linux.zip",
+          "sha256": "b506fe4073668fb456edf8c4fbcdc7cb51a929edbe73ebd3ff42cf0e1867ade7",
+          "size": 216771193
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.10-windows.zip",
-          "sha256": "51e46462632ca013c4fb87640251438581046ef659c3becad8692fc0d802e53f",
-          "size": 150278303
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitvid-module-1.0.11-windows.zip",
+          "sha256": "03af3a791e378b9f61a12301755478d3894f8c8d33b7d502e5a1971363a64b52",
+          "size": 150368265
         }
       },
       "portal_download": true
@@ -377,7 +377,7 @@
       "name": "KitWrite",
       "section": "creadores",
       "status": "available",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "icon": "✍️",
       "color": "#f0a93b",
       "tagline": {
@@ -404,16 +404,16 @@
       },
       "page": "https://kitora.website/kitwrite.html",
       "module": {
-        "version": "1.0.10",
+        "version": "1.0.11",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.10-linux.zip",
-          "sha256": "b7d161936612282f526da058b6b353c0fcc92d3c7482db34f3ea8f02da10229b",
-          "size": 17969117
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.11-linux.zip",
+          "sha256": "95ef5b280460925bb919ea9c00d14b677aabdd56c80ed8517a432d308865c82c",
+          "size": 17969464
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.10-windows.zip",
-          "sha256": "879bd6dad0963755aad1513c6acf85651f93d45571c518e6f3f4152d48d8fd33",
-          "size": 20548577
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitwrite-module-1.0.11-windows.zip",
+          "sha256": "0e21a4fcd9abd854fc259d639d68420b07b2706139f8a71db96e7948c04c37f7",
+          "size": 20549158
         }
       },
       "portal_download": true
@@ -423,7 +423,7 @@
       "name": "KitDocs",
       "section": "oficina",
       "status": "available",
-      "version": "0.2.3",
+      "version": "0.2.5",
       "icon": "🗂️",
       "color": "#ffd23f",
       "tagline": {
@@ -444,18 +444,23 @@
         "6c8f0ac4-7271-4707-9def-3251c165e0a8"
       ],
       "module": {
-        "version": "0.2.4",
+        "version": "0.2.5",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.4-linux.zip",
-          "sha256": "69d05346c2cff1b929823a0edc65a4f62653bdd0a9dcb3a34c2388ff0ac6c62d",
-          "size": 354838846
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.5-linux.zip",
+          "sha256": "bec4ecd18487333e758f37e03a666896ff7303f94e439074d73b73b7b67d9e06",
+          "size": 355136873
+        },
+        "windows": {
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitdocs-module-0.2.5-windows.zip",
+          "sha256": "f5bb9635f976d5ca01e067bd197a578e337229fc40f5bdd5da9e595aff1b69bf",
+          "size": 269769200
         }
       },
       "buy": "https://buy.polar.sh/polar_cl_NxmYbeftxkWuUNp3cVlUWAavqvDrC6foZ6rqh4XMRDt",
       "featured": true,
       "long": {
-        "es": "KitDocs es una estación de trabajo documental: reúne en un solo programa, en tu ordenador y con pago único, lo que normalmente se reparte entre editor de PDF, OCR, conversor de Office, buscador, traductor, herramientas de privacidad y automatización. Cada función indica si está Lista o todavía en pruebas (Beta).",
-        "en": "KitDocs is a document workstation: in one program, on your computer and with a one-time payment, it brings together what is usually split across a PDF editor, OCR, an Office converter, search, translation, privacy tools and automation. Every feature says whether it is Ready or still in testing (Beta)."
+        "es": "KitDocs es una estación de trabajo documental: reúne en un solo programa, en tu ordenador y con pago único, lo que normalmente se reparte entre editor de PDF, OCR, conversor de Office, buscador, traductor, herramientas de privacidad y automatización. Cada función indica si está Lista o todavía en pruebas (Beta). Linux y Windows 11 (en Windows es Beta y con menos funciones: no hay todavía OCR, traducción, contratos ni convertir a Word/Excel/PowerPoint con LibreOffice; al instalar pide permiso de administrador).",
+        "en": "KitDocs is a document workstation: in one program, on your computer and with a one-time payment, it brings together what is usually split across a PDF editor, OCR, an Office converter, search, translation, privacy tools and automation. Every feature says whether it is Ready or still in testing (Beta). Linux and Windows 11 (on Windows it is Beta with fewer features: no OCR, translation, contracts or converting to Word/Excel/PowerPoint with LibreOffice yet; installing asks for administrator permission). Note: the KitDocs interface is currently in Spanish only; an English version is planned. Buy it only if you are comfortable using it in Spanish."
       },
       "highlights": [
         {
@@ -849,8 +854,8 @@
             {
               "s": "beta",
               "t": {
-                "es": "La IA corre en tu ordenador: tus documentos no se suben a ningún sitio",
-                "en": "AI runs on your computer: your documents are never uploaded"
+                "es": "KitDocs y la IA local trabajan en tu ordenador; con una IA en la nube (Claude, ChatGPT…), lo que le pidas leer pasa por el servicio de esa IA",
+                "en": "KitDocs and local AI work on your computer; with a cloud AI (Claude, ChatGPT…), whatever you ask it to read goes through that AI’s service"
               }
             },
             {
@@ -866,7 +871,7 @@
       "limits": {
         "es": [
           "El motor pasa sus pruebas automáticas en una instalación limpia, pero falta probarlo a fondo con personas y documentos reales en muchos equipos.",
-          "Linux de entrada: Ubuntu 24.04, Debian 13 y Zorin 18. Windows: próximamente, no lo vendemos hasta que esté probado. Sin Mac por ahora.",
+          "Linux: Ubuntu 24.04, Debian 13 y Zorin 18. Windows 11 de 64 bits en Beta y con menos funciones (sin OCR, traducción, contratos ni convertir a Word, Excel o PowerPoint con LibreOffice); al instalar pide permiso de administrador. Sin Mac por ahora.",
           "Editar texto funciona mejor en casos sencillos; con fuentes mezcladas, texto bidireccional o reflujo de varios párrafos puede no quedar perfecto.",
           "OCR: el texto impreso y los escaneos planos son lo sólido. Manuscrito, fotos curvadas y tablas anidadas pueden fallar y piden revisión humana.",
           "De Word, Excel y PowerPoint a PDF todavía no está disponible (próximamente). Con documentos muy grandes puede quedarse sin memoria.",
@@ -877,7 +882,7 @@
         ],
         "en": [
           "The engine passes its automatic tests on a clean install, but it still needs thorough testing with real people and documents on many computers.",
-          "Linux first: Ubuntu 24.04, Debian 13 and Zorin 18. Windows: coming soon, we will not sell it until tested. No Mac for now.",
+          "Linux: Ubuntu 24.04, Debian 13 and Zorin 18. Windows 11 64-bit in Beta with fewer features (no OCR, translation, contracts or converting to Word, Excel or PowerPoint with LibreOffice); installing asks for administrator permission. No Mac for now.",
           "Text editing works best on simple cases; with mixed fonts, bidirectional text or multi-paragraph reflow the result may not be perfect.",
           "OCR: printed text and flat scans are the solid part. Handwriting, curved photos and nested tables may fail and need human review.",
           "Word, Excel and PowerPoint to PDF is not available yet (coming soon). Very large documents may run out of memory.",
@@ -894,7 +899,7 @@
       "name": "KitCourse",
       "section": "creadores",
       "status": "available",
-      "version": "0.2.3",
+      "version": "0.2.5",
       "icon": "🎓",
       "color": "#D95338",
       "tagline": {
@@ -915,16 +920,16 @@
         "d4962b35-3a04-4e51-8e67-614862dd6644"
       ],
       "module": {
-        "version": "0.2.4",
+        "version": "0.2.5",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.4-linux.zip",
-          "sha256": "f38562b32400a08fe907a1ed31c9ed9228371a53773357bad93e40927c98181e",
-          "size": 42263247
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.5-linux.zip",
+          "sha256": "0a2b55dd9081205d5b49a1d39d5cb35dbe356e8dbc223715f1d6b5ecb275e4b0",
+          "size": 42263368
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.4-windows.zip",
-          "sha256": "5884c6c68febcc855138f1e95f3b777760b8eb0fbea810d38c906e5df805708f",
-          "size": 32090993
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitcourse-module-0.2.5-windows.zip",
+          "sha256": "72508902efb77ff23fb4a73fc8d3737a3375701209e1b95759c9afd9c2d8225f",
+          "size": 32091114
         }
       },
       "download": "https://kitora.website/kitcourse.html#descargar",
@@ -978,7 +983,7 @@
       "name": "KitMomentos",
       "section": "creadores",
       "status": "available",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "icon": "🔎",
       "color": "#20F4FF",
       "tagline": {
@@ -993,16 +998,16 @@
       "standalone": true,
       "page": "https://kitora.website/kitmomentos.html",
       "module": {
-        "version": "0.1.1",
+        "version": "0.1.2",
         "linux": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.1-linux.zip",
-          "sha256": "83a3036229c2a04dfa14870e645d8e06923e344d9475a01a746f9f32fb3c2bbe",
-          "size": 239677410
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.2-linux.zip",
+          "sha256": "5ba33cccf284e146ae7fe86821f8444cef88988c9eacca9b34b07e255d9f72b9",
+          "size": 239678740
         },
         "windows": {
-          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.1-windows.zip",
-          "sha256": "d57727c6c5c7bc404e4755effb78ded6198e98a715cf4b613c9be1cc32d61e3c",
-          "size": 161439265
+          "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/modulos-v1.0.0/kitmomentos-module-0.1.2-windows.zip",
+          "sha256": "6703402a2c27cee85bffae8eabc1f44b4d58265744c2b06d3bbcd3e156eed6eb",
+          "size": 161440499
         }
       }
     }
@@ -1040,8 +1045,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitVid",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitVid"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitRestore + KitVid",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -1067,8 +1072,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1094,8 +1099,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1121,8 +1126,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1148,8 +1153,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitRec + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1175,8 +1180,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitThumb + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitThumb + KitRec + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1229,8 +1234,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitRestore"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitRestore",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitRestore"
       },
       "products": [
         "kitclips",
@@ -1255,8 +1260,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitVid",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitVid"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitVid",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitVid"
       },
       "products": [
         "kitclips",
@@ -1281,8 +1286,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitRec + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitRec + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1307,8 +1312,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid",
-        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitVid"
+        "es": "KitClips + KitAudio + KitThumb + KitRestore + KitVid",
+        "en": "KitClips + KitAudio + KitThumb + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -1333,8 +1338,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRestore + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitRestore + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitRestore + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1359,8 +1364,8 @@
       "id": "combo-kitaudio-kitclips-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1385,8 +1390,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitVid",
-        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitVid"
+        "es": "KitClips + KitAudio + KitRec + KitRestore + KitVid",
+        "en": "KitClips + KitAudio + KitRec + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -1411,8 +1416,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitRestore + KitWrite",
-        "en": "Kitclips + KitAudio + KitRec + KitRestore + KitWrite"
+        "es": "KitClips + KitAudio + KitRec + KitRestore + KitWrite",
+        "en": "KitClips + KitAudio + KitRec + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1437,8 +1442,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitRec + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitRec + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitRec + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1463,8 +1468,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1489,8 +1494,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitVid",
-        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitVid"
+        "es": "KitClips + KitThumb + KitRec + KitRestore + KitVid",
+        "en": "KitClips + KitThumb + KitRec + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -1515,8 +1520,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitRestore + KitWrite",
-        "en": "Kitclips + KitThumb + KitRec + KitRestore + KitWrite"
+        "es": "KitClips + KitThumb + KitRec + KitRestore + KitWrite",
+        "en": "KitClips + KitThumb + KitRec + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1541,8 +1546,8 @@
       "id": "combo-kitclips-kitrec-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitVid + KitWrite",
-        "en": "Kitclips + KitThumb + KitRec + KitVid + KitWrite"
+        "es": "KitClips + KitThumb + KitRec + KitVid + KitWrite",
+        "en": "KitClips + KitThumb + KitRec + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1567,8 +1572,8 @@
       "id": "combo-kitclips-kitrestore-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitThumb + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitThumb + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitThumb + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1593,8 +1598,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitRec + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitRec + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitRec + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1785,8 +1790,8 @@
         "kitrec"
       ],
       "tagline": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRec: todo para crear por 118 €",
-        "en": "Kitclips + KitAudio + KitThumb + KitRec: everything to create for €118"
+        "es": "KitClips + KitAudio + KitThumb + KitRec: todo para crear por 118 €",
+        "en": "KitClips + KitAudio + KitThumb + KitRec: everything to create for €118"
       },
       "price": 182,
       "launch_price": 118,
@@ -1800,8 +1805,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitRestore",
-        "en": "Kitclips + KitAudio + KitThumb + KitRestore"
+        "es": "KitClips + KitAudio + KitThumb + KitRestore",
+        "en": "KitClips + KitAudio + KitThumb + KitRestore"
       },
       "products": [
         "kitclips",
@@ -1825,8 +1830,8 @@
       "id": "combo-kitaudio-kitclips-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitVid",
-        "en": "Kitclips + KitAudio + KitThumb + KitVid"
+        "es": "KitClips + KitAudio + KitThumb + KitVid",
+        "en": "KitClips + KitAudio + KitThumb + KitVid"
       },
       "products": [
         "kitclips",
@@ -1850,8 +1855,8 @@
       "id": "combo-kitaudio-kitclips-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb + KitWrite",
-        "en": "Kitclips + KitAudio + KitThumb + KitWrite"
+        "es": "KitClips + KitAudio + KitThumb + KitWrite",
+        "en": "KitClips + KitAudio + KitThumb + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1875,8 +1880,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitrestore",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitRestore",
-        "en": "Kitclips + KitAudio + KitRec + KitRestore"
+        "es": "KitClips + KitAudio + KitRec + KitRestore",
+        "en": "KitClips + KitAudio + KitRec + KitRestore"
       },
       "products": [
         "kitclips",
@@ -1900,8 +1905,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitVid",
-        "en": "Kitclips + KitAudio + KitRec + KitVid"
+        "es": "KitClips + KitAudio + KitRec + KitVid",
+        "en": "KitClips + KitAudio + KitRec + KitVid"
       },
       "products": [
         "kitclips",
@@ -1925,8 +1930,8 @@
       "id": "combo-kitaudio-kitclips-kitrec-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec + KitWrite",
-        "en": "Kitclips + KitAudio + KitRec + KitWrite"
+        "es": "KitClips + KitAudio + KitRec + KitWrite",
+        "en": "KitClips + KitAudio + KitRec + KitWrite"
       },
       "products": [
         "kitclips",
@@ -1950,8 +1955,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRestore + KitVid",
-        "en": "Kitclips + KitAudio + KitRestore + KitVid"
+        "es": "KitClips + KitAudio + KitRestore + KitVid",
+        "en": "KitClips + KitAudio + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -1975,8 +1980,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRestore + KitWrite",
-        "en": "Kitclips + KitAudio + KitRestore + KitWrite"
+        "es": "KitClips + KitAudio + KitRestore + KitWrite",
+        "en": "KitClips + KitAudio + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2000,8 +2005,8 @@
       "id": "combo-kitaudio-kitclips-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitVid + KitWrite",
-        "en": "Kitclips + KitAudio + KitVid + KitWrite"
+        "es": "KitClips + KitAudio + KitVid + KitWrite",
+        "en": "KitClips + KitAudio + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2025,8 +2030,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitRestore",
-        "en": "Kitclips + KitThumb + KitRec + KitRestore"
+        "es": "KitClips + KitThumb + KitRec + KitRestore",
+        "en": "KitClips + KitThumb + KitRec + KitRestore"
       },
       "products": [
         "kitclips",
@@ -2050,8 +2055,8 @@
       "id": "combo-kitclips-kitrec-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitVid",
-        "en": "Kitclips + KitThumb + KitRec + KitVid"
+        "es": "KitClips + KitThumb + KitRec + KitVid",
+        "en": "KitClips + KitThumb + KitRec + KitVid"
       },
       "products": [
         "kitclips",
@@ -2075,8 +2080,8 @@
       "id": "combo-kitclips-kitrec-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec + KitWrite",
-        "en": "Kitclips + KitThumb + KitRec + KitWrite"
+        "es": "KitClips + KitThumb + KitRec + KitWrite",
+        "en": "KitClips + KitThumb + KitRec + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2100,8 +2105,8 @@
       "id": "combo-kitclips-kitrestore-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRestore + KitVid",
-        "en": "Kitclips + KitThumb + KitRestore + KitVid"
+        "es": "KitClips + KitThumb + KitRestore + KitVid",
+        "en": "KitClips + KitThumb + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -2125,8 +2130,8 @@
       "id": "combo-kitclips-kitrestore-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRestore + KitWrite",
-        "en": "Kitclips + KitThumb + KitRestore + KitWrite"
+        "es": "KitClips + KitThumb + KitRestore + KitWrite",
+        "en": "KitClips + KitThumb + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2150,8 +2155,8 @@
       "id": "combo-kitclips-kitthumb-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitVid + KitWrite",
-        "en": "Kitclips + KitThumb + KitVid + KitWrite"
+        "es": "KitClips + KitThumb + KitVid + KitWrite",
+        "en": "KitClips + KitThumb + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2175,8 +2180,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitRestore + KitVid",
-        "en": "Kitclips + KitRec + KitRestore + KitVid"
+        "es": "KitClips + KitRec + KitRestore + KitVid",
+        "en": "KitClips + KitRec + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -2200,8 +2205,8 @@
       "id": "combo-kitclips-kitrec-kitrestore-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitRestore + KitWrite",
-        "en": "Kitclips + KitRec + KitRestore + KitWrite"
+        "es": "KitClips + KitRec + KitRestore + KitWrite",
+        "en": "KitClips + KitRec + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2225,8 +2230,8 @@
       "id": "combo-kitclips-kitrec-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitVid + KitWrite",
-        "en": "Kitclips + KitRec + KitVid + KitWrite"
+        "es": "KitClips + KitRec + KitVid + KitWrite",
+        "en": "KitClips + KitRec + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2250,8 +2255,8 @@
       "id": "combo-kitclips-kitrestore-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRestore + KitVid + KitWrite",
-        "en": "Kitclips + KitRestore + KitVid + KitWrite"
+        "es": "KitClips + KitRestore + KitVid + KitWrite",
+        "en": "KitClips + KitRestore + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2650,8 +2655,8 @@
       "id": "combo-kitaudio-kitclips-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitThumb",
-        "en": "Kitclips + KitAudio + KitThumb"
+        "es": "KitClips + KitAudio + KitThumb",
+        "en": "KitClips + KitAudio + KitThumb"
       },
       "products": [
         "kitclips",
@@ -2674,8 +2679,8 @@
       "id": "combo-kitaudio-kitclips-kitrec",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRec",
-        "en": "Kitclips + KitAudio + KitRec"
+        "es": "KitClips + KitAudio + KitRec",
+        "en": "KitClips + KitAudio + KitRec"
       },
       "products": [
         "kitclips",
@@ -2698,8 +2703,8 @@
       "id": "combo-kitaudio-kitclips-kitrestore",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitRestore",
-        "en": "Kitclips + KitAudio + KitRestore"
+        "es": "KitClips + KitAudio + KitRestore",
+        "en": "KitClips + KitAudio + KitRestore"
       },
       "products": [
         "kitclips",
@@ -2722,8 +2727,8 @@
       "id": "combo-kitaudio-kitclips-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitVid",
-        "en": "Kitclips + KitAudio + KitVid"
+        "es": "KitClips + KitAudio + KitVid",
+        "en": "KitClips + KitAudio + KitVid"
       },
       "products": [
         "kitclips",
@@ -2746,8 +2751,8 @@
       "id": "combo-kitaudio-kitclips-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio + KitWrite",
-        "en": "Kitclips + KitAudio + KitWrite"
+        "es": "KitClips + KitAudio + KitWrite",
+        "en": "KitClips + KitAudio + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2770,8 +2775,8 @@
       "id": "combo-kitclips-kitrec-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRec",
-        "en": "Kitclips + KitThumb + KitRec"
+        "es": "KitClips + KitThumb + KitRec",
+        "en": "KitClips + KitThumb + KitRec"
       },
       "products": [
         "kitclips",
@@ -2794,8 +2799,8 @@
       "id": "combo-kitclips-kitrestore-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitRestore",
-        "en": "Kitclips + KitThumb + KitRestore"
+        "es": "KitClips + KitThumb + KitRestore",
+        "en": "KitClips + KitThumb + KitRestore"
       },
       "products": [
         "kitclips",
@@ -2818,8 +2823,8 @@
       "id": "combo-kitclips-kitthumb-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitVid",
-        "en": "Kitclips + KitThumb + KitVid"
+        "es": "KitClips + KitThumb + KitVid",
+        "en": "KitClips + KitThumb + KitVid"
       },
       "products": [
         "kitclips",
@@ -2842,8 +2847,8 @@
       "id": "combo-kitclips-kitthumb-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb + KitWrite",
-        "en": "Kitclips + KitThumb + KitWrite"
+        "es": "KitClips + KitThumb + KitWrite",
+        "en": "KitClips + KitThumb + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2866,8 +2871,8 @@
       "id": "combo-kitclips-kitrec-kitrestore",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitRestore",
-        "en": "Kitclips + KitRec + KitRestore"
+        "es": "KitClips + KitRec + KitRestore",
+        "en": "KitClips + KitRec + KitRestore"
       },
       "products": [
         "kitclips",
@@ -2890,8 +2895,8 @@
       "id": "combo-kitclips-kitrec-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitVid",
-        "en": "Kitclips + KitRec + KitVid"
+        "es": "KitClips + KitRec + KitVid",
+        "en": "KitClips + KitRec + KitVid"
       },
       "products": [
         "kitclips",
@@ -2914,8 +2919,8 @@
       "id": "combo-kitclips-kitrec-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec + KitWrite",
-        "en": "Kitclips + KitRec + KitWrite"
+        "es": "KitClips + KitRec + KitWrite",
+        "en": "KitClips + KitRec + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2938,8 +2943,8 @@
       "id": "combo-kitclips-kitrestore-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRestore + KitVid",
-        "en": "Kitclips + KitRestore + KitVid"
+        "es": "KitClips + KitRestore + KitVid",
+        "en": "KitClips + KitRestore + KitVid"
       },
       "products": [
         "kitclips",
@@ -2962,8 +2967,8 @@
       "id": "combo-kitclips-kitrestore-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRestore + KitWrite",
-        "en": "Kitclips + KitRestore + KitWrite"
+        "es": "KitClips + KitRestore + KitWrite",
+        "en": "KitClips + KitRestore + KitWrite"
       },
       "products": [
         "kitclips",
@@ -2986,8 +2991,8 @@
       "id": "combo-kitclips-kitvid-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitVid + KitWrite",
-        "en": "Kitclips + KitVid + KitWrite"
+        "es": "KitClips + KitVid + KitWrite",
+        "en": "KitClips + KitVid + KitWrite"
       },
       "products": [
         "kitclips",
@@ -3490,8 +3495,8 @@
       "id": "combo-kitaudio-kitclips",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitAudio",
-        "en": "Kitclips + KitAudio"
+        "es": "KitClips + KitAudio",
+        "en": "KitClips + KitAudio"
       },
       "products": [
         "kitclips",
@@ -3513,8 +3518,8 @@
       "id": "combo-kitclips-kitthumb",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitThumb",
-        "en": "Kitclips + KitThumb"
+        "es": "KitClips + KitThumb",
+        "en": "KitClips + KitThumb"
       },
       "products": [
         "kitclips",
@@ -3536,8 +3541,8 @@
       "id": "combo-kitclips-kitrec",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRec",
-        "en": "Kitclips + KitRec"
+        "es": "KitClips + KitRec",
+        "en": "KitClips + KitRec"
       },
       "products": [
         "kitclips",
@@ -3559,8 +3564,8 @@
       "id": "combo-kitclips-kitrestore",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitRestore",
-        "en": "Kitclips + KitRestore"
+        "es": "KitClips + KitRestore",
+        "en": "KitClips + KitRestore"
       },
       "products": [
         "kitclips",
@@ -3582,8 +3587,8 @@
       "id": "combo-kitclips-kitvid",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitVid",
-        "en": "Kitclips + KitVid"
+        "es": "KitClips + KitVid",
+        "en": "KitClips + KitVid"
       },
       "products": [
         "kitclips",
@@ -3605,8 +3610,8 @@
       "id": "combo-kitclips-kitwrite",
       "combo": true,
       "name": {
-        "es": "Kitclips + KitWrite",
-        "en": "Kitclips + KitWrite"
+        "es": "KitClips + KitWrite",
+        "en": "KitClips + KitWrite"
       },
       "products": [
         "kitclips",
@@ -3972,27 +3977,27 @@
   ],
   "revoked": [],
   "panel": {
-    "version": "2.0.23",
+    "version": "2.0.24",
     "downloads": {
-      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_x64-setup.exe",
-      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.deb",
-      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.AppImage"
+      "windows": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_x64-setup.exe",
+      "deb": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_amd64.deb",
+      "appimage": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_amd64.AppImage"
     },
     "files": {
       "windows": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_x64-setup.exe",
-        "sha256": "8c5fba0314d6900943b8581faa290e2174ad4f3042e5302cdb9c72850062a9f5",
-        "size": 3518536
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_x64-setup.exe",
+        "sha256": "23357694ff3eb6861d6cd82f884ebb32b2c74cb2546e9cff1fef52b7e11acccd",
+        "size": 3520534
       },
       "deb": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.deb",
-        "sha256": "7079309fd73e58d5c6cbeb3e0d6b04e5f04c6ab9c4c1a0264a4c4770df3b9ab4",
-        "size": 4975724
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_amd64.deb",
+        "sha256": "7b69ed63e72a949458a6a94b72ecd1bfb76666858230400bd545d689153b8f04",
+        "size": 4977620
       },
       "appimage": {
-        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.23/Kitora_2.0.23_amd64.AppImage",
-        "sha256": "16a2f5304742160250af36ac868002dee4b781cc4834173d111b8f15394081f3",
-        "size": 151190008
+        "url": "https://github.com/cristiancriscris00-tech/kitora/releases/download/kitora-v2.0.24/Kitora_2.0.24_amd64.AppImage",
+        "sha256": "9da0ff5a7067d824d8e91a4c735245eb533eb41b2ab3021b39467ae10dee5ff3",
+        "size": 149821944
       }
     }
   },
@@ -4062,8 +4067,8 @@
         "en": "Launch gift: KitThumb free with any purchase"
       },
       "body": {
-        "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (valor 35 €), para siempre. Te llega su clave en el mismo correo de la compra.",
-        "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (worth €35), yours forever. Its key arrives in the same purchase email."
+        "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 € de lanzamiento, 35 € después), para siempre. Te llega su clave en el mismo correo de la compra.",
+        "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€25 at launch, €35 later), yours forever. Its key arrives in the same purchase email."
       }
     },
     {
@@ -4131,8 +4136,8 @@
         "en": "New: KitThumb, thumbnails that get clicks"
       },
       "body": {
-        "es": "Quita el fondo con IA, saca los mejores fotogramas de tus vídeos de Kitclips y KitRec, usa plantillas probadas y mira cómo queda en YouTube, TikTok e Instagram antes de subirla.",
-        "en": "Remove backgrounds with AI, grab the best frames from your Kitclips and KitRec videos, use proven templates and see how it looks on YouTube, TikTok and Instagram before uploading."
+        "es": "Quita el fondo con IA, saca los mejores fotogramas de tus vídeos de KitClips y KitRec, usa plantillas probadas y mira cómo queda en YouTube, TikTok e Instagram antes de subirla.",
+        "en": "Remove backgrounds with AI, grab the best frames from your KitClips and KitRec videos, use proven templates and see how it looks on YouTube, TikTok and Instagram before uploading."
       }
     },
     {
@@ -4316,8 +4321,8 @@
       "en": "Launch gift: KitThumb free with any purchase"
     },
     "body": {
-      "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (valor 35 €), para siempre. Te llega su clave en el mismo correo de la compra.",
-      "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (worth €35), yours forever. Its key arrives in the same purchase email."
+      "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 € de lanzamiento, 35 € después), para siempre. Te llega su clave en el mismo correo de la compra.",
+      "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€25 at launch, €35 later), yours forever. Its key arrives in the same purchase email."
     },
     "short": {
       "es": "🎁 Hasta el 31-ene: KitThumb gratis con cualquier compra",
@@ -4325,5 +4330,5 @@
     }
   },
   "reviews": [],
-  "expires": 1800641877
+  "expires": 1801146079
 }

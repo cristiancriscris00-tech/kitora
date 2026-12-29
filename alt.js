@@ -79,7 +79,7 @@
     return best;
   }
 
-  var NAMES = { kitclips: "Kitclips", kitaudio: "KitAudio", kitrec: "KitRec", kitthumb: "KitThumb" };
+  var NAMES = { kitclips: "KitClips", kitaudio: "KitAudio", kitrec: "KitRec", kitthumb: "KitThumb" };
   function prettyId(m) { return (byId[m] && byId[m].name) || NAMES[m] || m; }
 
   function calc() {
@@ -94,25 +94,26 @@
     }
     function $(id) { return document.getElementById(id); }
     function run() {
-      var monthly = 0, ids = [], missing = [];
+      var monthly = 0, other = 0, ids = [], missing = [];
       subs.forEach(function (s) {
         if (!s.querySelector(".on").checked) return;
         var v = parseFloat(String(s.querySelector(".price").value).replace(",", "."));
         if (!(v > 0) || v > 10000) v = 0;
-        monthly += v;
         var pid = s.getAttribute("data-product");
-        if (!pid) return;
+        if (!pid) { other += v; return; }   /* «Otra suscripción»: ningún programa la sustituye, no entra en el ahorro */
+        monthly += v;
         var p = byId[pid];
         if (p && p.status === "available" && p.price) { if (ids.indexOf(pid) < 0) ids.push(pid); }
         else if (missing.indexOf(pid) < 0) missing.push(pid);
       });
+      var otherNote = other > 0 ? (lang === "en" ? "“Other subscription” is not counted: no Kitora program replaces it." : "«Otra suscripción» no se cuenta: ningún programa de Kitora la sustituye.") : "";
       var gift = null, of0 = cat && offer();   /* KitThumb va de regalo con cualquier otra compra: no se cobra */
       if (of0 && ids.indexOf(of0.free.id) >= 0 && ids.length > 1) { gift = of0.free; ids = ids.filter(function (x) { return x !== gift.id; }); }
       if (!monthly || (cat && !ids.length)) {
         ["c-month", "c-kitora", "c-y1", "c-y3", "c-pay"].forEach(function (k) { $(k).textContent = "—"; });
         $("c-what").textContent = ""; $("c-buy").style.display = "none";
         if (monthly) $("c-month").textContent = money(monthly);
-        $("c-note").textContent = !monthly ? (L.pick || "") : missing.map(function (m) { return prettyId(m) + " " + (L.not_yet || ""); }).join(" · ");
+        $("c-note").textContent = !monthly ? (otherNote || L.pick || "") : missing.map(function (m) { return prettyId(m) + " " + (L.not_yet || ""); }).join(" · ");
         return;
       }
       var b = cat ? bestCost(ids) : { cost: 0, packs: [], singles: [] };
@@ -125,7 +126,7 @@
       $("c-y3").textContent = money(Math.max(0, monthly * 36 - b.cost));
       var months = b.cost / monthly;
       $("c-pay").textContent = months < 1 ? (L.lt1 || "<1") : num(months, months < 10 ? 1 : 0) + " " + (L.months || "");
-      $("c-note").textContent = missing.map(function (m) { return prettyId(m) + " " + (L.not_yet || ""); }).join(" · ");
+      $("c-note").textContent = missing.map(function (m) { return prettyId(m) + " " + (L.not_yet || ""); }).concat(otherNote ? [otherNote] : []).join(" · ");
       var buy = "";
       if (b.packs.length === 1 && !b.singles.length) buy = safeUrl(b.packs[0].buy);
       else if (!b.packs.length && b.singles.length === 1) buy = safeUrl(b.singles[0].buy);
