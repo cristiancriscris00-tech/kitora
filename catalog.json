@@ -1,8 +1,8 @@
 {
   "_info": "Catálogo público de Kitora. Se firma con tools/firmar.py (catalog.sig) y se publica en la web. Los programas solo aceptan catálogos firmados con un seq igual o mayor que el que ya conocen. No pongas secretos aquí.",
   "v": 1,
-  "seq": 50,
-  "issued": "2026-12-29",
+  "seq": 51,
+  "issued": "2027-01-02",
   "currency": "EUR",
   "polar_org": "dffa031c-a442-40da-ba29-a363e3c7cddd",
   "web": "https://kitora.website/",
@@ -61,8 +61,8 @@
         "es": "las suscripciones de clips con IA",
         "en": "AI clip subscriptions"
       },
-      "price": 79,
-      "launch_price": 69,
+      "price": 69,
+      "launch_price": 29,
       "buy": "https://buy.polar.sh/polar_cl_mRewZu8PcBQ4SB1fHW4A4pyrwxzeyLnPCAGHD2EcMsq",
       "download": "https://kitora.website/kitclips.html#descargar",
       "benefits": [
@@ -116,8 +116,8 @@
         "es": "las suscripciones de audio y voz con IA",
         "en": "AI audio and voice subscriptions"
       },
-      "price": 49,
-      "launch_price": 39,
+      "price": 39,
+      "launch_price": 19,
       "buy": "https://buy.polar.sh/polar_cl_RTCV105758j7g3wJSgKgB26xCyvIDwRncjmaD2DXRMr",
       "download": "https://kitora.website/kitaudio.html#descargar",
       "benefits": [
@@ -171,8 +171,8 @@
         "es": "las suscripciones de diseño de miniaturas",
         "en": "thumbnail design subscriptions"
       },
-      "price": 35,
-      "launch_price": 25,
+      "price": 25,
+      "launch_price": 9,
       "buy": "https://buy.polar.sh/polar_cl_qtk9TqhzhqyZzbMWCV3CosE3dhpJM6Hxphcec2cwxnW",
       "download": "https://kitora.website/kitthumb.html#descargar",
       "benefits": [
@@ -222,8 +222,8 @@
         "es": "las suscripciones de grabación de pantalla",
         "en": "screen recording subscriptions"
       },
-      "price": 59,
-      "launch_price": 49,
+      "price": 49,
+      "launch_price": 19,
       "buy": "https://buy.polar.sh/polar_cl_CDdX96Xne9Q7GwvrF8wqO07CIgfsTPZOQ1cvQ07LcJN",
       "download": "https://kitora.website/kitrec.html#descargar",
       "benefits": [
@@ -287,8 +287,8 @@
         "es": "las suscripciones de mejora de fotos con IA",
         "en": "AI photo enhancement subscriptions"
       },
-      "price": 59,
-      "launch_price": 49,
+      "price": 49,
+      "launch_price": 19,
       "buy": "https://buy.polar.sh/polar_cl_tbR9BzdFtRhSLK6qyWPW2LvoH8EDXlM7mBniZ3H2372",
       "download": "https://kitora.website/kitrestore.html#descargar",
       "benefits": [
@@ -338,8 +338,8 @@
         "es": "las suscripciones de vídeos automáticos",
         "en": "automatic video subscriptions"
       },
-      "price": 59,
-      "launch_price": 49,
+      "price": 49,
+      "launch_price": 19,
       "buy": "https://buy.polar.sh/polar_cl_T2AVrtxOJzzk6gTuj2QxwCyzGYEJ6DmmS74PD4ALpYE",
       "download": "https://kitora.website/kitvid.html#descargar",
       "benefits": [
@@ -384,8 +384,8 @@
         "es": "Artículos para Google escritos con tu propia IA y enviados a tu WordPress: estudia a los primeros resultados, escribe, puntúa y publica",
         "en": "Articles for Google written with your own AI and sent to your WordPress: studies the top results, writes, scores and publishes"
       },
-      "price": 59,
-      "launch_price": 49,
+      "price": 49,
+      "launch_price": 19,
       "buy": "https://buy.polar.sh/polar_cl_x0UKZMsrPUp84varNnzOfxdA8aTTJ3wH6dpdC49Tonf",
       "download": "https://kitora.website/kitwrite.html#descargar",
       "benefits": [
@@ -435,8 +435,8 @@
         "es": "los programas de PDF, OCR y traducción por suscripción",
         "en": "PDF, OCR and translation subscription tools"
       },
-      "price": 99,
-      "launch_price": 79,
+      "price": 79,
+      "launch_price": 29,
       "activations": 1,
       "standalone": true,
       "page": "https://kitora.website/kitdocs.html",
@@ -911,8 +911,8 @@
         "es": "las plataformas de cursos por suscripción",
         "en": "subscription course-builder platforms"
       },
-      "price": 59,
-      "launch_price": 49,
+      "price": 49,
+      "launch_price": 29,
       "activations": 1,
       "standalone": true,
       "page": "https://kitora.website/kitcourse.html",
@@ -953,8 +953,8 @@
         "es": "los programas de gestión de proyectos por suscripción",
         "en": "subscription project-management tools"
       },
-      "price": 49,
-      "launch_price": 39,
+      "price": 39,
+      "launch_price": 19,
       "activations": 1,
       "standalone": true,
       "page": "https://kitora.website/kitproject.html",
@@ -1033,8 +1033,8 @@
         "es": "Los 7 programas de creación de Kitora con un 40 % de descuento. Una sola clave. KitDocs y KitCourse se venden aparte.",
         "en": "Kitora's 7 creator programs with 40% off. One single key. KitDocs and KitCourse are sold separately."
       },
-      "price": 329,
-      "launch_price": 182,
+      "price": 133,
+      "launch_price": 74,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_B0wIWLFu6cjdvf9zWTTddN72K5omP2Mp1yvad0dGu5r",
       "benefits": [
@@ -1060,8 +1060,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 280,
-      "launch_price": 168,
+      "price": 114,
+      "launch_price": 68,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_iogHuboqpIjUymb3gjb8h036FoG1jN0iwWlT43YadJ1",
       "benefits": [
@@ -1087,8 +1087,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 280,
-      "launch_price": 168,
+      "price": 114,
+      "launch_price": 68,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_rFeRShPV1HkeAmDlaOuM8HR2cOcQMK3XMeqjr4KGghr",
       "benefits": [
@@ -1114,8 +1114,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 280,
-      "launch_price": 168,
+      "price": 114,
+      "launch_price": 68,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_3rpmsg8U6FqreOqafNq4VULiJm6zSEn7BTTlh2IdFOc",
       "benefits": [
@@ -1141,8 +1141,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 280,
-      "launch_price": 168,
+      "price": 114,
+      "launch_price": 68,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_ZqtyKpDuWdwGaTXOkUJmSMXm1b4jtmjzG9Fep2dvdLZ",
       "benefits": [
@@ -1168,8 +1168,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 304,
-      "launch_price": 182,
+      "price": 124,
+      "launch_price": 74,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_8Y7m6oQ0F4T48BNYis4UoyKf2ZXcti0oUKmtQ0IJAYM",
       "benefits": [
@@ -1195,8 +1195,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 290,
-      "launch_price": 174,
+      "price": 114,
+      "launch_price": 68,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_u542W42AhIQAQKRh7eN1WDuWMu8e2TOuRN9Tz2VhEOo",
       "benefits": [
@@ -1222,8 +1222,8 @@
         "es": "Pack de 6 programas: 40 % de descuento. Una sola clave.",
         "en": "6-program bundle: 40% off. One single key."
       },
-      "price": 260,
-      "launch_price": 156,
+      "price": 104,
+      "launch_price": 62,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_gsBdhwmV6zKvlEyGWh7TPZNQhw6sVTa4xvDC40sT9BZ",
       "benefits": [
@@ -1248,8 +1248,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_bnPMQc9z6g9AOJWKGceqi6hogr68GN9N6oq7t09cYPW",
       "benefits": [
@@ -1274,8 +1274,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_uTW6a3FiXb0G4GhGMRRQ87Lkf7RqaCv1gEbJf2sLPgX",
       "benefits": [
@@ -1300,8 +1300,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_3yeWcACrAbrSmFnbftAjDuBzTZnq6MR39S2L100Rv0N",
       "benefits": [
@@ -1326,8 +1326,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_GfwcrGVAWURvyffHiX8uZMoIkH7HIW9bZ1mS33wHa5N",
       "benefits": [
@@ -1352,8 +1352,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_DdYiabzgza2XDPX4GLnf4oKO6odQBryKlO4lm2BIKnq",
       "benefits": [
@@ -1378,8 +1378,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 231,
-      "launch_price": 139,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_330Ps2twEeP1bGsICGYQNxE5ttOMLeTFatFBN0hcluE",
       "benefits": [
@@ -1404,8 +1404,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 255,
-      "launch_price": 153,
+      "price": 105,
+      "launch_price": 63,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_FwPcT0G0WhUL1Pn5ixm9dV5UZ3cIZRGVhLCYZ312djO",
       "benefits": [
@@ -1430,8 +1430,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 255,
-      "launch_price": 153,
+      "price": 105,
+      "launch_price": 63,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_Mhi46vMqycVZewlQaFAf29RG3MYl7LwdBqdEH4QfQ0z",
       "benefits": [
@@ -1456,8 +1456,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 255,
-      "launch_price": 153,
+      "price": 105,
+      "launch_price": 63,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_4Rf0YKVaVZMbPoWrHLU2rf05mqYbMN2Pv2kBb1SSMnE",
       "benefits": [
@@ -1482,8 +1482,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 255,
-      "launch_price": 153,
+      "price": 105,
+      "launch_price": 63,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_qqVZvBB0G9Xk3qC3opRfdYUqaADNq3v1fdOmL0mfoIM",
       "benefits": [
@@ -1508,8 +1508,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 241,
-      "launch_price": 145,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_VgxySdZd6bNKti8QhbMcz7F4K14QYDcnRYRSA36U0a1",
       "benefits": [
@@ -1534,8 +1534,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 241,
-      "launch_price": 145,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_BCbR5RmSbqUusxPqjIwy5HEcxtjPNSeFMR9Pw0oBfYl",
       "benefits": [
@@ -1560,8 +1560,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 241,
-      "launch_price": 145,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_N6fDFq8cfmW5XZ5JUt3TDrPNZ49fSElvtaFPg3n0lmZ",
       "benefits": [
@@ -1586,8 +1586,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 241,
-      "launch_price": 145,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_pBOgqf7UpqWI8rLq1UbvGZqDungeY2gekfXxs0E9vir",
       "benefits": [
@@ -1612,8 +1612,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 265,
-      "launch_price": 159,
+      "price": 105,
+      "launch_price": 63,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_vYfhMcsk2rXX67eW7oL5jXuZi60bBPjiyPvA82EtzEv",
       "benefits": [
@@ -1638,8 +1638,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 211,
-      "launch_price": 127,
+      "price": 85,
+      "launch_price": 51,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_9t3YUHgP9wd2XArPQWNFddvrxsRWBeYr1hSNG0v7Olh",
       "benefits": [
@@ -1664,8 +1664,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 211,
-      "launch_price": 127,
+      "price": 85,
+      "launch_price": 51,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_op6Mm5mjgjBhfoDB6zvLnJGCm5h3KH4KnnW2A43RdCd",
       "benefits": [
@@ -1690,8 +1690,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 211,
-      "launch_price": 127,
+      "price": 85,
+      "launch_price": 51,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_OFcTcUHfq4FV5MZtv7gpg3Xh3IX7DsuNiL2Au4C5Uq7",
       "benefits": [
@@ -1716,8 +1716,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 211,
-      "launch_price": 127,
+      "price": 85,
+      "launch_price": 51,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_GP4VykXlSsnaf2xwjnLXloZSVHQ3TL4T3bnk71jXZ07",
       "benefits": [
@@ -1742,8 +1742,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 235,
-      "launch_price": 141,
+      "price": 95,
+      "launch_price": 57,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_4ZXgy6OJj3puckCEbNp03HJ5w0Y1AT0YEyIKB0YxpsO",
       "benefits": [
@@ -1768,8 +1768,8 @@
         "es": "Pack de 5 programas: 40 % de descuento. Una sola clave.",
         "en": "5-program bundle: 40% off. One single key."
       },
-      "price": 221,
-      "launch_price": 133,
+      "price": 85,
+      "launch_price": 51,
       "discount_pct": 40,
       "buy": "https://buy.polar.sh/polar_cl_vDVNW5XfT0p5Fd88x2MkuKqmhUIxrEeKr6BRB0Sqar4",
       "benefits": [
@@ -1790,11 +1790,11 @@
         "kitrec"
       ],
       "tagline": {
-        "es": "KitClips + KitAudio + KitThumb + KitRec: todo para crear por 118 €",
-        "en": "KitClips + KitAudio + KitThumb + KitRec: everything to create for €118"
+        "es": "KitClips + KitAudio + KitThumb + KitRec: todo para crear por 49 €",
+        "en": "KitClips + KitAudio + KitThumb + KitRec: everything to create for €49"
       },
-      "price": 182,
-      "launch_price": 118,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_bjaoXsV8vOySQ9DfGuz3OuTNLCgromc2aMzBd2x4jDt",
       "benefits": [
@@ -1818,8 +1818,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 182,
-      "launch_price": 118,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_hUrznvxYicOuZyoCgv4OBYrPCzKdj1o2C9dFD3FDAXA",
       "benefits": [
@@ -1843,8 +1843,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 182,
-      "launch_price": 118,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_fn87Wyws36zyJwolJQUsQSFPfobJwlbcd1c1O43kyk5",
       "benefits": [
@@ -1868,8 +1868,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 182,
-      "launch_price": 118,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_GixezE6Q3S3qaF3bjyBObORCOBF4aL7rmrlzQ0vJXR2",
       "benefits": [
@@ -1893,8 +1893,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_28Jeb13XALLBQ2ZPHsV3ozv1ouXSqou8ES63D2CL6on",
       "benefits": [
@@ -1918,8 +1918,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_OQI5bEqqLLRgWC7VBHV0bDjzwqgiTxQfDuZYI1x06lP",
       "benefits": [
@@ -1943,8 +1943,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_IA9R15Vu6PdA8mnRbjYvCVmXlnEpaVlgWdtRn0hOjsV",
       "benefits": [
@@ -1968,8 +1968,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_1YfKMZWPJY0n6N0ssquOACri9QqUFn41HdbKz1k1Nfl",
       "benefits": [
@@ -1993,8 +1993,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_XWC6DHtq0Jx8DyFfL0mIsaEruw6jHbF7Pqckd4BmFrM",
       "benefits": [
@@ -2018,8 +2018,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 206,
-      "launch_price": 134,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_1rzC98qw5dYRm7SKraP0xklq2kzBc3o7JDeSg4AX6Qv",
       "benefits": [
@@ -2043,8 +2043,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_3JxeP6KfuvAKLTfDXIqccHcn2JRXdlYKjDvdD1ESBN9",
       "benefits": [
@@ -2068,8 +2068,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_PrX0nSCfwsSB1veg9f4WosqiXRXg4ja7y2CpC3JZ0yB",
       "benefits": [
@@ -2093,8 +2093,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_PJKzGkUVx8aGSSEWQW0hUeN4pebrfgjTeopvu4dILZW",
       "benefits": [
@@ -2118,8 +2118,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_WYVN73hogAro6XeOkmaKaYidbBqjkV0XSYNwT0YA5Cd",
       "benefits": [
@@ -2143,8 +2143,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_Uz3rd7hr7xj8JzkzfAshvz3VkWwbQvKr697Qo1FEI9U",
       "benefits": [
@@ -2168,8 +2168,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 192,
-      "launch_price": 125,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_nEPj8AzHjPvs68lNkK3jchA8woIupbrAoUb7Q4R6Wip",
       "benefits": [
@@ -2193,8 +2193,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 216,
-      "launch_price": 140,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_5qTOrgPBVqizc6xQnVtt7X3uImIdb8wbdD3yP1yQOGB",
       "benefits": [
@@ -2218,8 +2218,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 216,
-      "launch_price": 140,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_36uLfCIyde7WZAUZePaAtoHJ1Yj6A7r4yevJk06EIXg",
       "benefits": [
@@ -2243,8 +2243,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 216,
-      "launch_price": 140,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_5oM7qlT95BmSfVQy3fWyDlwbknP3zs3uLJrlQ2iK9Zq",
       "benefits": [
@@ -2268,8 +2268,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 216,
-      "launch_price": 140,
+      "price": 86,
+      "launch_price": 56,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_NPTcjWgqxu6xDoxvbHavnp15JavSKYirFjHp116WXEn",
       "benefits": [
@@ -2293,8 +2293,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_1ajjjBRPdtWuinYM7UxXaclrg5k1RPezcEyMn2VQeC1",
       "benefits": [
@@ -2318,8 +2318,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_fmUJOtVIpkCbVJhop6SRKUKfZ1Gfw2oi3JEPa2O0oE1",
       "benefits": [
@@ -2343,8 +2343,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_B3B9xsywnoKRymmnt3jtpK2QS42S46lVNFxnz1DJmCK",
       "benefits": [
@@ -2368,8 +2368,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_8NUsV797fJ9CAJS47tSvWF6npVatBhG4budNa3oDJu2",
       "benefits": [
@@ -2393,8 +2393,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_8eZEC5m7i34nCMrKSYHly8OgM8aBlWKZZyJsI0OFFPm",
       "benefits": [
@@ -2418,8 +2418,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 162,
-      "launch_price": 105,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_f7rfMOQ1x7VtnULzVgYJQ6xavkbEBjxwQtKVk3V3tl3",
       "benefits": [
@@ -2443,8 +2443,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 186,
-      "launch_price": 121,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_ko1anWv8ItCcLDJCaHwYJ7FpaPM8s9GRHiXI63FRDvc",
       "benefits": [
@@ -2468,8 +2468,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 186,
-      "launch_price": 121,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_xFRmcB0vaRzeOlORRv466pBUwBI2bDJvvIA294b1i1e",
       "benefits": [
@@ -2493,8 +2493,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 186,
-      "launch_price": 121,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_FBNhM5mGObqFT2eykDxnFgPnMwahsA2rfZXRQ12uxxO",
       "benefits": [
@@ -2518,8 +2518,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 186,
-      "launch_price": 121,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_GamofomxOfDLsy5vKYAbPoHCZffzfOk8bjIs10W0ZVO",
       "benefits": [
@@ -2543,8 +2543,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 172,
-      "launch_price": 112,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_xndNGkBHXbwyuwUIgko33TM9bV5FAzmvyRVt03OkfDc",
       "benefits": [
@@ -2568,8 +2568,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 172,
-      "launch_price": 112,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_jaRNUTDWtBTNjWO4UVYp94uMKgzNz8FGsEjvL4DeISa",
       "benefits": [
@@ -2593,8 +2593,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 172,
-      "launch_price": 112,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_CNIRiRh6OejVGj2PTHWBYZzcQr29l7dj83ZEE3n9mMz",
       "benefits": [
@@ -2618,8 +2618,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 172,
-      "launch_price": 112,
+      "price": 66,
+      "launch_price": 43,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_blkS8iIAtitQzE6N9qvR7VbZa7o0dsvGgMuIg0WvDFW",
       "benefits": [
@@ -2643,8 +2643,8 @@
         "es": "Pack de 4 programas: 35 % de descuento. Una sola clave.",
         "en": "4-program bundle: 35% off. One single key."
       },
-      "price": 196,
-      "launch_price": 127,
+      "price": 76,
+      "launch_price": 49,
       "discount_pct": 35,
       "buy": "https://buy.polar.sh/polar_cl_oBr0oOuJ8K7etOGsh7zRbbdWtgwkcHE2qBJWm2sbboi",
       "benefits": [
@@ -2667,8 +2667,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 133,
-      "launch_price": 93,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_wO9s0CHLAzn4aW9gKchn8g3kWMWiqOdP2EBrQ0jEkg6",
       "benefits": [
@@ -2691,8 +2691,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 157,
-      "launch_price": 110,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_mpixfM0XCOjTbnG8I19ZgKRQzaUE4ZKIvS2DE0q3jC5",
       "benefits": [
@@ -2715,8 +2715,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 157,
-      "launch_price": 110,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_IavnhVsfXL0hr8DnNcz1Kf54U0DtCw6s0Idmv0vcPpY",
       "benefits": [
@@ -2739,8 +2739,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 157,
-      "launch_price": 110,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_nd9UI6UENmd03QsaQ1B1kDfHDQXoAKKAGsTiF2KktDs",
       "benefits": [
@@ -2763,8 +2763,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 157,
-      "launch_price": 110,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_YvL3WIBvjAYM5Sq0CKs5SSOEoFOjham58rgXQ2iSfZV",
       "benefits": [
@@ -2787,8 +2787,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 143,
-      "launch_price": 100,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_cO3HiwuctDfDwSxpJWH161quadBGR6ukqRc7L2QlfX3",
       "benefits": [
@@ -2811,8 +2811,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 143,
-      "launch_price": 100,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_ukidDz4mU8bf7YiTffyEfeCDzncW1P1Mlsg0h2jbo6L",
       "benefits": [
@@ -2835,8 +2835,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 143,
-      "launch_price": 100,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_LEAjfuuqmbuk8llhnWivy07Bqi2OuqwNcnHIq3OvQWB",
       "benefits": [
@@ -2859,8 +2859,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 143,
-      "launch_price": 100,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_8PLMCYfgJUuR1hNl2rxKDvSfS9SXCX0J0qysv4SK2PZ",
       "benefits": [
@@ -2883,8 +2883,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_6eju2rzlQBw4imfYOxAtxmaZvVLZeSoxMNsPg0cZyfd",
       "benefits": [
@@ -2907,8 +2907,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_zcZAz8p6sShXLYcYpUYNyUD6yFFIljgF9Af1G4PkoLd",
       "benefits": [
@@ -2931,8 +2931,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_zGHwOxg5yxmyDtiNZI5uOdoQuDVenMuEzcbKN3RfAcO",
       "benefits": [
@@ -2955,8 +2955,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_WVUwHuy4YLxjl9VTKcLZ4X8WAACPIwMeUAUJN1PN2Gf",
       "benefits": [
@@ -2979,8 +2979,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_qC9QlplQ2Mowb8c2rceGhh4dr6MDX6S9W3TUI4Ljyan",
       "benefits": [
@@ -3003,8 +3003,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 167,
-      "launch_price": 117,
+      "price": 67,
+      "launch_price": 47,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_zgmLdIUcDrSxqzI33A65MLloRSErk6YTZkgk04MOsfM",
       "benefits": [
@@ -3027,8 +3027,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 113,
-      "launch_price": 79,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_4CEORaVPGDExMNXRtM7miY05GYxuQhGYTn3cC2l4zpJ",
       "benefits": [
@@ -3051,8 +3051,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 113,
-      "launch_price": 79,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_XOJgN4JIdCYH8nCBYIwyjUDAVFgl4hWJC5uN30AuO4B",
       "benefits": [
@@ -3075,8 +3075,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 113,
-      "launch_price": 79,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_Dp3LYKbpuj8BcoiQu8VpHsGVBmVUfjD9LdEkT1kD7sv",
       "benefits": [
@@ -3099,8 +3099,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 113,
-      "launch_price": 79,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_AEIKDV5uYiOAeQF8bG4r6sn6v1lwQYNxcWQBI3YFp0v",
       "benefits": [
@@ -3123,8 +3123,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_QRdgNG9Gi55wnxRr84dAi5fDgf1hVUNjBVsmT13eVoC",
       "benefits": [
@@ -3147,8 +3147,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_U9FQWdOuFO1e9iFn3aU2S6SPRgUjGpD9f3IOe3UzkbB",
       "benefits": [
@@ -3171,8 +3171,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_gMdm3bDwowL2GAPZpjgOfKaijVa8XBgsaQ8sE4EmZch",
       "benefits": [
@@ -3195,8 +3195,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_Pi18VxR1gzu4KBbYJANtDBB2ynQANprnrS01D4Skwlk",
       "benefits": [
@@ -3219,8 +3219,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_VVTZB6rGadGivu4kk2h1uKELi80wXQxRvLjwr1wGF1Q",
       "benefits": [
@@ -3243,8 +3243,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 137,
-      "launch_price": 96,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_n4wCVgC6zUXkmg43rJwdwj7uhCPsHmky89oGc4UsE0D",
       "benefits": [
@@ -3267,8 +3267,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_5yeGSIV15eEe6SgYriCaAq4xck32Zk40B9Olm2SbTrM",
       "benefits": [
@@ -3291,8 +3291,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_Kx2xNc7fnA47VVypXWIyQv4sx4Fa8rGUtvz5z3PRxvp",
       "benefits": [
@@ -3315,8 +3315,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_jnx34dGg5YeqTqlDJFNF2zie0S6CuOLqPjEGZ2dTysS",
       "benefits": [
@@ -3339,8 +3339,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_5QDhSsXsZNoec9BEb3vyxxQRUZirIu2mAoYOo0PNpvB",
       "benefits": [
@@ -3363,8 +3363,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_4f74u44zU6mfjbQk7SyjT9Jx2FAQZezMhi3Oj3sUhih",
       "benefits": [
@@ -3387,8 +3387,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 123,
-      "launch_price": 86,
+      "price": 47,
+      "launch_price": 33,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_PBsxOB7kxPJEiwpWlR5s1gRXpA94fkxZ9PGyM13jFN7",
       "benefits": [
@@ -3411,8 +3411,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 147,
-      "launch_price": 103,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_S0xuNlJ2sO3kasLB5hJnq1xFJtYZLDqU0GuUv1WxInW",
       "benefits": [
@@ -3435,8 +3435,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 147,
-      "launch_price": 103,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_txbDHC0GslDfXqUhMSWy68XVriaxTT5TwBADO49lFMA",
       "benefits": [
@@ -3459,8 +3459,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 147,
-      "launch_price": 103,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_FGbShklScBziPQTuzm9N4uwWIAFBKeTPZL8eN4C1MsC",
       "benefits": [
@@ -3483,8 +3483,8 @@
         "es": "Pack de 3 programas: 30 % de descuento. Una sola clave.",
         "en": "3-program bundle: 30% off. One single key."
       },
-      "price": 147,
-      "launch_price": 103,
+      "price": 57,
+      "launch_price": 40,
       "discount_pct": 30,
       "buy": "https://buy.polar.sh/polar_cl_GLlFrs8Fx2qEXJST4LuaLjVmaiu7Pn1uuFuQ93DJh75",
       "benefits": [
@@ -3506,8 +3506,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 108,
-      "launch_price": 86,
+      "price": 48,
+      "launch_price": 38,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_nyDB9l6n8JQwA4OZgUYEx5qDk0R4IssMZ3LAL2WAQL4",
       "benefits": [
@@ -3529,8 +3529,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 94,
-      "launch_price": 75,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_w1luLjaOkzQ1hBe0QZzuT2c22plmeEjMw4GVd2zwy59",
       "benefits": [
@@ -3552,8 +3552,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 118,
-      "launch_price": 94,
+      "price": 48,
+      "launch_price": 38,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_2w2eGYQGzehjixGXNcoTNzEHnzwt5dpeOUbMp2Lt9Wh",
       "benefits": [
@@ -3575,8 +3575,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 118,
-      "launch_price": 94,
+      "price": 48,
+      "launch_price": 38,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_BlsDrOLnuKSgqt6AQIiIqxnttw4dNgl4V9vIE3iMyPy",
       "benefits": [
@@ -3598,8 +3598,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 118,
-      "launch_price": 94,
+      "price": 48,
+      "launch_price": 38,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_sbAgb6x0xhSFs3ZBNOZDh4RzABheSFdyp2cQI3QFbt8",
       "benefits": [
@@ -3621,8 +3621,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 118,
-      "launch_price": 94,
+      "price": 48,
+      "launch_price": 38,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_pTiNTmhBnHvPCO62DoWCkpZfP1WdIFOIx7nOL1E9iDM",
       "benefits": [
@@ -3644,8 +3644,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 64,
-      "launch_price": 51,
+      "price": 28,
+      "launch_price": 22,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_QnHY1acyVX7XyW9GRDi3j4KwvEe1SUIJNB9gc3LVuGB",
       "benefits": [
@@ -3667,8 +3667,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 88,
-      "launch_price": 70,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_8lfwiTsdd6bnvtB6eP2Qpce0qXSlBm7Biqf1D0DEDFO",
       "benefits": [
@@ -3690,8 +3690,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 88,
-      "launch_price": 70,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_2VQTJqqZ42IrbtYloCZih6bz4GL2NhIZOt73r1uqGGu",
       "benefits": [
@@ -3713,8 +3713,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 88,
-      "launch_price": 70,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_Zcdb6upRPiOLgCv835mPpsqRvjvzRnqypjRKq0EB0Dr",
       "benefits": [
@@ -3736,8 +3736,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 88,
-      "launch_price": 70,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_DUJoev9fGYkT1PHbn1QMuZ0ZeesjL0kulEtW30jcfHe",
       "benefits": [
@@ -3759,8 +3759,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 74,
-      "launch_price": 59,
+      "price": 28,
+      "launch_price": 22,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_Ynby5Zy0JH1YdwTwFPhS3NLEQhEwJaLGQriqR3VXBO1",
       "benefits": [
@@ -3782,8 +3782,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 74,
-      "launch_price": 59,
+      "price": 28,
+      "launch_price": 22,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_qnb8AKK6R4QnQsog6kckclIKBc6w9pnrtnNV82OuMaZ",
       "benefits": [
@@ -3805,8 +3805,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 74,
-      "launch_price": 59,
+      "price": 28,
+      "launch_price": 22,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_KG7i7MBJgtL5NRrvKB7ZVlFBSMqrrhCHwa0gu12ZZCv",
       "benefits": [
@@ -3828,8 +3828,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 74,
-      "launch_price": 59,
+      "price": 28,
+      "launch_price": 22,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_efdiURvVX3kMkTRheqY6pxjJujTYWPaMID3m20aOauI",
       "benefits": [
@@ -3851,8 +3851,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_UV7eKvjYQJ2tW0mmVqWVEuAWU5oD2zFXUC2CN1iLgfP",
       "benefits": [
@@ -3874,8 +3874,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_6AL4EJZT7P9B9N9FyzM3s6eYlP2n1WpkI3ftF1Tr9ai",
       "benefits": [
@@ -3897,8 +3897,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_zXlc3VDWJzwQPrwXQ7pdgjZMiqSZCu6Vo6Tua0lyvhM",
       "benefits": [
@@ -3920,8 +3920,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_cLNRSx4zecbecZToGiUborJ4KyjCDZDijFASL13cQRy",
       "benefits": [
@@ -3943,8 +3943,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_Y9pQyRzCtAHPi4SFuuOQHDkJB9VoMmyZG34I12XyJEc",
       "benefits": [
@@ -3966,8 +3966,8 @@
         "es": "Pack de 2 programas: 20 % de descuento. Una sola clave.",
         "en": "2-program bundle: 20% off. One single key."
       },
-      "price": 98,
-      "launch_price": 78,
+      "price": 38,
+      "launch_price": 30,
       "discount_pct": 20,
       "buy": "https://buy.polar.sh/polar_cl_mRFtknw6GtA0U1aYJpnEIP6Nz5fTijwIYBF1x0EobCC",
       "benefits": [
@@ -4002,6 +4002,20 @@
     }
   },
   "news": [
+    {
+      "id": "2026-12-kitthumb-gratis",
+      "date": "2026-12-04",
+      "kind": "offer",
+      "product": "kitthumb",
+      "title": {
+        "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
+        "en": "Launch gift: KitThumb free with any purchase"
+      },
+      "body": {
+        "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 € de lanzamiento, 35 € después), para siempre. Te llega su clave en el mismo correo de la compra.",
+        "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€25 at launch, €35 later), yours forever. Its key arrives in the same purchase email."
+      }
+    },
     {
       "id": "2026-12-kitora-225",
       "date": "2026-12-29",
@@ -4068,20 +4082,6 @@
       "body": {
         "es": "Gantt, ruta crítica, costes en euros y 25 plantillas en español, todo en tu ordenador. 39 € de lanzamiento (49 € después), pago único, sin cuotas.",
         "en": "Gantt, critical path, costs in euros and 25 templates in Spanish, all on your computer. €39 at launch (€49 later), one-time payment, no subscription."
-      }
-    },
-    {
-      "id": "2026-12-kitthumb-gratis",
-      "date": "2026-12-04",
-      "kind": "offer",
-      "product": "kitthumb",
-      "title": {
-        "es": "Regalo de lanzamiento: KitThumb gratis con cualquier compra",
-        "en": "Launch gift: KitThumb free with any purchase"
-      },
-      "body": {
-        "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 € de lanzamiento, 35 € después), para siempre. Te llega su clave en el mismo correo de la compra.",
-        "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€25 at launch, €35 later), yours forever. Its key arrives in the same purchase email."
       }
     },
     {
@@ -4334,8 +4334,8 @@
       "en": "Launch gift: KitThumb free with any purchase"
     },
     "body": {
-      "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (25 € de lanzamiento, 35 € después), para siempre. Te llega su clave en el mismo correo de la compra.",
-      "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€25 at launch, €35 later), yours forever. Its key arrives in the same purchase email."
+      "es": "Hasta el 31 de enero, si compras cualquier programa o pack de Kitora te llevas también KitThumb (9 €, antes 25 €), para siempre. Te llega su clave en el mismo correo de la compra.",
+      "en": "Until 31 January, buy any Kitora program or bundle and you also get KitThumb (€9, was €25), yours forever. Its key arrives in the same purchase email."
     },
     "short": {
       "es": "🎁 Hasta el 31-ene: KitThumb gratis con cualquier compra",
@@ -4343,5 +4343,5 @@
     }
   },
   "reviews": [],
-  "expires": 1801155741
+  "expires": 1801476990
 }
